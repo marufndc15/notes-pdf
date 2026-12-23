@@ -1,0 +1,421 @@
+// How the page looks. Everything it does is in app.js.
+
+import { Component, h } from './vendor/preact.js';
+import htm from './vendor/htm.js';
+import { countIn, ICONS, placeName } from './library.js';
+import { sealedSize } from './seal.js';
+import { bn, day, firstLetter, gigabytes, matches, size } from './text.js';
+
+const html = htm.bind(h);
+const GB = 1024 ** 3;
+const ROOM = 5 * GB;
+const CROWDED = 4 * GB;
+const SHOWN = 30;
+const COLORS = ['#7A1B38', '#8C4A2F', '#54406E', '#2F5D62', '#6E5A1E'];
+
+const PATHS = {
+  tick: 'M5 12.5l4.5 4.5L19 7.5',
+  cross: 'M6 6l12 12M18 6 6 18',
+  up: 'M12 19V5M6 11l6-6 6 6',
+  down: 'M6 9l6 6 6-6',
+  pen: 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
+  again: 'M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4L20 15M20 20v-5h-5',
+  bin: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5',
+  // The pictures of exams, the same as in the app's ExamIcon.kt.
+  book: 'M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14',
+  government: 'M3 9l9-5 9 5zM5 9v8M9.5 9v8M14.5 9v8M19 9v8M3 17h18M2 20h20',
+  bank: 'M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M6 10v.01M18 14v.01M5 20h14',
+  graduation: 'M2 9l10-5 10 5-10 5zM6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v6',
+  school: 'M3 4h18v12H3zM12 16v2M8 21l4-3 4 3M7 8h7M7 12h4',
+  medical: 'M3 8h18v12H3zM9 8V5h6v3M12 11v6M9 14h6',
+  engineering: 'M12 2.5v2M10 6.5a2 2 0 1 0 4 0 2 2 0 1 0-4 0M11.2 8.3L6 20M12.8 8.3L18 20M7.5 15c3 1.5 6 1.5 9 0',
+  law: 'M12 4v16M8 20h8M5 7h14M5 7l-3 7a3.2 3.2 0 0 0 6 0zM19 7l-3 7a3.2 3.2 0 0 0 6 0z',
+  shield: 'M12 3l8 3v6c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6zM8.5 12l2.5 2.5 4.5-4.5',
+  globe: 'M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0M3 12h18M12 3c4 5 4 13 0 18M12 3c-4 5-4 13 0 18',
+  calculator: 'M6 3h12v18H6zM9 7h6M9 12v.01M12 12v.01M15 12v.01M9 16.5v.01M12 16.5v.01M15 16.5v.01',
+  science: 'M9 3h6M10 3v6L4.8 18.3A1.8 1.8 0 0 0 6.4 21h11.2a1.8 1.8 0 0 0 1.6-2.7L14 9V3M7.5 15h9',
+};
+const ICON_NAMES = {
+  book: 'বই', government: 'সরকারি ভবন', bank: 'টাকা', graduation: 'টুপি', school: 'ক্লাস', medical: 'চিকিৎসা',
+  engineering: 'কম্পাস', law: 'আইন', shield: 'ঢাল', globe: 'পৃথিবী', calculator: 'ক্যালকুলেটর', science: 'বিজ্ঞান',
+};
+
+const Icon = ({ name, width = 2, box = 20, ...rest }) => html`
+  <svg aria-hidden="true" width=${box} height=${box} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width=${width} stroke-linecap="round" stroke-linejoin="round" ...${rest}><path d=${PATHS[name]} /></svg>`;
+
+const Round = ({ icon, label, look = '', ...rest }) => html`
+  <button type="button" class="round ${look}" aria-label=${label} title=${label} ...${rest}><${Icon} name=${icon} /></button>`;
+
+const focus = (element) => element?.focus();
+const letterColor = (index) => ({ background: COLORS[Math.max(0, index) % COLORS.length] });
+
+/** Tells [save] the new text when somebody is done typing. Without any text, the old one comes back. */
+const commit = (old, save) => (event) => {
+  const text = event.target.value.trim().normalize('NFC');
+  if (text && text !== old) save(text);
+  else event.target.value = old;
+};
+const leaveOnEnter = (event) => event.key === 'Enter' && event.target.blur();
+
+export function Page({ app, state, config, library, notes }) {
+  const { stage, problem } = state;
+  return html`
+    <${Header} state=${state} app=${app} />
+    <main>
+      ${stage === 'setup' && html`<${Setup} connect=${app.connect} problem=${problem} config=${config} />`}
+      ${stage === 'loading' && html`<section class="card setup" role="status"><p>GitHub থেকে তালিকা আনা হচ্ছে…</p></section>`}
+      ${stage === 'failed' && html`
+        <section class="card setup stack" role="alert">
+          <p>${problem}</p>
+          <div class="wrap">
+            <button type="button" class="pill main" onClick=${app.tryAgain}>আবার চেষ্টা করুন</button>
+            <button type="button" class="pill" onClick=${app.changeToken}>Token বদলান</button>
+          </div>
+        </section>`}
+      ${stage === 'ready' && html`
+        ${state.saveProblem && html`
+          <div class="card bars message between in" role="alert">
+            <span class="grow">সেভ হয়নি। ${state.saveProblem}</span>
+            <div class="wrap">
+              <button type="button" class="pill warn" onClick=${app.save}>আবার চেষ্টা</button>
+              <button type="button" class="pill warn" onClick=${app.changeToken}>Token বদলান</button>
+              <button type="button" class="pill warn" onClick=${app.dropChanges}>বাদ দিন</button>
+            </div>
+          </div>`}
+        <${Upload} app=${app} state=${state} catalog=${library.catalog} notes=${notes} />
+        <${Notes} app=${app} catalog=${library.catalog} notes=${notes} removed=${state.removed} />`}
+    </main>`;
+}
+
+function Header({ state, app }) {
+  const { stage, usedBytes, queue, pending, saveProblem } = state;
+  const waiting = queue.filter((item) => ['ready', 'up'].includes(item.status))
+    .reduce((sum, item) => sum + sealedSize(item.file.size), 0);
+  const note = waiting ? `তালিকার নোট উঠলে আরও ${size(waiting)} লাগবে`
+    : usedBytes >= CROWDED ? 'জায়গা প্রায় শেষ, এবার বড় জায়গায় যেতে হবে' : '৪ GB হলে সতর্ক করা হবে';
+  const percent = (bytes) => ({ width: `${Math.min(100, (bytes / ROOM) * 100)}%` });
+  return html`
+    <header><div>
+      <div class="intro">
+        <h1>নোট তুলুন</h1>
+        <p>এখানে তুললেই অ্যাপে চলে আসবে।</p>
+        ${stage === 'ready' && html`<p class="small" role="status">
+          ${saveProblem ? 'সেভ আটকে আছে' : pending.length ? 'সেভ হচ্ছে…' : 'সব সেভ হয়ে আছে'}
+        </p>`}
+      </div>
+      ${stage === 'ready' && html`
+        <div class="meter">
+          <div class="between"><span>মোট জায়গা</span><strong>৫ GB-র মধ্যে ${gigabytes(usedBytes)} GB</strong></div>
+          <div class="bar"><i style=${percent(usedBytes)} /><i style=${percent(waiting)} /></div>
+          <p class="small">${note}</p>
+        </div>`}
+    </div></header>`;
+}
+
+function Setup({ connect, problem, config }) {
+  const link = `https://github.com/settings/personal-access-tokens/new?${new URLSearchParams({
+    name: 'Notes upload page', description: 'Uploads notes from the upload page', target_name: config.owner,
+    expires_in: 365, contents: 'write',
+  })}`;
+  const submit = (event) => {
+    event.preventDefault();
+    const token = event.target.elements.token.value.trim();
+    if (token) connect(token);
+  };
+  return html`
+    <section class="card setup stack in">
+      <h2>একবারের কাজ: GitHub token</h2>
+      <p class="soft">Token হলো চাবির মতো। এটা থাকলে শুধু আপনিই এই page থেকে নোট তুলতে পারবেন।</p>
+      ${problem && html`<p class="message" role="alert">${problem}</p>`}
+      <ol>
+        <li><a class="pill" href=${link} target="_blank" rel="noopener noreferrer">GitHub-এ token-এর page খুলুন</a></li>
+        <li><strong>Repository access</strong>-এ <strong>Only select repositories</strong> বেছে
+          <strong> ${config.repo}</strong> দিন। বাকিটা আগে থেকেই ঠিক করা।</li>
+        <li>নিচে <strong>Generate token</strong> চাপুন, তারপর token-টা copy করে এখানে বসান।</li>
+      </ol>
+      <form class="stack" onSubmit=${submit}>
+        <input class="field" name="token" type="password" autocomplete="off" spellcheck="false" aria-label="GitHub token"
+          placeholder="github_pat_…" />
+        <button type="submit" class="pill main big">শুরু করুন</button>
+      </form>
+      <p class="small soft">Token শুধু এই browser-এ থাকে, আর শুধু GitHub-এ যায়। কাউকে দেখাবেন না।</p>
+    </section>`;
+}
+
+/** Asks for the name of something new. */
+const NewName = ({ label, hint, add, close }) => html`
+  <form class="row in" style="flex: 1 1 100%" onSubmit=${(event) => {
+    event.preventDefault();
+    const name = event.target.elements.name.value.trim().normalize('NFC');
+    close();
+    if (name) add(name);
+  }}>
+    <input ref=${focus} class="field new" name="name" aria-label=${label} placeholder=${hint} autocomplete="off"
+      onKeyDown=${(event) => event.key === 'Escape' && close()} />
+    <button type="submit" class="pill main big">যোগ</button>
+  </form>`;
+
+class Upload extends Component {
+  state = { sorting: false, adding: '', sharing: false, isOver: false, icons: '' };
+
+  render({ app, state, catalog, notes }, { sorting, adding, sharing }) {
+    const exam = catalog.exams.find((e) => e.id === state.exam);
+    const close = () => this.setState({ adding: '' });
+    return html`
+      <section class="card upload">
+        <div class="between">
+          <h2>কোন পরীক্ষা?</h2>
+          <button type="button" class="pill" aria-pressed=${sorting}
+            onClick=${() => this.setState({ sorting: !sorting, adding: '', icons: '' })}>${sorting ? 'হয়ে গেছে' : 'home সাজান'}</button>
+        </div>
+        ${sorting ? this.sorter(app, catalog, exam, notes) : html`
+          <div class="wrap">
+            ${catalog.exams.map((e) => html`
+              <button type="button" key=${e.id} class="pill big ${e === exam ? 'on' : ''}" aria-pressed=${e === exam}
+                onClick=${() => app.choose(e.id)}>${e.name}</button>`)}
+            ${adding === 'exam'
+              ? html`<${NewName} label="নতুন পরীক্ষার নাম" hint="যেমন প্রাইমারি শিক্ষক" add=${app.addExam} close=${close} />`
+              : html`<button type="button" class="pill big dashed" onClick=${() => this.setState({ adding: 'exam' })}>+ নতুন পরীক্ষা</button>`}
+          </div>
+          ${exam && html`
+            <h2>${exam.name}-এর কোন বিষয়?</h2>
+            <div class="subjects">
+              ${exam.subjects.map((s, i) => html`
+                <button type="button" key=${`${exam.id}/${s.id}`} class="subject ${s.id === state.subject ? 'on' : ''}"
+                  aria-pressed=${s.id === state.subject} onClick=${() => app.choose(exam.id, s.id)}>
+                  <span class="letter" aria-hidden="true" style=${letterColor(i)}>${firstLetter(s.name)}</span>
+                  <span><strong>${s.name}</strong><span class="small">${bn(countIn(notes, exam.id, s.id))}টা নোট</span></span>
+                  ${s.id === state.subject && html`<span class="tick pop"><${Icon} name="tick" width="3" box="16" /></span>`}
+                </button>`)}
+              ${adding === 'subject'
+                ? html`<${NewName} label="নতুন বিষয়ের নাম" hint="যেমন কম্পিউটার" add=${app.addSubject} close=${close} />`
+                : html`<button type="button" class="subject dashed" onClick=${() => this.setState({ adding: 'subject' })}>+ নতুন বিষয়</button>`}
+            </div>`}`}
+        ${!sorting && state.subject && this.share(app, state, catalog, sharing)}
+        ${this.zone(app, exam?.subjects.find((s) => s.id === state.subject))}
+        ${state.queue.length > 0 && html`<div class="queue stack">
+          ${state.queue.map((item) => html`<${Item} key=${item.id} item=${item} app=${app} catalog=${catalog} />`)}
+        </div>`}
+        <${Go} app=${app} state=${state} catalog=${catalog} />
+      </section>`;
+  }
+
+  sorter(app, catalog, exam, notes) {
+    const { icons } = this.state;
+    return html`
+      <div class="stack in">
+        <p class="soft">অ্যাপের home-এ এই ক্রমেই দেখাবে। নাম আর ছবিও এখানে বদলানো যাবে। খালি হলে মোছাও যাবে।</p>
+        ${catalog.exams.map((e, i) => html`
+          <div key=${e.id} class="sorted ${e === exam ? 'on' : ''}" onFocusIn=${() => e !== exam && app.choose(e.id)}>
+            <div class="row">
+              <${Round} icon=${ICONS.includes(e.icon) ? e.icon : 'book'} label="${e.name}: ছবি বদলান" look="filled"
+                aria-expanded=${icons === e.id} onClick=${() => this.setState({ icons: icons === e.id ? '' : e.id })} />
+              <input key=${e.name} class="field" aria-label="পরীক্ষার নাম" defaultValue=${e.name} onKeyDown=${leaveOnEnter}
+                onChange=${commit(e.name, (name) => app.editExam(e.id, { name }))} />
+              <${Round} icon="up" label="${e.name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveExamUp(e.id)} />
+              ${app.isEmpty(notes, e.id) && html`
+                <${Round} icon="bin" look="danger" label="${e.name}: মুছুন" onClick=${() => app.removePlace(e.id)} />`}
+            </div>
+            ${icons === e.id && html`
+              <div class="icons in">${ICONS.map((name) => html`
+                <button type="button" key=${name} class=${name === e.icon ? 'on' : ''} aria-label=${ICON_NAMES[name]}
+                  title=${ICON_NAMES[name]} aria-pressed=${name === e.icon}
+                  onClick=${() => { app.editExam(e.id, { icon: name }); this.setState({ icons: '' }); }}><${Icon} name=${name} box="24" /></button>`)}
+              </div>`}
+          </div>`)}
+        ${exam && html`
+          <h2>${exam.name}-এর বিষয়</h2>
+          ${exam.subjects.map((s, i) => html`
+            <div key=${`${exam.id}/${s.id}`} class="row">
+              <input key=${s.name} class="field" aria-label="বিষয়ের নাম" defaultValue=${s.name} onKeyDown=${leaveOnEnter}
+                onChange=${commit(s.name, (name) => app.editSubject(exam.id, s.id, { name }))} />
+              <${Round} icon="up" label="${s.name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveSubjectUp(exam.id, s.id)} />
+              ${app.isEmpty(notes, exam.id, s.id) && html`
+                <${Round} icon="bin" look="danger" label="${s.name}: মুছুন" onClick=${() => app.removePlace(exam.id, s.id)} />`}
+            </div>`)}`}
+      </div>`;
+  }
+
+  share(app, { exam, also }, catalog, sharing) {
+    if (!catalog.exams.some((e) => e.id !== exam && e.subjects.length)) return null;
+    return html`
+      <button type="button" class="share between" aria-expanded=${sharing} onClick=${() => this.setState({ sharing: !sharing })}>
+        <span>${also.length
+          ? `আরও ${bn(also.length)} জায়গায় দেখাবে: ${also.map((place) => placeName(catalog, place)).join(', ')}`
+          : 'অন্য পরীক্ষাতেও দেখাবেন?'}</span>
+        <${Icon} name="down" />
+      </button>
+      ${sharing && html`<${Places} catalog=${catalog} without=${exam} chosen=${also} toggle=${app.toggleAlso} />`}`;
+  }
+
+  zone(app, subject) {
+    const { isOver } = this.state;
+    const over = (is) => (event) => { event.preventDefault(); if (isOver !== is) this.setState({ isOver: is }); };
+    return html`
+      <label class="zone ${isOver ? 'open' : ''}" onDragOver=${over(true)} onDragLeave=${over(false)}
+        onDrop=${(event) => { over(false)(event); app.addFiles(event.dataTransfer.files); }}>
+        <input type="file" multiple accept="application/pdf,.pdf" aria-label="PDF বাছুন"
+          onChange=${(event) => { app.addFiles([...event.target.files]); event.target.value = ''; }} />
+        <svg aria-hidden="true" width="170" height="132" viewBox="0 0 170 132">
+          <path d="M20 44a10 10 0 0 1 10-10h34l12 12h64a10 10 0 0 1 10 10v58a10 10 0 0 1-10 10H30a10 10 0 0 1-10-10z" fill="#B84A67" />
+          <g class="paper p1"><rect x="36" y="38" width="44" height="62" rx="5" fill="#F3CDD4" /><path d="M44 52h28M44 61h28M44 70h18" stroke="#C98A99" stroke-width="3" stroke-linecap="round" /></g>
+          <g class="paper p3"><rect x="90" y="38" width="44" height="62" rx="5" fill="#F3CDD4" /><path d="M98 52h28M98 61h28M98 70h18" stroke="#C98A99" stroke-width="3" stroke-linecap="round" /></g>
+          <g class="paper p2"><rect x="61" y="32" width="48" height="68" rx="5" fill="#FFFFFF" /><rect x="69" y="42" width="22" height="11" rx="3" fill="#9C2F50" /><path d="M69 62h32M69 71h32" stroke="#E0C6CC" stroke-width="3" stroke-linecap="round" /></g>
+          <path d="M14 76a9 9 0 0 1 9-9h124a9 9 0 0 1 9 10l-5 41a10 10 0 0 1-10 9H29a10 10 0 0 1-10-9z" fill="#D9738C" />
+          <path d="M23 67h124a9 9 0 0 1 9 9H14a9 9 0 0 1 9-9z" fill="#E898AA" />
+          <text x="85" y="109" text-anchor="middle" font-size="28" font-weight="700" fill="#4A0D20">${subject ? firstLetter(subject.name) : '+'}</text>
+        </svg>
+        <strong>${isOver ? 'এবার ছেড়ে দিন' : 'PDF টেনে এনে ছাড়ুন, বা চাপ দিয়ে বাছুন'}</strong>
+        <span>একসঙ্গে অনেকগুলো নেওয়া যাবে, প্রতিটা ১০০ MB-র কম</span>
+      </label>`;
+  }
+}
+
+/** The subjects of all exams, or all but one, to choose where a note shows. */
+const Places = ({ catalog, without, chosen, toggle }) => html`
+  <div class="places in">
+    ${catalog.exams.filter((exam) => exam.id !== without && exam.subjects.length).map((exam) => html`
+      <div key=${exam.id}>
+        <strong>${exam.name}</strong>
+        <div class="wrap">${exam.subjects.map((subject) => {
+          const place = `${exam.id}/${subject.id}`;
+          const isOn = chosen.includes(place);
+          return html`<button type="button" key=${place} class=${isOn ? 'on' : ''} aria-pressed=${isOn}
+            onClick=${() => toggle(place)}>${subject.name}</button>`;
+        })}</div>
+      </div>`)}
+  </div>`;
+
+function placesText(catalog, places) {
+  const more = places.length > 1 ? ` · আরও ${bn(places.length - 1)} জায়গায়` : '';
+  return placeName(catalog, places[0]) + more;
+}
+
+const percentOf = (item) => Math.min(100, Math.floor((item.sent / sealedSize(item.file.size)) * 100));
+
+function Item({ item, app, catalog }) {
+  const { id, status, title, file, replaces } = item;
+  const percent = percentOf(item);
+  const note = item.note || {
+    ready: () => `${size(file.size)} · তোলার জন্য তৈরি`,
+    up: () => (percent === 100 ? 'সেভ হচ্ছে…'
+      : percent ? `${bn(percent)}% · ${size(file.size)}-এর মধ্যে ${size(item.sent)} উঠেছে` : 'অপেক্ষায় আছে'),
+    done: () => `${replaces ? 'নতুন version উঠেছে' : 'হয়ে গেছে'} · ${placesText(catalog, item.places)}`,
+  }[status]?.();
+  const badge = { ready: 'PDF', up: `${bn(percent)}%` }[status] ?? '!';
+  const offset = status === 'done' ? 0 : 132 - 1.32 * percent;
+  return html`
+    <div class="item in ${status === 'failed' ? 'bad' : status}"><div class="row">
+      <div class="ring" aria-hidden="true">
+        <svg width="48" height="48" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" />
+          ${['up', 'done'].includes(status) && html`<circle cx="24" cy="24" r="21" stroke-dashoffset=${offset} />`}</svg>
+        ${status === 'done' ? html`<${Icon} name="tick" width="3" box="26" class="pop" />` : html`<span>${badge}</span>`}
+      </div>
+      <div class="grow">
+        ${status === 'ready'
+          ? html`<input class="field" aria-label="নোটের নাম" value=${title} onInput=${(e) => app.edit(id, { title: e.target.value })} />`
+          : html`<strong class="name">${title}</strong>`}
+        <div class="small" role="status">${note}</div>
+      </div>
+      ${status === 'failed' && html`<${Round} icon="again" label="আবার তুলুন" onClick=${() => app.uploadAgain(id)} />`}
+      ${!(status === 'up' && percent === 100) && html`
+        <${Round} icon="cross" look="quiet" label=${status === 'up' ? 'তোলা থামান' : 'তালিকা থেকে বাদ দিন'}
+          onClick=${() => app.takeOut(id)} />`}
+    </div></div>`;
+}
+
+function Go({ app, state, catalog }) {
+  const { queue, exam, subject } = state;
+  const count = (status) => queue.filter((item) => item.status === status).length;
+  const ready = count('ready');
+  const busy = count('up') > 0;
+  const allDone = !ready && !busy && count('done') > 0 && !count('failed');
+  const run = queue.filter((item) => ['up', 'done'].includes(item.status));
+  const total = run.reduce((sum, item) => sum + sealedSize(item.file.size), 0);
+  const sent = run.reduce((sum, item) => sum + (item.status === 'done' ? sealedSize(item.file.size) : item.sent), 0);
+  const text = busy ? 'উঠছে, page বন্ধ করবেন না'
+    : ready && !subject ? 'আগে একটা বিষয় যোগ করুন'
+      : ready ? `${placeName(catalog, `${exam}/${subject}`)}, ${bn(ready)}টা PDF তুলুন`
+        : allDone ? 'সব উঠে গেছে' : 'আগে PDF বাছুন';
+  return html`
+    <button type="button" class="go ${busy ? 'busy' : allDone ? 'done' : ''}" disabled=${busy || !ready || !subject}
+      onClick=${app.upload}>
+      ${busy && html`<i style=${{ width: `${(sent / total) * 100}%` }} />`}<span>${text}</span>
+    </button>`;
+}
+
+class Notes extends Component {
+  state = { find: '', limit: SHOWN, editing: null };
+
+  render({ app, catalog, notes, removed }, { find, limit }) {
+    const nameOf = (note) => `${note.title} ${note.places.map((place) => placeName(catalog, place)).join(' ')}`;
+    const found = find.trim() ? notes.filter((note) => matches(find.trim(), nameOf(note))) : notes;
+    return html`
+      <section class="card notes">
+        <h2>আগে তোলা নোট</h2>
+        <input type="search" class="field search" aria-label="নোট খুঁজুন" placeholder="নাম বা বিষয় দিয়ে খুঁজুন" value=${find}
+          onInput=${(event) => this.setState({ find: event.target.value, limit: SHOWN })} />
+        <div>${found.slice(0, limit).map((note) => this.note(app, catalog, note))}</div>
+        ${!found.length && html`<p class="soft">${notes.length ? 'এই নামে কোনো নোট নেই।' : 'এখনো কোনো নোট তোলা হয়নি।'}</p>`}
+        ${found.length > limit && html`
+          <button type="button" class="pill" onClick=${() => this.setState({ limit: limit + SHOWN })}>আরও দেখুন (${bn(found.length - limit)})</button>`}
+        ${removed && html`
+          <div class="message between undo in" role="status">
+            <span>নোটটা মুছে গেছে</span>
+            <button type="button" class="pill warn" onClick=${app.undo}>ফিরিয়ে আনুন</button>
+          </div>`}
+      </section>`;
+  }
+
+  note(app, catalog, note) {
+    const { file, title, places } = note;
+    const { editing } = this.state;
+    const draft = editing?.file === file ? editing : null;
+    const [examId, subjectId] = places[0].split('/');
+    const index = catalog.exams.find((e) => e.id === examId)?.subjects.findIndex((s) => s.id === subjectId) ?? 0;
+    const when = day(note.uploaded);
+    const about = [placesText(catalog, places), size(note.size), when, !note.isSealed && 'encrypt করা নয়'];
+    const save = () => {
+      const name = draft.title.trim().normalize('NFC') || title;
+      if (name !== title || String(draft.places) !== String(places)) app.editNote(file, { title: name, places: draft.places });
+      this.setState({ editing: null });
+    };
+    const toggle = (place) => {
+      const chosen = draft.places.includes(place) ? draft.places.filter((p) => p !== place) : [...draft.places, place];
+      if (chosen.length) this.setState({ editing: { ...draft, places: chosen } });
+    };
+    return html`
+      <div key=${file} class="note ${when === 'এইমাত্র' ? 'fresh in' : ''}">
+        <div class="row">
+          <span class="letter" aria-hidden="true" style=${letterColor(index)}>${firstLetter(placeName(catalog, places[0]).split(' › ')[1])}</span>
+          <div class="grow">
+            ${draft
+              ? html`<input ref=${focus} class="field new" aria-label="নতুন নাম" value=${draft.title}
+                  onInput=${(event) => this.setState({ editing: { ...draft, title: event.target.value } })}
+                  onKeyDown=${(event) => {
+                    if (event.key === 'Enter') save();
+                    if (event.key === 'Escape') this.setState({ editing: null });
+                  }} />`
+              : html`<strong class="name">${title}</strong>`}
+            <span class="small soft">${about.filter(Boolean).join(' · ')}</span>
+          </div>
+          ${draft
+            ? html`<${Round} icon="tick" look="filled" label="ঠিক আছে" onClick=${save} />`
+            : html`<div class="row" style="gap: 0">
+                <${Round} icon="pen" label="নাম বা জায়গা বদলান" onClick=${() => this.setState({ editing: { file, title, places } })} />
+                <${Round} icon="again" label="নতুন version দিন" onClick=${() => this.pick((pdf) => app.replace(note, pdf))} />
+                <${Round} icon="bin" look="danger" label="মুছুন" onClick=${() => app.remove(file)} />
+              </div>`}
+        </div>
+        ${draft && html`<${Places} catalog=${catalog} chosen=${draft.places} toggle=${toggle} />`}
+      </div>`;
+  }
+
+  /** Asks for one PDF. */
+  pick(use) {
+    const input = Object.assign(document.createElement('input'), { type: 'file', accept: 'application/pdf,.pdf' });
+    input.onchange = () => input.files[0] && use(input.files[0]);
+    input.click();
+  }
+}
