@@ -2,75 +2,52 @@
   "version": 1,
   "exams": [
     {
-      "id": "BCS",
-      "name": "বিসিএস",
+      "id": "NCTB",
+      "name": "এনসিটিবি বুকস",
+      "icon": "school",
+      "subjects": [
+        {
+          "id": "Maths",
+          "name": "গণিত"
+        },
+        {
+          "id": "Physics",
+          "name": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "Chemistry",
+          "name": "রসায়ন"
+        }
+      ]
+    },
+    {
+      "id": "HSC",
+      "name": "এইচএসসি বই",
+      "icon": "graduation",
+      "subjects": []
+    },
+    {
+      "id": "Guide",
+      "name": "গাইড বই",
+      "icon": "book",
+      "subjects": []
+    },
+    {
+      "id": "Job",
+      "name": "চাকরির বই",
       "icon": "government",
       "subjects": [
         {
-          "id": "Bangla",
-          "name": "বাংলা"
+          "id": "BCS",
+          "name": "বিসিএস"
         },
         {
-          "id": "English",
-          "name": "ইংরেজি"
+          "id": "Bank",
+          "name": "ব্যাংক"
         },
         {
-          "id": "Bangladesh-Affairs",
-          "name": "বাংলাদেশ বিষয়াবলি"
-        },
-        {
-          "id": "International-Affairs",
-          "name": "আন্তর্জাতিক বিষয়াবলি"
-        },
-        {
-          "id": "Mathematical-Reasoning",
-          "name": "গাণিতিক যুক্তি"
-        },
-        {
-          "id": "General-Science",
-          "name": "সাধারণ বিজ্ঞান"
-        }
-      ]
-    },
-    {
-      "id": "Bank",
-      "name": "ব্যাংক",
-      "icon": "bank",
-      "subjects": [
-        {
-          "id": "English",
-          "name": "ইংরেজি"
-        },
-        {
-          "id": "Maths",
-          "name": "গণিত"
-        },
-        {
-          "id": "General-Knowledge",
-          "name": "সাধারণ জ্ঞান"
-        },
-        {
-          "id": "Computer",
-          "name": "কম্পিউটার"
-        }
-      ]
-    },
-    {
-      "id": "IBA-MBA",
-      "name": "আইবিএ এমবিএ",
-      "icon": "graduation",
-      "subjects": [
-        {
-          "id": "Maths",
-          "name": "গণিত"
-        },
-        {
-          "id": "English",
-          "name": "ইংরেজি"
-        },
-        {
-          "id": "Analytical",
-          "name": "অ্যানালিটিক্যাল"
+          "id": "IBA-MBA",
+          "name": "আইবিএ এমবিএ"
         }
       ]
     }
@@ -79,21 +56,19 @@
     {
       "file": "Maths/গণিত – নবম-দশম শ্রেণি.pdf",
       "in": [
-        "BCS/Mathematical-Reasoning",
-        "Bank/Maths",
-        "IBA-MBA/Maths"
+        "NCTB/Maths"
       ]
     },
     {
       "file": "Physics/পদার্থবিজ্ঞান – নবম-দশম শ্রেণি.pdf",
       "in": [
-        "BCS/General-Science"
+        "NCTB/Physics"
       ]
     },
     {
       "file": "Chemistry/রসায়ন – নবম-দশম শ্রেণি.pdf",
       "in": [
-        "BCS/General-Science"
+        "NCTB/Chemistry"
       ]
     },
     {
@@ -101,9 +76,9 @@
       "file": "BCS/English/n-z3fx7tw9yd.npdf",
       "title": "Barronss 1100 Words",
       "in": [
-        "BCS/English",
-        "IBA-MBA/English",
-        "Bank/English"
+        "Job/BCS",
+        "Job/IBA-MBA",
+        "Job/Bank"
       ],
       "uploaded": "2026-12-23T09:40:44.467Z"
     }
