@@ -6405,6 +6405,21 @@
         "sha256": "091c8134ffcef396cee82ce9fbdcb7fb911ba05849dbbf899df9bc88ed6811a4"
       },
       "cover": "covers/n-re5urmzahp.cover"
+    },
+    {
+      "id": "n-j8jqtnfhtu",
+      "file": "NCTB/Madrasa/Class-7/n-j8jqtnfhtu.npdf",
+      "title": "02. বাংলা ব্যাকরণ ও নির্মিতি",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:50:43.140Z",
+      "stored": {
+        "key": "notes-1/n-310e9a0a8269460dad3e4d5f7f781bf9.npdf",
+        "size": 49519515,
+        "sha256": "97679dbfc2d10730246cf902cfeac31477322f9b901f2ee144d7e37ece6ba5d0"
+      },
+      "cover": "covers/n-j8jqtnfhtu.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
