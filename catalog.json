@@ -3445,6 +3445,22 @@
         "sha256": "420b4d74374ec9dd7379b42b0cc130c3c9e5a8ef77010d9c0126d25877feb5ea"
       },
       "cover": "covers/n-yyhwh9pgjk.cover"
+    },
+    {
+      "id": "n-vj462y5rgf",
+      "file": "NCTB/Bangla/Class-8/n-vj462y5rgf.npdf",
+      "title": "20. সংস্কৃত",
+      "in": [
+        "NCTB/Bangla/Class-8",
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:05:14.137Z",
+      "stored": {
+        "key": "notes-1/n-b642dd7a1a984d098dfc2cbd7ffe8004.npdf",
+        "size": 22494014,
+        "sha256": "2d8226cfc8257b2fd342c82858049de87068d3db939e9f2b5f29bcf082f9f7ab"
+      },
+      "cover": "covers/n-vj462y5rgf.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
