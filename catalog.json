@@ -4057,6 +4057,21 @@
         "sha256": "abe40d7b0fe0c9f7e2762a7f726fa04618a50117620216c3e2585113ddddbc4c"
       },
       "cover": "covers/n-eqapfyq25k.cover"
+    },
+    {
+      "id": "n-avgdqck7cj",
+      "file": "NCTB/Bangla/Class-6/n-avgdqck7cj.npdf",
+      "title": "19. সচিত্র আরবি পাঠ",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:25:22.335Z",
+      "stored": {
+        "key": "notes-1/n-0230bf7146694d0b8df3c8dc857d77b2.npdf",
+        "size": 13919229,
+        "sha256": "41bfa7f522fe92b083945d4cbe4b5cfed076b8f6d35cee05b1ef0c2d82497e7d"
+      },
+      "cover": "covers/n-avgdqck7cj.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
