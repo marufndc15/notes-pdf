@@ -2,7 +2,9 @@
 
 import { Component, h } from './vendor/preact.js';
 import htm from './vendor/htm.js';
-import { browse, countIn, foldersIn, ICONS, outerOf, pathTo, placeName } from './library.js';
+import {
+  areClasses, browse, classNumber, countIn, foldersIn, ICONS, onlyIn, outerOf, pathTo, placeName, sortClasses,
+} from './library.js';
 import { isBig } from './releases.js';
 import { sealedSize } from './seal.js';
 import { bn, day, firstLetter, gigabytes, matches, size } from './text.js';
@@ -21,6 +23,7 @@ const PATHS = {
   down: 'M6 9l6 6 6-6',
   back: 'M15 6l-6 6 6 6',
   next: 'M9 6l6 6-6 6',
+  sort: 'M8 5v14M4.5 15.5 8 19l3.5-3.5M16 19V5M12.5 8.5 16 5l3.5 3.5',
   pen: 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
   again: 'M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4L20 15M20 20v-5h-5',
   bin: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5',
@@ -89,8 +92,7 @@ export function Page({ app, state, config, library, notes }) {
             </div>
           </div>`}
         <${Upload} app=${app} state=${state} catalog=${library.catalog} notes=${notes} />
-        <${Notes} app=${app} catalog=${library.catalog} notes=${notes} removed=${state.removed}
-          chosen=${inside(state.exam, state.subject)} />`}
+        <${Notes} app=${app} catalog=${library.catalog} notes=${notes} removed=${state.removed} />`}
     </main>`;
 }
 
@@ -419,50 +421,90 @@ function Go({ app, state, catalog }) {
     </button>`;
 }
 
-/** The notes, folder by folder. It goes along to the folder that is chosen for uploading. */
+/** "৯টা ফোল্ডার · ২টা নোট", the way the app says what is in a folder. */
+const contents = (folders, notes) => [folders && `${bn(folders)}টা ফোল্ডার`, (notes || !folders) && `${bn(notes)}টা নোট`]
+  .filter(Boolean).join(' · ');
+
+/** The folders and notes the way the app shows them, with buttons to delete what is not needed. */
 class Notes extends Component {
-  state = { at: '', find: '', limit: SHOWN, editing: null };
+  // asking: the folder that is about to be deleted
+  state = { at: '', find: '', limit: SHOWN, editing: null, asking: null, highestFirst: true };
 
   open = (at) => this.setState({ at, find: '', limit: SHOWN, editing: null });
 
-  componentDidUpdate(before) {
-    if (before.chosen !== this.props.chosen) this.open(this.props.chosen);
-  }
-
-  render({ app, catalog, notes, removed }, { at, find, limit }) {
+  render({ app, catalog, notes, removed }, { at, find, limit, asking, highestFirst }) {
     const nameOf = (note) => `${note.title} ${note.places.map((place) => placeName(catalog, place)).join(' ')}`;
     const here = browse(catalog, notes, at);
     const isFinding = find.trim() !== '';
     const found = isFinding ? notes.filter((note) => matches(find.trim(), nameOf(note))) : here.notes;
-    const folders = isFinding ? [] : here.folders;
-    const nothing = !notes.length ? 'এখনো কোনো নোট তোলা হয়নি।'
-      : isFinding ? 'এই নামে কোনো নোট নেই।' : 'এই ফোল্ডারে কোনো নোট নেই।';
+    const folders = isFinding ? [] : sortClasses(here.folders, highestFirst);
+    const outer = outerOf(at);
     return html`
       <section class="card notes">
         <h2>আগে তোলা নোট</h2>
         <input type="search" class="field search" aria-label="নোট খুঁজুন" placeholder="সব ফোল্ডারে খুঁজুন" value=${find}
           onInput=${(event) => this.setState({ find: event.target.value, limit: SHOWN })} />
         ${at && !isFinding && html`
-          <div class="row">
-            <${Round} icon="back" look="filled" label="এক ধাপ পিছনে" onClick=${() => this.open(outerOf(at))} />
-            <strong class="grow">${placeName(catalog, at)}</strong>
+          <div class="place row">
+            <${Round} icon="back" label="এক ধাপ পিছনে" onClick=${() => this.open(outer)} />
+            <div class="grow">
+              <h3>${nameOfLast(catalog, at)}</h3>
+              <p class="small">${[outer && placeName(catalog, outer), contents(folders.length, folders.length ? 0 : found.length)]
+                .filter(Boolean).join(' · ')}</p>
+            </div>
           </div>`}
-        ${folders.length > 0 && html`<div>${folders.map(({ place, count }, i) => html`
-          <button type="button" key=${place} class="folder row" onClick=${() => this.open(place)}>
-            <span class="letter" aria-hidden="true" style=${letterColor(i)}>${firstLetter(nameOfLast(catalog, place))}</span>
-            <span class="grow"><strong>${nameOfLast(catalog, place)}</strong><span class="small soft">${bn(count)}টা নোট</span></span>
-            <${Icon} name="next" />
-          </button>`)}</div>`}
+        ${areClasses(folders) && html`
+          <button type="button" class="pill order" onClick=${() => this.setState({ highestFirst: !highestFirst })}>
+            <${Icon} name="sort" />${highestFirst ? 'বড় ক্লাস আগে' : 'ছোট ক্লাস আগে'}</button>`}
+        ${folders.length > 0 && html`<div class="folders">${folders.map((folder) => this.folder(folder, !at))}</div>`}
         <div>${found.slice(0, limit).map((note) => this.note(app, catalog, note, isFinding ? '' : at))}</div>
-        ${!found.length && !folders.length && html`<p class="soft">${nothing}</p>`}
+        ${!found.length && !folders.length && html`<p class="soft">${isFinding ? 'এই নামে কোনো নোট নেই।' : 'এই ফোল্ডারে কোনো নোট নেই।'}</p>`}
         ${found.length > limit && html`
           <button type="button" class="pill" onClick=${() => this.setState({ limit: limit + SHOWN })}>আরও দেখুন (${bn(found.length - limit)})</button>`}
         ${removed && html`
           <div class="message between undo in" role="status">
-            <span>নোটটা মুছে গেছে</span>
+            <span>${removed.name} মুছে গেছে</span>
             <button type="button" class="pill warn" onClick=${app.undo}>ফিরিয়ে আনুন</button>
           </div>`}
+        ${asking && this.question(app, catalog, notes, asking)}
       </section>`;
+  }
+
+  /** The card of a folder, as in the app. An exam has its picture on it, and no button to delete it. */
+  folder({ place, name, icon, isKnown, folders, notes }, isExam) {
+    const picture = ICONS.includes(icon) ? icon : 'book';
+    const letter = classNumber(name) ?? firstLetter(name);
+    return html`
+      <div key=${place} class="folder">
+        <button type="button" onClick=${() => this.open(place)}>
+          ${isExam
+            ? html`<${Icon} name=${picture} box="96" width="1.4" class="picture" /><span class="badge"><${Icon} name=${picture} box="24" /></span>`
+            : html`<span class="big ${letter.length > 3 ? 'long' : ''}" aria-hidden="true">${letter}</span>`}
+          <strong>${name}</strong>
+          <span class="small">${contents(folders, notes)}</span>
+        </button>
+        ${!isExam && isKnown && html`
+          <${Round} icon="bin" label="${name}: মুছুন" onClick=${() => this.setState({ asking: { place, name } })} />`}
+      </div>`;
+  }
+
+  question(app, catalog, notes, { place, name }) {
+    const [examId, ...ids] = place.split('/');
+    const count = (list) => list.reduce((sum, folder) => sum + 1 + count(folder.folders ?? []), 0);
+    const folders = count(foldersIn(catalog, examId, ids.join('/')));
+    const gone = onlyIn(notes, place).length;
+    const busy = app.isUploadingTo(place);
+    const close = () => this.setState({ asking: null });
+    return html`
+      <dialog class="stack" aria-label="ফোল্ডার মুছবেন?" ref=${(dialog) => dialog && !dialog.open && dialog.showModal()} onClose=${close}>
+        <h2>“${name}” ফোল্ডারটা মুছবেন?</h2>
+        <p>${busy ? 'এই ফোল্ডারে এখন নোট উঠছে। ওঠা শেষ হলে মুছুন।'
+          : folders || gone ? `ভেতরের সবও মুছে যাবে: ${contents(folders, gone)}। অ্যাপেও আর দেখাবে না।`
+            : 'ফোল্ডারটা অ্যাপেও আর দেখাবে না।'}</p>
+        <button type="button" class="pill big" onClick=${close}>না, থাকুক</button>
+        ${!busy && html`
+          <button type="button" class="pill big delete" onClick=${() => { close(); app.removeFolder(place, name); }}>মুছুন</button>`}
+      </dialog>`;
   }
 
   /** One note. In the folder [at] it only tells in which other places it is. */

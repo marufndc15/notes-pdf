@@ -5,7 +5,7 @@
 // so a change can be made again on a newer library when another tab or phone was faster. For the same
 // reason a change to something that is gone does nothing.
 
-import { folderName, titleOf } from './text.js';
+import { digits, folderName, titleOf } from './text.js';
 
 export const ICONS = ['book', 'government', 'bank', 'graduation', 'school', 'medical', 'engineering', 'law',
   'shield', 'globe', 'calculator', 'science'];
@@ -137,24 +137,45 @@ export const countIn = (notes, examId, path) => {
   return notes.filter((note) => note.places.some((place) => isWithin(place, outer))).length;
 };
 
+/** "৯-১০" for "ক্লাস ৯-১০", or nothing when this is not a class. The app does the same. */
+export const classNumber = (name) =>
+  name.trim().match(/^(?:ক্লাস|শ্রেণি|class)\s*(\p{Nd}+(?:\s*[-–]\s*\p{Nd}+)?)$/iu)?.[1];
+const classOf = (name) => parseInt(digits(classNumber(name) ?? ''), 10);
+
+/** Whether there are classes among the folders, so that there is an order to choose. */
+export const areClasses = (folders) => folders.filter(({ name }) => classNumber(name)).length > 1;
+
+/** Puts classes in order, with the other folders after them, the way the app does. */
+export function sortClasses(folders, highestFirst) {
+  if (!areClasses(folders)) return folders;
+  const classes = folders.filter(({ name }) => classNumber(name)).sort((a, b) => classOf(a.name) - classOf(b.name));
+  return [...(highestFirst ? classes.reverse() : classes), ...folders.filter(({ name }) => !classNumber(name))];
+}
+
 /**
- * What is at a place, for looking through the notes: the notes right there, and the folders with notes
- * in them, in the order of the catalog. The place '' has the exams. A folder that is not in the catalog
- * comes last, so that every note can be found.
+ * What the app shows at a place: the folders there, empty ones too, and the notes right there. The
+ * place '' has the exams. A folder that is not in the catalog comes last, so that every note can be found.
  */
 export function browse(catalog, notes, at) {
   const start = at ? `${at}/` : '';
   const [examId, ...ids] = namesIn(at);
-  const order = (at ? foldersIn(catalog, examId, ids.join('/')) : catalog.exams).map(({ id }) => id);
-  const counts = new Map();
-  for (const { places } of notes) {
-    const inner = places.filter((place) => place.startsWith(start)).map((place) => place.slice(start.length).split('/')[0]);
-    for (const id of new Set(inner)) counts.set(id, (counts.get(id) ?? 0) + 1);
-  }
-  const rank = (id) => (order.includes(id) ? order.indexOf(id) : order.length);
+  const known = at ? foldersIn(catalog, examId, ids.join('/')) : catalog.exams;
+  const used = notes.flatMap(({ places }) => places).filter((place) => place.startsWith(start))
+    .map((place) => place.slice(start.length).split('/')[0]);
+  const all = new Set([...known.map(({ id }) => id), ...used]);
   return {
-    folders: [...counts].map(([id, count]) => ({ place: start + id, count })).sort((a, b) =>
-      rank(lastOf(a.place)) - rank(lastOf(b.place))),
+    folders: [...all].map((id) => {
+      const place = start + id;
+      const folder = known.find((f) => f.id === id);
+      return {
+        place,
+        name: placeName(catalog, place).split(' › ').at(-1),
+        icon: folder?.icon,
+        isKnown: !!folder,
+        folders: (folder?.subjects ?? folder?.folders ?? []).length,
+        notes: notes.filter(({ places }) => places.some((p) => isWithin(p, place))).length,
+      };
+    }),
     notes: notes.filter(({ places }) => places.includes(at)),
   };
 }
@@ -180,6 +201,32 @@ export const hasNote = ({ catalog, files }, file) =>
 
 /** The files in the storage that belong to a note. */
 export const storedKeys = ({ catalog }) => catalog.notes.flatMap((note) => note.stored?.key ?? []);
+
+/** The notes that are only in a folder, so that they go when it goes. */
+export const onlyIn = (notes, place) => notes.filter((note) => note.places.every((p) => isWithin(p, place)));
+
+/** Removes a folder with all that is in it. A note that is in another folder too stays there. */
+export const removeFolder = (examId, path) => (library) => {
+  const outer = `${examId}/${path}`;
+  const notes = notesOf(library);
+  const gone = new Set(onlyIn(notes, outer).map(({ file }) => file));
+  let next = library;
+  for (const { file, places } of notes) {
+    if (gone.has(file)) next = removeNote(file)(next);
+    else if (places.some((p) => isWithin(p, outer))) next = editNote(file, { in: places.filter((p) => !isWithin(p, outer)) })(next);
+  }
+  return changeFolders(next, examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
+};
+
+/** Takes back the removal of a folder: gives it all that [before] had in it. */
+export const restoreFolder = (examId, path, before) => (library) => {
+  const beside = foldersIn(before.catalog, examId, outerOf(path));
+  const at = beside.findIndex((folder) => folder.id === lastOf(path));
+  const back = changeFolders(library, examId, outerOf(path), (folders) =>
+    (at < 0 || folders.some((f) => f.id === lastOf(path)) ? folders : folders.toSpliced(at, 0, beside[at])));
+  return notesOf(before).filter(({ places }) => places.some((p) => isWithin(p, `${examId}/${path}`)))
+    .reduce((next, { file }) => restoreNote(file, before)(next), back);
+};
 
 /** Changes what the catalog says about a PDF, also when it says nothing yet. */
 export const editNote = (file, change) => (library) => {

@@ -5,8 +5,8 @@ import { config } from './config.js';
 import { GitHubStore, StoreError } from './github.js';
 import {
   addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, hasNote, isWithin, moveExamUp,
-  moveFolderUp, newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeNote, removePlace, replaceNote,
-  restoreNote, storedKeys,
+  moveFolderUp, newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeFolder, removeNote, removePlace,
+  replaceNote, restoreFolder, restoreNote, storedKeys,
 } from './library.js';
 import { ReleaseFiles } from './releases.js';
 import { readLock, seal, sealedSize } from './seal.js';
@@ -50,7 +50,7 @@ class App extends Component {
     exam: '',
     subject: '', // the path of the chosen folder inside the exam, such as "Bangla/Class-9"
     also: [],
-    removed: null, // the last note that was deleted: { file, before }
+    removed: null, // the last note or folder that was deleted: { name, putBack }
   };
 
   // Changes are quick to follow each other, and setState is late: this has the newest state.
@@ -200,11 +200,11 @@ class App extends Component {
   moveFolderUp = (exam, path) => this.change(`Move the folder ${exam}/${path}`, moveFolderUp(exam, path));
 
   /** Whether an exam or folder can go: nothing is in it, and nothing is on its way there. */
-  isEmpty = (notes, examId, path) => {
-    const outer = path ? `${examId}/${path}` : examId;
-    return countIn(notes, examId, path) === 0 &&
-      !this.now.queue.some((item) => item.status === 'up' && item.places.some((place) => isWithin(place, outer)));
-  };
+  isEmpty = (notes, examId, path) =>
+    countIn(notes, examId, path) === 0 && !this.isUploadingTo(path ? `${examId}/${path}` : examId);
+
+  isUploadingTo = (outer) =>
+    this.now.queue.some((item) => item.status === 'up' && item.places.some((place) => isWithin(place, outer)));
 
   removePlace = (exam, path) => {
     this.change(`Remove ${path ? `the folder ${exam}/${path}` : `the exam ${exam}`}`, removePlace(exam, path));
@@ -328,18 +328,34 @@ class App extends Component {
   editNote = (file, { title, places }) => this.change('Change a note', editNote(file, { title, in: places }));
 
   remove = (file) => {
-    clearTimeout(this.forget);
     const before = this.library();
     this.change('Remove a note', removeNote(file));
-    this.set({ removed: { file, before } });
-    this.forget = setTimeout(() => this.set({ removed: null }), UNDO_TIME);
+    this.offerUndo('নোটটা', () => this.change('Put a note back', restoreNote(file, before)));
   };
+
+  /** Removes a folder and all that is in it. [place] begins with the exam. */
+  removeFolder = (place, name) => {
+    if (this.isUploadingTo(place)) return;
+    const before = this.library();
+    const [exam, ...ids] = place.split('/');
+    const path = ids.join('/');
+    this.change(`Remove the folder ${place}`, removeFolder(exam, path));
+    this.choose(this.now.exam, this.now.subject);
+    this.offerUndo(`“${name}” ফোল্ডারটা`, () =>
+      this.change(`Put the folder ${place} back`, restoreFolder(exam, path, before)));
+  };
+
+  offerUndo(name, putBack) {
+    clearTimeout(this.forget);
+    this.set({ removed: { name, putBack } });
+    this.forget = setTimeout(() => this.set({ removed: null }), UNDO_TIME);
+  }
 
   undo = () => {
     clearTimeout(this.forget);
-    const { file, before } = this.now.removed;
+    const { putBack } = this.now.removed;
     this.set({ removed: null });
-    this.change('Put a note back', restoreNote(file, before));
+    putBack();
   };
 
   render(_, state) {

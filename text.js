@@ -32,8 +32,8 @@ export function titleOf(fileName) {
 }
 
 /** Bengali letters such as য় can be typed in two ways, and digits in two scripts. */
-const digit = (text) => text.replace(/[০-৯]/g, (c) => DIGITS.indexOf(c));
-const plain = (text) => digit(text.normalize('NFC')).toLowerCase();
+export const digits = (text) => text.replace(/[০-৯]/g, (c) => DIGITS.indexOf(c));
+const plain = (text) => digits(text.normalize('NFC')).toLowerCase();
 
 export function matches(query, text) {
   const searched = plain(text);
@@ -54,7 +54,7 @@ const LATIN = {
 
 /** A folder name in Latin letters: "Praimari-Shikshk" for "প্রাইমারি শিক্ষক". Nobody sees it in the app. */
 export function folderName(name, taken) {
-  const latin = Array.from(name.normalize('NFC'), (c) => LATIN[c] ?? digit(c)).join('')
+  const latin = Array.from(name.normalize('NFC'), (c) => LATIN[c] ?? digits(c)).join('')
     .normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/gi, ' ').trim()
     .split(' ').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join('-').slice(0, 40);
   const base = latin || 'Folder';
