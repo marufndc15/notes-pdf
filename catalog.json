@@ -5120,6 +5120,21 @@
         "sha256": "f7d3fa664e026bde13ae07026785173bd817b00cfd3bc6f18c925b2be8652ad0"
       },
       "cover": "covers/n-qjv8d2j7ap.cover"
+    },
+    {
+      "id": "n-q59w9m39ee",
+      "file": "NCTB/Bangla/Class-4/n-q59w9m39ee.npdf",
+      "title": "11. বাংলাদেশের সংস্কৃতি",
+      "in": [
+        "NCTB/Bangla/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:53:59.313Z",
+      "stored": {
+        "key": "notes-1/n-b16933e7d0274786af2b28b748e26857.npdf",
+        "size": 34675756,
+        "sha256": "1ea4e5506865efded223f63a16dc8d38ef2758c12c5e570492067945075fdd6d"
+      },
+      "cover": "covers/n-q59w9m39ee.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
