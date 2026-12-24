@@ -5925,6 +5925,21 @@
         "sha256": "7573ae70aef2cd33fee98f90e167a029f92c7c7476bcf1725c5df4f710bcf556"
       },
       "cover": "covers/n-xs6c2dy3wf.cover"
+    },
+    {
+      "id": "n-rgpufgqw9m",
+      "file": "NCTB/Madrasa/Class-9-10/n-rgpufgqw9m.npdf",
+      "title": "08. শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:23:54.599Z",
+      "stored": {
+        "key": "notes-1/n-ee5ef2d170d9489dab4fb88a37186ea1.npdf",
+        "size": 39447800,
+        "sha256": "c9aaa77d56846a3193e6629e46da3fecd8b78b09c62c21ebdb693bbde3d0b9a4"
+      },
+      "cover": "covers/n-rgpufgqw9m.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
