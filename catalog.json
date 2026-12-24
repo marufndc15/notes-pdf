@@ -8070,6 +8070,21 @@
         "sha256": "d422fdcedfec55f34fb1daa7821c0b0040ab360a6512875f7fcbb9dee8c16e61"
       },
       "cover": "covers/n-r8wcpu2wph.cover"
+    },
+    {
+      "id": "n-4snzghmg4w",
+      "file": "NCTB/Technical/Class-9-10/n-4snzghmg4w.npdf",
+      "title": "54. আর্কিটেকচারাল ড্রাফটিং উইথ ক্যাড-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:38:59.203Z",
+      "stored": {
+        "key": "notes-1/n-f15341738c6e489eb9c38a5ae0d19074.npdf",
+        "size": 44020404,
+        "sha256": "3fce36314caf024968bb98f59bf8beddf8dc073926b7fd4da43503333d0c6cf3"
+      },
+      "cover": "covers/n-4snzghmg4w.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
