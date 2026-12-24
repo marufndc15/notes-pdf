@@ -4117,6 +4117,21 @@
         "sha256": "0639ca0f071194d0ed0f9958b3df5aabf29cf02df9037f6123dfed5be3622b21"
       },
       "cover": "covers/n-mkpmzxfgpg.cover"
+    },
+    {
+      "id": "n-7xj3wugkwe",
+      "file": "NCTB/Bangla/Class-6/n-7xj3wugkwe.npdf",
+      "title": "01. চারুপাঠ",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:26:13.147Z",
+      "stored": {
+        "key": "notes-1/n-2ddffaa53d3a4d00a9082c15445c128a.npdf",
+        "size": 27120960,
+        "sha256": "b25324d6f28bba99139e6442257d8e549fb0cfd4082754f39882b7958fe0d2e4"
+      },
+      "cover": "covers/n-7xj3wugkwe.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
