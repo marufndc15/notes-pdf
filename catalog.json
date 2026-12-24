@@ -43,12 +43,8 @@
               "name": "ক্লাস ৮"
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯"
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০"
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০"
             }
           ]
         },
@@ -89,12 +85,8 @@
               "name": "ক্লাস ৮"
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯"
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০"
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০"
             }
           ]
         },
@@ -135,12 +127,8 @@
               "name": "ক্লাস ৮"
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯"
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০"
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০"
             }
           ]
         },
@@ -161,8 +149,8 @@
               "name": "ক্লাস ৮"
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯"
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০"
             }
           ]
         }
@@ -751,146 +739,8 @@
               ]
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯",
-              "folders": [
-                {
-                  "id": "Bangla-Literature",
-                  "name": "বাংলা সাহিত্য"
-                },
-                {
-                  "id": "Bangla-Sahapath",
-                  "name": "বাংলা সহপাঠ"
-                },
-                {
-                  "id": "Bangla-Grammar",
-                  "name": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি"
-                },
-                {
-                  "id": "English-for-Today",
-                  "name": "English For Today"
-                },
-                {
-                  "id": "English-Grammar",
-                  "name": "English Grammar and Composition"
-                },
-                {
-                  "id": "Maths",
-                  "name": "গণিত"
-                },
-                {
-                  "id": "ICT",
-                  "name": "তথ্য ও যোগাযোগ প্রযুক্তি"
-                },
-                {
-                  "id": "Science",
-                  "name": "বিজ্ঞান"
-                },
-                {
-                  "id": "Physics",
-                  "name": "পদার্থবিজ্ঞান"
-                },
-                {
-                  "id": "Chemistry",
-                  "name": "রসায়ন"
-                },
-                {
-                  "id": "Biology",
-                  "name": "জীববিজ্ঞান"
-                },
-                {
-                  "id": "Higher-Maths",
-                  "name": "উচ্চতর গণিত"
-                },
-                {
-                  "id": "Geography",
-                  "name": "ভূগোল ও পরিবেশ"
-                },
-                {
-                  "id": "Economics",
-                  "name": "অর্থনীতি"
-                },
-                {
-                  "id": "Agriculture",
-                  "name": "কৃষিশিক্ষা"
-                },
-                {
-                  "id": "Home-Science",
-                  "name": "গার্হস্থ্যবিজ্ঞান"
-                },
-                {
-                  "id": "Civics",
-                  "name": "পৌরনীতি ও নাগরিকতা"
-                },
-                {
-                  "id": "Accounting",
-                  "name": "হিসাববিজ্ঞান"
-                },
-                {
-                  "id": "Finance-and-Banking",
-                  "name": "ফিন্যান্স ও ব্যাংকিং"
-                },
-                {
-                  "id": "Business-Entrepreneurship",
-                  "name": "ব্যবসায় উদ্যোগ"
-                },
-                {
-                  "id": "Islamic-Studies",
-                  "name": "ইসলাম শিক্ষা"
-                },
-                {
-                  "id": "Hindu-Studies",
-                  "name": "হিন্দুধর্ম শিক্ষা"
-                },
-                {
-                  "id": "Buddhist-Studies",
-                  "name": "বৌদ্ধধর্ম শিক্ষা"
-                },
-                {
-                  "id": "Christian-Studies",
-                  "name": "খ্রীষ্টধর্ম শিক্ষা"
-                },
-                {
-                  "id": "Career-Education",
-                  "name": "ক্যারিয়ার শিক্ষা"
-                },
-                {
-                  "id": "Bangladesh-and-Global-Studies",
-                  "name": "বাংলাদেশ ও বিশ্বপরিচয়"
-                },
-                {
-                  "id": "Arts-and-Crafts",
-                  "name": "চারু ও কারুকলা"
-                },
-                {
-                  "id": "History",
-                  "name": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা"
-                },
-                {
-                  "id": "Physical-Education",
-                  "name": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা"
-                },
-                {
-                  "id": "Arabic",
-                  "name": "আরবি"
-                },
-                {
-                  "id": "Sanskrit",
-                  "name": "সংস্কৃত"
-                },
-                {
-                  "id": "Pali",
-                  "name": "পালি"
-                },
-                {
-                  "id": "Music",
-                  "name": "সংগীত"
-                }
-              ]
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০",
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০",
               "folders": [
                 {
                   "id": "Bangla-Literature",
@@ -1485,146 +1335,8 @@
               ]
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯",
-              "folders": [
-                {
-                  "id": "Bangla-Literature",
-                  "name": "বাংলা সাহিত্য"
-                },
-                {
-                  "id": "Bangla-Sahapath",
-                  "name": "বাংলা সহপাঠ"
-                },
-                {
-                  "id": "Bangla-Grammar",
-                  "name": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি"
-                },
-                {
-                  "id": "English-for-Today",
-                  "name": "English For Today"
-                },
-                {
-                  "id": "English-Grammar",
-                  "name": "English Grammar and Composition"
-                },
-                {
-                  "id": "Maths",
-                  "name": "Mathematics"
-                },
-                {
-                  "id": "ICT",
-                  "name": "Information And Communication Technology"
-                },
-                {
-                  "id": "Science",
-                  "name": "Science"
-                },
-                {
-                  "id": "Physics",
-                  "name": "Physics"
-                },
-                {
-                  "id": "Chemistry",
-                  "name": "Chemistry"
-                },
-                {
-                  "id": "Biology",
-                  "name": "Biology"
-                },
-                {
-                  "id": "Higher-Maths",
-                  "name": "Higher Mathematics"
-                },
-                {
-                  "id": "Geography",
-                  "name": "Geography and Environment"
-                },
-                {
-                  "id": "Economics",
-                  "name": "Economics"
-                },
-                {
-                  "id": "Agriculture",
-                  "name": "Agriculture Studies"
-                },
-                {
-                  "id": "Home-Science",
-                  "name": "Home Science"
-                },
-                {
-                  "id": "Civics",
-                  "name": "Civics and Citizenship"
-                },
-                {
-                  "id": "Accounting",
-                  "name": "Accounting"
-                },
-                {
-                  "id": "Finance-and-Banking",
-                  "name": "Finance and Banking"
-                },
-                {
-                  "id": "Business-Entrepreneurship",
-                  "name": "Business Entrepreneurship"
-                },
-                {
-                  "id": "Islamic-Studies",
-                  "name": "Islamic Studies"
-                },
-                {
-                  "id": "Hindu-Studies",
-                  "name": "Hindu Religion Studies"
-                },
-                {
-                  "id": "Buddhist-Studies",
-                  "name": "Buddhist Religion Studies"
-                },
-                {
-                  "id": "Christian-Studies",
-                  "name": "Christian Religion Studies"
-                },
-                {
-                  "id": "Career-Education",
-                  "name": "Career Education"
-                },
-                {
-                  "id": "Bangladesh-and-Global-Studies",
-                  "name": "Bangladesh And Global Studies"
-                },
-                {
-                  "id": "Arts-and-Crafts",
-                  "name": "Arts and Crafts"
-                },
-                {
-                  "id": "History",
-                  "name": "History of Bangladesh and World Civilization"
-                },
-                {
-                  "id": "Physical-Education",
-                  "name": "Physical Education, Health Science and Sports"
-                },
-                {
-                  "id": "Arabic",
-                  "name": "আরবি"
-                },
-                {
-                  "id": "Sanskrit",
-                  "name": "সংস্কৃত"
-                },
-                {
-                  "id": "Pali",
-                  "name": "পালি"
-                },
-                {
-                  "id": "Music",
-                  "name": "সংগীত"
-                }
-              ]
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০",
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০",
               "folders": [
                 {
                   "id": "Bangla-Literature",
@@ -2151,102 +1863,8 @@
               ]
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯",
-              "folders": [
-                {
-                  "id": "Bangla-Literature",
-                  "name": "বাংলা সাহিত্য"
-                },
-                {
-                  "id": "Bangla-Grammar",
-                  "name": "বাংলা ভাষার ব্যাকরণ ও নির্মিতি"
-                },
-                {
-                  "id": "English-for-Today",
-                  "name": "English For Today"
-                },
-                {
-                  "id": "English-Grammar",
-                  "name": "English Grammar and Composition"
-                },
-                {
-                  "id": "Maths",
-                  "name": "গণিত"
-                },
-                {
-                  "id": "Bangladesh-and-Global-Studies",
-                  "name": "বাংলাদেশ ও বিশ্বপরিচয়"
-                },
-                {
-                  "id": "ICT",
-                  "name": "তথ্য ও যোগাযোগ প্রযুক্তি"
-                },
-                {
-                  "id": "Physical-Education",
-                  "name": "শারীরিক শিক্ষা, স্বাস্থ্যবিজ্ঞান ও খেলাধুলা"
-                },
-                {
-                  "id": "Career-Education",
-                  "name": "ক্যারিয়ার শিক্ষা"
-                },
-                {
-                  "id": "Physics",
-                  "name": "পদার্থবিজ্ঞান"
-                },
-                {
-                  "id": "Chemistry",
-                  "name": "রসায়ন"
-                },
-                {
-                  "id": "Biology",
-                  "name": "জীববিজ্ঞান"
-                },
-                {
-                  "id": "Higher-Maths",
-                  "name": "উচ্চতর গণিত"
-                },
-                {
-                  "id": "Civics",
-                  "name": "পৌরনীতি ও নাগরিকতা"
-                },
-                {
-                  "id": "Home-Science",
-                  "name": "গার্হস্থ্যবিজ্ঞান"
-                },
-                {
-                  "id": "Agriculture",
-                  "name": "কৃষিশিক্ষা"
-                },
-                {
-                  "id": "Quran-and-Tajvid",
-                  "name": "কুরআন মাজিদ ও তাজভিদ"
-                },
-                {
-                  "id": "Aqaid-and-Fiqh",
-                  "name": "আকাইদ ও ফিকহ"
-                },
-                {
-                  "id": "Arabic-Communication",
-                  "name": "আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ"
-                },
-                {
-                  "id": "Arabic-Grammar",
-                  "name": "কাওয়াইদুল লুগাতিল আরাবিয়্যাহ"
-                },
-                {
-                  "id": "Hadith",
-                  "name": "হাদিস শরিফ"
-                },
-                {
-                  "id": "Islamic-History",
-                  "name": "ইসলামের ইতিহাস"
-                }
-              ]
-            },
-            {
-              "id": "Class-10",
-              "name": "ক্লাস ১০",
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০",
               "folders": [
                 {
                   "id": "Bangla-Literature",
@@ -2375,8 +1993,8 @@
               ]
             },
             {
-              "id": "Class-9",
-              "name": "ক্লাস ৯",
+              "id": "Class-9-10",
+              "name": "ক্লাস ৯-১০",
               "folders": [
                 {
                   "id": "Agro-Based-Food",
