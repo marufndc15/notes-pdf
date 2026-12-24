@@ -3403,5 +3403,8 @@
       }
     }
   ],
-  "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
+  "storage": "https://github.com/marufndc15/notes-pdf/releases/download/",
+  "hidden": [
+    "Guide"
+  ]
 }
