@@ -7140,6 +7140,21 @@
         "sha256": "2404a6019ef44c62d9704044fc20cb856d46feb01f6bdf54388e3ce78f37bf48"
       },
       "cover": "covers/n-n3557f85e5.cover"
+    },
+    {
+      "id": "n-py3gedp9zg",
+      "file": "NCTB/Madrasa/Class-4/n-py3gedp9zg.npdf",
+      "title": "04. বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-4"
+      ],
+      "uploaded": "2026-12-24T18:12:44.434Z",
+      "stored": {
+        "key": "notes-1/n-df94f9350eec41e8b4c288a5f2b8616e.npdf",
+        "size": 50200311,
+        "sha256": "bb2623134005cf9e565e019978ee09b41428b04c2a32274b6c8ad095fe38ccd9"
+      },
+      "cover": "covers/n-py3gedp9zg.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
