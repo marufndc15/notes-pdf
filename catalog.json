@@ -6270,6 +6270,21 @@
         "sha256": "4351970906640167b4d93dffebc64c04702750d32836ad03e0c3860dd3c5017f"
       },
       "cover": "covers/n-7brhqmar3n.cover"
+    },
+    {
+      "id": "n-nmzvqc24pq",
+      "file": "NCTB/Madrasa/Class-8/n-nmzvqc24pq.npdf",
+      "title": "09. কর্ম ও জীবনমুখী শিক্ষা",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:46:20.272Z",
+      "stored": {
+        "key": "notes-1/n-81b3875bf5574d469272d4d99ad71202.npdf",
+        "size": 17528466,
+        "sha256": "efdc9b87cbc73be17e948461283147bc827eca5c82eb6a867860bc500b3ae5e4"
+      },
+      "cover": "covers/n-nmzvqc24pq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
