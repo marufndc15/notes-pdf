@@ -6000,6 +6000,21 @@
         "sha256": "92bcee6fa865c772ad595dacaedcd051f812ce885acedd325bc2f70ede4b5f25"
       },
       "cover": "covers/n-jwqnxmj8wx.cover"
+    },
+    {
+      "id": "n-9wyfhrhgmg",
+      "file": "NCTB/Madrasa/Class-9-10/n-9wyfhrhgmg.npdf",
+      "title": "13. উচ্চতর গণিত",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:29:01.614Z",
+      "stored": {
+        "key": "notes-1/n-3d29e4dfc080482e86d735939093bc29.npdf",
+        "size": 101044546,
+        "sha256": "41acd7998dfc5e19f60314a29877b3d16c98d8166515ce02dd5943c52d457141"
+      },
+      "cover": "covers/n-9wyfhrhgmg.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
