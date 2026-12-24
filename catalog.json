@@ -5000,6 +5000,21 @@
         "sha256": "02e063b1f4312f4e059b9b9d76ca9a56d359c14b4feb834d691c7f6748d1967d"
       },
       "cover": "covers/n-mtqnbjufb5.cover"
+    },
+    {
+      "id": "n-zbg4ytn4gq",
+      "file": "NCTB/English/Class-4/n-zbg4ytn4gq.npdf",
+      "title": "05. Bangladesh and Global Studies",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:51:03.293Z",
+      "stored": {
+        "key": "notes-1/n-afe4c9d619214922a71a83d3b986a3f2.npdf",
+        "size": 10517428,
+        "sha256": "3de4cb3e03e2e73f2c32efbde7891209d06dc8249ff81c4d68497ebe0e8ad02f"
+      },
+      "cover": "covers/n-zbg4ytn4gq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
