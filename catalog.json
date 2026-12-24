@@ -4396,6 +4396,21 @@
         "sha256": "921731b1fb8bef5fe96f91da02b0d2f69fbbe8236cf4b00b8fd49c064b9cc5d2"
       },
       "cover": "covers/n-ehd49w99u2.cover"
+    },
+    {
+      "id": "n-vkh874aymf",
+      "file": "NCTB/English/Class-6/n-vkh874aymf.npdf",
+      "title": "06. Mathematics",
+      "in": [
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:36:30.452Z",
+      "stored": {
+        "key": "notes-1/n-cc6538edfef044fd9233efdfbe3d1cbe.npdf",
+        "size": 30851528,
+        "sha256": "11253bd930da848a1d7e78f7d564940f33c2c466722a99f02d185e67d17185ce"
+      },
+      "cover": "covers/n-vkh874aymf.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
