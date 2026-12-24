@@ -8190,6 +8190,21 @@
         "sha256": "c89238aecd766457043c9ed08ec2cdb810adc8de89ee35cf1b8a727ded8217ae"
       },
       "cover": "covers/n-ed56k7fa7u.cover"
+    },
+    {
+      "id": "n-k39hfnjvh8",
+      "file": "Guide/Bangla/Class-9-10/Physics/n-k39hfnjvh8.npdf",
+      "title": "06. অধ্যায় ৬ বস্তুর ওপর তাপের প্রভাব",
+      "in": [
+        "Guide/Bangla/Class-9-10/Physics"
+      ],
+      "uploaded": "2026-12-24T18:56:18.732Z",
+      "stored": {
+        "key": "notes-1/n-158b200999c547dc8c1c0dc0d5451734.npdf",
+        "size": 1008005,
+        "sha256": "8e22d20c3baec22d5892f697741da47e7fdbe68842c3b865e6b94357d2f1e834"
+      },
+      "cover": "covers/n-k39hfnjvh8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
