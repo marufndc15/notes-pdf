@@ -6540,6 +6540,21 @@
         "sha256": "bdb2ee6edc7fcf77ad4ad026dfc9cc917f24577dcea421bf3b9e0b684c20943f"
       },
       "cover": "covers/n-cq5ne9j3h3.cover"
+    },
+    {
+      "id": "n-cyvu57eeqd",
+      "file": "NCTB/Madrasa/Class-7/n-cyvu57eeqd.npdf",
+      "title": "11. গার্হস্থ্য বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:53:55.074Z",
+      "stored": {
+        "key": "notes-1/n-6d81d169021c4a8881057f22048bcb4c.npdf",
+        "size": 68502639,
+        "sha256": "670edf11e7ff470a6749d65ffdeaee3b469055b9daa20ecb549b401a10872112"
+      },
+      "cover": "covers/n-cyvu57eeqd.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
