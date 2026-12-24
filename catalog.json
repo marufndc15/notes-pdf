@@ -2722,6 +2722,20 @@
         "size": 37842077,
         "sha256": "0566d1fbcf685b2f740c04697feeb2b85423af1947d4ad3ae7ea4aed97a024b8"
       }
+    },
+    {
+      "id": "n-hyhch5qgnh",
+      "file": "NCTB/English/Class-9-10/n-hyhch5qgnh.npdf",
+      "title": "28. History of Bangladesh and World Civilization",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:58:59.535Z",
+      "stored": {
+        "key": "notes-1/n-0c771bfab83f4a4bb8a9c4af8696d756.npdf",
+        "size": 61039283,
+        "sha256": "02836e2748bcbe19fbc01c49437706dcd6f41712efd3efcf38a7173eb57f0100"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
