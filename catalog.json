@@ -3461,6 +3461,22 @@
         "sha256": "2d8226cfc8257b2fd342c82858049de87068d3db939e9f2b5f29bcf082f9f7ab"
       },
       "cover": "covers/n-vj462y5rgf.cover"
+    },
+    {
+      "id": "n-8rnx4whu9f",
+      "file": "NCTB/Bangla/Class-8/n-8rnx4whu9f.npdf",
+      "title": "21.পালি",
+      "in": [
+        "NCTB/Bangla/Class-8",
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:05:44.947Z",
+      "stored": {
+        "key": "notes-1/n-591ce46a58884b63afa0c0241f9a7f48.npdf",
+        "size": 44866307,
+        "sha256": "7b0a31b6a68b643f6770e00efab5b9537b0338e8ceefca6e2173d9ff717d9dc3"
+      },
+      "cover": "covers/n-8rnx4whu9f.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
