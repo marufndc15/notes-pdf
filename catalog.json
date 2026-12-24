@@ -7110,6 +7110,21 @@
         "sha256": "bda9232cbe809aeeb49c63b10a1544b46bb4c79df7eda8c3de34fa704afe3850"
       },
       "cover": "covers/n-ed8a9uyrnf.cover"
+    },
+    {
+      "id": "n-csfw3maha4",
+      "file": "NCTB/Madrasa/Class-4/n-csfw3maha4.npdf",
+      "title": "06. কুরআন মাজিদ ও তাজভিদ",
+      "in": [
+        "NCTB/Madrasa/Class-4"
+      ],
+      "uploaded": "2026-12-24T18:10:58.073Z",
+      "stored": {
+        "key": "notes-1/n-9f80a3cd565642c09676c090b33d99d5.npdf",
+        "size": 21634531,
+        "sha256": "e0c72f6d5845ab0aef9aeec4d5947c582ab7ae3d0c6a180d7d8c930217d16731"
+      },
+      "cover": "covers/n-csfw3maha4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
