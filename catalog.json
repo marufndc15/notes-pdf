@@ -2330,6 +2330,20 @@
         "size": 87562429,
         "sha256": "0ed63a86dc77dc5aa8f11aa9a9535d2059a058ed4611e7056b101e09f9027929"
       }
+    },
+    {
+      "id": "n-qmyfwwsn55",
+      "file": "NCTB/Bangla/Class-9-10/n-qmyfwwsn55.npdf",
+      "title": "06. Secondary (BV)-2026 Class 9-10 Math compressed",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:38:14.759Z",
+      "stored": {
+        "key": "notes-1/n-eda022a78e0d466f9e985666c96d2cc6.npdf",
+        "size": 106267524,
+        "sha256": "2a573a648149053b0600e5886b4fdc529b7e6e109a669c2fd3ab4e4f8d135506"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
