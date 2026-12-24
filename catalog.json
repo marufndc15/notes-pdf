@@ -4321,6 +4321,21 @@
         "sha256": "f66c91c52763402561c849593675fa1ce14822a4d1b5305eea9ce9e18a969895"
       },
       "cover": "covers/n-umtwvsdxkb.cover"
+    },
+    {
+      "id": "n-j3dg9xafb3",
+      "file": "NCTB/Bangla/Class-6/n-j3dg9xafb3.npdf",
+      "title": "14. চারু ও কারুকলা",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:33:34.586Z",
+      "stored": {
+        "key": "notes-1/n-a57ac444e77d483cab1c60a1b8bd7fd6.npdf",
+        "size": 14344256,
+        "sha256": "9d88d0a1f057d42d56214f2b380e949c2d394a16caf14e8b2a577bc0f9fba507"
+      },
+      "cover": "covers/n-j3dg9xafb3.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
