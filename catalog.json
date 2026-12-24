@@ -7215,6 +7215,21 @@
         "sha256": "e38f827bcccfbbcb92cc0a8a5bafe43f463816217f9a08e2e84bcc858b32f5d9"
       },
       "cover": "covers/n-2te286g4x3.cover"
+    },
+    {
+      "id": "n-5faqa8pkte",
+      "file": "NCTB/Madrasa/Class-3/n-5faqa8pkte.npdf",
+      "title": "05. বাংলাদেশ ও বিশ্বপরিচয়",
+      "in": [
+        "NCTB/Madrasa/Class-3"
+      ],
+      "uploaded": "2026-12-24T18:14:00.169Z",
+      "stored": {
+        "key": "notes-1/n-d687b4a8898946e49ea9d77f6c5997f2.npdf",
+        "size": 39930976,
+        "sha256": "0713667d6a0c8054580ebda4b83c293257767449ebd7ab1e149aed7f873bb396"
+      },
+      "cover": "covers/n-5faqa8pkte.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
