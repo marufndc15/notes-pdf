@@ -2666,6 +2666,20 @@
         "size": 38137188,
         "sha256": "c6edb03d15bc22aa13515febb4de3af685b7c8673757075d9c787e148ba5689e"
       }
+    },
+    {
+      "id": "n-b7wfz5pp2g",
+      "file": "NCTB/English/Class-9-10/n-b7wfz5pp2g.npdf",
+      "title": "24. Cristian Religion Studies",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:57:32.247Z",
+      "stored": {
+        "key": "notes-1/n-49630e1bf728439a85fa93da7674a7be.npdf",
+        "size": 31353751,
+        "sha256": "2a9a07a2895ec2c2075514050212f08e6a2068f1a95acd0c482757f90ed2449f"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
