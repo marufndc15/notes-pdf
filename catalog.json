@@ -3103,6 +3103,20 @@
         "size": 91959785,
         "sha256": "339b2ec03d8e36324fb6a1b36ab0cd339050d7fa5dd403d2c53a93b803fc7c80"
       }
+    },
+    {
+      "id": "n-zxfz4wwqxr",
+      "file": "NCTB/Bangla/Class-9-10/n-zxfz4wwqxr.npdf",
+      "title": "09. পদার্থবিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:41:24.624Z",
+      "stored": {
+        "key": "notes-1/n-c3aaa2d68f194554a087b7c0f8d3f0db.npdf",
+        "size": 106472134,
+        "sha256": "90a5aff4e347360b97dac5cc6f5bb68df51168b17cffb832a09288f336df9c18"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
