@@ -2,6 +2,127 @@
   "version": 1,
   "exams": [
     {
+      "id": "HSC",
+      "name": "এইচএসসি বই",
+      "icon": "graduation",
+      "subjects": [
+        {
+          "id": "Textbook",
+          "name": "টেক্সট বুক"
+        },
+        {
+          "id": "Guide",
+          "name": "গাইড",
+          "folders": [
+            {
+              "id": "Bangla",
+              "name": "বাংলা"
+            },
+            {
+              "id": "English",
+              "name": "ইংরেজি"
+            },
+            {
+              "id": "ICT",
+              "name": "তথ্য ও যোগাযোগ প্রযুক্তি"
+            },
+            {
+              "id": "Physics",
+              "name": "পদার্থবিজ্ঞান"
+            },
+            {
+              "id": "Chemistry",
+              "name": "রসায়ন"
+            },
+            {
+              "id": "Biology",
+              "name": "জীববিজ্ঞান"
+            },
+            {
+              "id": "Higher-Maths",
+              "name": "উচ্চতর গণিত"
+            },
+            {
+              "id": "Business-Organisation",
+              "name": "ব্যবসায় সংগঠন ও ব্যবস্থাপনা"
+            },
+            {
+              "id": "Accounting",
+              "name": "হিসাববিজ্ঞান"
+            },
+            {
+              "id": "Finance-Banking-Insurance",
+              "name": "ফিন্যান্স, ব্যাংকিং ও বিমা"
+            },
+            {
+              "id": "Production-and-Marketing",
+              "name": "উৎপাদন ব্যবস্থাপনা ও বিপণন"
+            },
+            {
+              "id": "Economics",
+              "name": "অর্থনীতি"
+            },
+            {
+              "id": "Civics",
+              "name": "পৌরনীতি ও সুশাসন"
+            },
+            {
+              "id": "History",
+              "name": "ইতিহাস"
+            },
+            {
+              "id": "Islamic-History",
+              "name": "ইসলামের ইতিহাস ও সংস্কৃতি"
+            },
+            {
+              "id": "Sociology",
+              "name": "সমাজবিজ্ঞান"
+            },
+            {
+              "id": "Social-Work",
+              "name": "সমাজকর্ম"
+            },
+            {
+              "id": "Geography",
+              "name": "ভূগোল"
+            },
+            {
+              "id": "Logic",
+              "name": "যুক্তিবিদ্যা"
+            },
+            {
+              "id": "Islamic-Studies",
+              "name": "ইসলাম শিক্ষা"
+            },
+            {
+              "id": "Psychology",
+              "name": "মনোবিজ্ঞান"
+            },
+            {
+              "id": "Statistics",
+              "name": "পরিসংখ্যান"
+            },
+            {
+              "id": "Agriculture",
+              "name": "কৃষিশিক্ষা"
+            },
+            {
+              "id": "Home-Science",
+              "name": "গার্হস্থ্য বিজ্ঞান"
+            },
+            {
+              "id": "Soil-Science",
+              "name": "মৃত্তিকাবিজ্ঞান"
+            },
+            {
+              "id": "Tourism-and-Hospitality",
+              "name": "ট্যুরিজম এন্ড হসপিটালিটি"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "NCTB",
       "name": "এনসিটিবি বুকস",
       "icon": "school",
@@ -163,127 +284,6 @@
             {
               "id": "Class-9",
               "name": "ক্লাস ৯"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "HSC",
-      "name": "এইচএসসি বই",
-      "icon": "graduation",
-      "subjects": [
-        {
-          "id": "Textbook",
-          "name": "টেক্সট বুক"
-        },
-        {
-          "id": "Guide",
-          "name": "গাইড",
-          "folders": [
-            {
-              "id": "Bangla",
-              "name": "বাংলা"
-            },
-            {
-              "id": "English",
-              "name": "ইংরেজি"
-            },
-            {
-              "id": "ICT",
-              "name": "তথ্য ও যোগাযোগ প্রযুক্তি"
-            },
-            {
-              "id": "Physics",
-              "name": "পদার্থবিজ্ঞান"
-            },
-            {
-              "id": "Chemistry",
-              "name": "রসায়ন"
-            },
-            {
-              "id": "Biology",
-              "name": "জীববিজ্ঞান"
-            },
-            {
-              "id": "Higher-Maths",
-              "name": "উচ্চতর গণিত"
-            },
-            {
-              "id": "Business-Organisation",
-              "name": "ব্যবসায় সংগঠন ও ব্যবস্থাপনা"
-            },
-            {
-              "id": "Accounting",
-              "name": "হিসাববিজ্ঞান"
-            },
-            {
-              "id": "Finance-Banking-Insurance",
-              "name": "ফিন্যান্স, ব্যাংকিং ও বিমা"
-            },
-            {
-              "id": "Production-and-Marketing",
-              "name": "উৎপাদন ব্যবস্থাপনা ও বিপণন"
-            },
-            {
-              "id": "Economics",
-              "name": "অর্থনীতি"
-            },
-            {
-              "id": "Civics",
-              "name": "পৌরনীতি ও সুশাসন"
-            },
-            {
-              "id": "History",
-              "name": "ইতিহাস"
-            },
-            {
-              "id": "Islamic-History",
-              "name": "ইসলামের ইতিহাস ও সংস্কৃতি"
-            },
-            {
-              "id": "Sociology",
-              "name": "সমাজবিজ্ঞান"
-            },
-            {
-              "id": "Social-Work",
-              "name": "সমাজকর্ম"
-            },
-            {
-              "id": "Geography",
-              "name": "ভূগোল"
-            },
-            {
-              "id": "Logic",
-              "name": "যুক্তিবিদ্যা"
-            },
-            {
-              "id": "Islamic-Studies",
-              "name": "ইসলাম শিক্ষা"
-            },
-            {
-              "id": "Psychology",
-              "name": "মনোবিজ্ঞান"
-            },
-            {
-              "id": "Statistics",
-              "name": "পরিসংখ্যান"
-            },
-            {
-              "id": "Agriculture",
-              "name": "কৃষিশিক্ষা"
-            },
-            {
-              "id": "Home-Science",
-              "name": "গার্হস্থ্য বিজ্ঞান"
-            },
-            {
-              "id": "Soil-Science",
-              "name": "মৃত্তিকাবিজ্ঞান"
-            },
-            {
-              "id": "Tourism-and-Hospitality",
-              "name": "ট্যুরিজম এন্ড হসপিটালিটি"
             }
           ]
         }
