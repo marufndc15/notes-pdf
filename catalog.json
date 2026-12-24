@@ -7395,6 +7395,21 @@
         "sha256": "9ca439da4bfbe31b7d89cf306b862b2fb12d76be06912a2e1a71211c93725228"
       },
       "cover": "covers/n-scd5easbn7.cover"
+    },
+    {
+      "id": "n-t4e3776pcm",
+      "file": "NCTB/Technical/Class-9-10/n-t4e3776pcm.npdf",
+      "title": "09. অটোমোবাইল অ্যান্ড ইলেকট্রিক বেসিকস-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:19:48.221Z",
+      "stored": {
+        "key": "notes-1/n-be45032e7db4425299298b80c404eae5.npdf",
+        "size": 57989753,
+        "sha256": "64a4db0a3c8e762fe3668f1f4987b769e4bc7a93286eed72ff3aaa1feeffd324"
+      },
+      "cover": "covers/n-t4e3776pcm.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
