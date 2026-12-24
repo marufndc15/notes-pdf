@@ -6435,6 +6435,21 @@
         "sha256": "e3bcc1fd0ee27c4c78fdf00e4a0ff918e5211230e131f73fd375f1ee6040f4b5"
       },
       "cover": "covers/n-egz49vcaud.cover"
+    },
+    {
+      "id": "n-t47xafatus",
+      "file": "NCTB/Madrasa/Class-7/n-t47xafatus.npdf",
+      "title": "04. English Grammar and Composition",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:51:38.775Z",
+      "stored": {
+        "key": "notes-1/n-07e122198c2b480ab976bd3b95c983ef.npdf",
+        "size": 47558504,
+        "sha256": "f3e9b043a6392328693f8c2e37444288d4070fc971f87d73b742e430d8a4726d"
+      },
+      "cover": "covers/n-t47xafatus.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
