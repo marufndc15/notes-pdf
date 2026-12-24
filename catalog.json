@@ -6030,6 +6030,21 @@
         "sha256": "1d5b7463d36a42ae8abe4f0119e4c48e7808d286d1938dadac315460d4d1f357"
       },
       "cover": "covers/n-x8qrpf2f3u.cover"
+    },
+    {
+      "id": "n-hejbcb3bzu",
+      "file": "NCTB/Madrasa/Class-9-10/n-hejbcb3bzu.npdf",
+      "title": "15. গার্হস্থ্যবিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:29:45.306Z",
+      "stored": {
+        "key": "notes-1/n-167f9486179a49f6bcea8a3a8b0da251.npdf",
+        "size": 51293280,
+        "sha256": "52c6891688fcf78c02a4d03380f377b9b83801d866f32dd319a9630f07eccda5"
+      },
+      "cover": "covers/n-hejbcb3bzu.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
