@@ -3381,6 +3381,22 @@
         "sha256": "1a0d2d532147674b7e8f1979527a965197110ae0f77037fcf60aedc2f08225b6"
       },
       "cover": "covers/n-69uhn8jem5.cover"
+    },
+    {
+      "id": "n-znxzmdhbgm",
+      "file": "NCTB/Bangla/Class-8/n-znxzmdhbgm.npdf",
+      "title": "01. সাহিত্য-কণিকা",
+      "in": [
+        "NCTB/Bangla/Class-8",
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:04:13.323Z",
+      "stored": {
+        "key": "notes-1/n-d5300912179042f6987ce85a7dd462e2.npdf",
+        "size": 41903712,
+        "sha256": "42c59e0557c63dd9c4a6c689229fb3ba036147246cb23c50e33df51a01f63e2e"
+      },
+      "cover": "covers/n-znxzmdhbgm.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
