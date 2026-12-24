@@ -2876,6 +2876,20 @@
         "size": 62877050,
         "sha256": "80f81c4275bb0f0100996ae14efa32b7b0539e84a9961f3bee66cde4a34ec885"
       }
+    },
+    {
+      "id": "n-xh5fs8zxwd",
+      "file": "NCTB/Bangla/Class-8/n-xh5fs8zxwd.npdf",
+      "title": "06. গণিত",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:17:33.778Z",
+      "stored": {
+        "key": "notes-1/n-94e2efd5aa434aefb2585df710300955.npdf",
+        "size": 29593936,
+        "sha256": "c64aa2a707ea6361be5e96ba931eb352171a7f140f1b948e79ba473691d2c382"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
