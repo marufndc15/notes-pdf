@@ -5167,6 +5167,21 @@
         "sha256": "c15c8e37611b956065d80ae578ae6c52bc8e2c0c16561cc0f687f81880d3099d"
       },
       "cover": "covers/n-tnuuermv2b.cover"
+    },
+    {
+      "id": "n-rp79rk4tzy",
+      "file": "NCTB/Bangla/Class-3/n-rp79rk4tzy.npdf",
+      "title": "03. প্রাথমিক গণিত",
+      "in": [
+        "NCTB/Bangla/Class-3"
+      ],
+      "uploaded": "2026-12-24T16:55:12.251Z",
+      "stored": {
+        "key": "notes-1/n-639b4369633b40aeab5298ef552af2c4.npdf",
+        "size": 49162608,
+        "sha256": "6534790cc9f22b6906a79cbe3371679ac5d0ba9f191cf88103c41cc2a807b8c0"
+      },
+      "cover": "covers/n-rp79rk4tzy.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
