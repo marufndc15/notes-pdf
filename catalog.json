@@ -3257,6 +3257,20 @@
         "size": 71553387,
         "sha256": "d815da85543497baa3e7c3f0ed7b59c40fc277a06abebb8d3ea30633aacf67f4"
       }
+    },
+    {
+      "id": "n-7p9s4s96dc",
+      "file": "NCTB/Bangla/Class-9-10/n-7p9s4s96dc.npdf",
+      "title": "20. ব্যবসায় উদ্যোগ",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:45:41.467Z",
+      "stored": {
+        "key": "notes-1/n-c4e7762e77e747b88b7648fa6dbeea06.npdf",
+        "size": 70637832,
+        "sha256": "85744d98dd71bd29ba3fa3ea6e06dbd9093dc329560f482e13ab2e083b9c0463"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
