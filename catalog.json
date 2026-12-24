@@ -2442,6 +2442,20 @@
         "size": 30771681,
         "sha256": "f4e12850323304ec79efa4934fce383546d603a600198563ada7cbb3f33bd40f"
       }
+    },
+    {
+      "id": "n-wwkgdhutgq",
+      "file": "NCTB/English/Class-9-10/n-wwkgdhutgq.npdf",
+      "title": "08. General Science",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:52:23.484Z",
+      "stored": {
+        "key": "notes-1/n-d00f999b55774c208c61fc1f1707223c.npdf",
+        "size": 50386565,
+        "sha256": "333d3ec505f18506929aee11e54f329f35f125e921ea819b2cddc0f409962f99"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
