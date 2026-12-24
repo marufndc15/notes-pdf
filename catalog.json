@@ -7995,6 +7995,21 @@
         "sha256": "61ff98668331562d85a8395bb12becd4a917796883a8ba577b63522e0520c4c2"
       },
       "cover": "covers/n-a5qv64w5pq.cover"
+    },
+    {
+      "id": "n-26fqc2wx8k",
+      "file": "NCTB/Technical/Class-9-10/n-26fqc2wx8k.npdf",
+      "title": "49. উইভিং-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:37:10.166Z",
+      "stored": {
+        "key": "notes-1/n-6c500aee0d0f47aeb3edd10f00d7a805.npdf",
+        "size": 61209286,
+        "sha256": "dbad481db5d70f039e3355c5ce8ca43b94fb6643e5a8f0199cd29a99818637c9"
+      },
+      "cover": "covers/n-26fqc2wx8k.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
