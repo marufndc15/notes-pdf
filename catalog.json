@@ -3341,6 +3341,21 @@
         "size": 39826140,
         "sha256": "144143eae849c6d678fafad08da36b17c058ca11cb2996493766939c78657d8e"
       }
+    },
+    {
+      "id": "n-g7gfmjxjvg",
+      "file": "NCTB/Bangla/Class-9-10/n-g7gfmjxjvg.npdf",
+      "title": "30. Arabic",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:49:29.943Z",
+      "stored": {
+        "key": "notes-1/n-0eed48eb5d374267aa0d93bfae38a2d9.npdf",
+        "size": 76241279,
+        "sha256": "172dec9294138a37de90a298ba8250e95c44f7a9a0d2543430b75e8996e189f9"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
