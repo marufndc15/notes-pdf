@@ -5105,6 +5105,21 @@
         "sha256": "0d7764ab61d74c1cd3411b00f306c47a5621e98f1469bcb1baf8db816eecba9c"
       },
       "cover": "covers/n-t8cxkjzh33.cover"
+    },
+    {
+      "id": "n-qjv8d2j7ap",
+      "file": "NCTB/Bangla/Class-4/n-qjv8d2j7ap.npdf",
+      "title": "10. খেলাধুলা",
+      "in": [
+        "NCTB/Bangla/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:53:48.839Z",
+      "stored": {
+        "key": "notes-1/n-80bc4d68603d4a4b9924d2e38683ff7a.npdf",
+        "size": 55775451,
+        "sha256": "f7d3fa664e026bde13ae07026785173bd817b00cfd3bc6f18c925b2be8652ad0"
+      },
+      "cover": "covers/n-qjv8d2j7ap.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
