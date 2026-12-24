@@ -2260,5 +2260,21 @@
       ]
     }
   ],
-  "notes": []
+  "notes": [
+    {
+      "id": "n-kneqcnrqky",
+      "file": "NCTB/Bangla/Class-9-10/n-kneqcnrqky.npdf",
+      "title": "01. Secondary (BV)-2026 Class 9-10 Bangla Sahitto compressed",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:32:40.174Z",
+      "stored": {
+        "key": "notes-1/n-b5335fe9b79c48499c687b048be6e08e.npdf",
+        "size": 94549333,
+        "sha256": "27e90a9f187f833f724187ce2fc3fc7f87bdac52ad05644fe02f1d184fe3d217"
+      }
+    }
+  ],
+  "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
 }
