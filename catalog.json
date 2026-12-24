@@ -7170,6 +7170,21 @@
         "sha256": "3143b55b842c767192d30ee546aa28f59e7d26711e4c87de2041d6ebce1ba8f0"
       },
       "cover": "covers/n-3ux5j4sevs.cover"
+    },
+    {
+      "id": "n-qfugq25mv4",
+      "file": "NCTB/Madrasa/Class-3/n-qfugq25mv4.npdf",
+      "title": "02. English For Today",
+      "in": [
+        "NCTB/Madrasa/Class-3"
+      ],
+      "uploaded": "2026-12-24T18:13:26.989Z",
+      "stored": {
+        "key": "notes-1/n-1f9f2a67875a4476a96dd633aaeb5dba.npdf",
+        "size": 18224506,
+        "sha256": "1737ae7ce1a71aad3c07c626b5ce2a3627e97a3d322150f298c48d126e31b7e0"
+      },
+      "cover": "covers/n-qfugq25mv4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
