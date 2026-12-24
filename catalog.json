@@ -5955,6 +5955,21 @@
         "sha256": "9bda8f2ac8710ab4aed1d024f8e9cf8c3a286704707c86083aa5a3b0588692ce"
       },
       "cover": "covers/n-f33w3pbjsk.cover"
+    },
+    {
+      "id": "n-3a644gbg77",
+      "file": "NCTB/Madrasa/Class-9-10/n-3a644gbg77.npdf",
+      "title": "10. পদার্থবিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:24:50.542Z",
+      "stored": {
+        "key": "notes-1/n-ab175423282a4cf58ff077c499c467bf.npdf",
+        "size": 106585787,
+        "sha256": "780445daf2714247c29b6bdbddb2a96992686951e5753109482956afb2a19ebb"
+      },
+      "cover": "covers/n-3a644gbg77.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
