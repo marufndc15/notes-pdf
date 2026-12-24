@@ -7305,6 +7305,21 @@
         "sha256": "46f1968634e150115c637f88b9cef0696519970d71f6c52af2d031246e9e4293"
       },
       "cover": "covers/n-rve7239k5k.cover"
+    },
+    {
+      "id": "n-egru8qcc5x",
+      "file": "NCTB/Technical/Class-9-10/n-egru8qcc5x.npdf",
+      "title": "03. বিল্ডিং মেইনটেন্যান্স-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:17:38.316Z",
+      "stored": {
+        "key": "notes-1/n-1eb97825f3f64b1285e2dfa1a79c9605.npdf",
+        "size": 41165053,
+        "sha256": "901df2daca0db207832b9050cd282b92e046faf5252521db8ca160953573214b"
+      },
+      "cover": "covers/n-egru8qcc5x.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
