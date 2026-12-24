@@ -5015,6 +5015,21 @@
         "sha256": "3de4cb3e03e2e73f2c32efbde7891209d06dc8249ff81c4d68497ebe0e8ad02f"
       },
       "cover": "covers/n-zbg4ytn4gq.cover"
+    },
+    {
+      "id": "n-hc78s5zhf4",
+      "file": "NCTB/English/Class-4/n-hc78s5zhf4.npdf",
+      "title": "06. Islamic Studies",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:51:28.164Z",
+      "stored": {
+        "key": "notes-1/n-24fd109c727747d18bc74b6c649ec9bb.npdf",
+        "size": 16763970,
+        "sha256": "32495e48912576f8a7bbbc231e3c5dc0d0121451394caba0b50a682111e8c396"
+      },
+      "cover": "covers/n-hc78s5zhf4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
