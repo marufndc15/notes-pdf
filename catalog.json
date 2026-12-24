@@ -2862,6 +2862,20 @@
         "size": 44221366,
         "sha256": "547f35e8bbe3925947ddebf7ece7cb48d873720c2b929b6c269867af83584a8a"
       }
+    },
+    {
+      "id": "n-m5k4bu2c39",
+      "file": "NCTB/Bangla/Class-8/n-m5k4bu2c39.npdf",
+      "title": "05. English Grammar and Composition",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:17:25.642Z",
+      "stored": {
+        "key": "notes-1/n-afeca1a6473c4fc6a0d359f47dc15317.npdf",
+        "size": 62877050,
+        "sha256": "80f81c4275bb0f0100996ae14efa32b7b0539e84a9961f3bee66cde4a34ec885"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
