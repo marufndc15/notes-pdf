@@ -4336,6 +4336,21 @@
         "sha256": "9d88d0a1f057d42d56214f2b380e949c2d394a16caf14e8b2a577bc0f9fba507"
       },
       "cover": "covers/n-j3dg9xafb3.cover"
+    },
+    {
+      "id": "n-27ssr4mnta",
+      "file": "NCTB/Bangla/Class-6/n-27ssr4mnta.npdf",
+      "title": "15. ইসলাম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:34:01.640Z",
+      "stored": {
+        "key": "notes-1/n-3c63152133c24db29dd26ef12ce1d615.npdf",
+        "size": 30862214,
+        "sha256": "f6c86cec7ce7ddacf1f682d07ef4398bf321a0504775e16265e61bab86618bc3"
+      },
+      "cover": "covers/n-27ssr4mnta.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
