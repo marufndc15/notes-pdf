@@ -5430,6 +5430,21 @@
         "sha256": "90b0bf62643ff997fb28daaacc55d134cd1f8ca1e76bcd1d43af05ce516e0d72"
       },
       "cover": "covers/n-5a5g2437gj.cover"
+    },
+    {
+      "id": "n-wv37kpvhas",
+      "file": "NCTB/English/Class-8/n-wv37kpvhas.npdf",
+      "title": "06. Mathematics",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:08:09.456Z",
+      "stored": {
+        "key": "notes-1/n-9ddee8e6c2404036a60392582a056b6c.npdf",
+        "size": 30851528,
+        "sha256": "a3f1873d1aa02243865916fec446a3190fb9b5ae2a5dd263a4edd07719971a1a"
+      },
+      "cover": "covers/n-wv37kpvhas.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
