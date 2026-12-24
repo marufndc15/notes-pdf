@@ -6840,6 +6840,21 @@
         "sha256": "5945f5399f8c8c7fdc2b8c0afe863803a0d7317c216d63fb0a11e703df1140e1"
       },
       "cover": "covers/n-vk34xf7xsk.cover"
+    },
+    {
+      "id": "n-2g2f62canc",
+      "file": "NCTB/Madrasa/Class-6/n-2g2f62canc.npdf",
+      "title": "15. আললুগাতুল আরাবিয়্যাতুল ইত্তিসালিয়্যাহ",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T18:01:24.638Z",
+      "stored": {
+        "key": "notes-1/n-39fd839e82354432ade867b0aaf21609.npdf",
+        "size": 47651149,
+        "sha256": "5b77b99cd4ee514db507babdb2c9f3771efc4b20e391093a522464bdf90eec9e"
+      },
+      "cover": "covers/n-2g2f62canc.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
