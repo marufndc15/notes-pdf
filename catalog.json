@@ -5090,6 +5090,21 @@
         "sha256": "4dd8f1dc22b8246ac114504acea3482b49d88100ebd972c88e9a5735139b1c20"
       },
       "cover": "covers/n-caxh8zj9h9.cover"
+    },
+    {
+      "id": "n-t8cxkjzh33",
+      "file": "NCTB/English/Class-4/n-t8cxkjzh33.npdf",
+      "title": "11. Culture of Bangladesh",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:53:24.045Z",
+      "stored": {
+        "key": "notes-1/n-b8fcee9cf37d47a0967a8e3605701a4a.npdf",
+        "size": 8857421,
+        "sha256": "0d7764ab61d74c1cd3411b00f306c47a5621e98f1469bcb1baf8db816eecba9c"
+      },
+      "cover": "covers/n-t8cxkjzh33.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
