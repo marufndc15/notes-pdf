@@ -3327,6 +3327,20 @@
         "size": 81843839,
         "sha256": "143cc31ed48e4d1a435b5962352ba2989b1c307466de181d6579b8c3509e45b6"
       }
+    },
+    {
+      "id": "n-6rfchuc43v",
+      "file": "NCTB/Bangla/Class-9-10/n-6rfchuc43v.npdf",
+      "title": "29. শারীরিক শিক্ষা, স্বাস্থ্য বিজ্ঞান ও খেলাধুলা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:48:37.890Z",
+      "stored": {
+        "key": "notes-1/n-7f17140746a04b0c91e708e1746b0bc9.npdf",
+        "size": 39826140,
+        "sha256": "144143eae849c6d678fafad08da36b17c058ca11cb2996493766939c78657d8e"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
