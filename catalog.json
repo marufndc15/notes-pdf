@@ -3313,6 +3313,20 @@
         "size": 54064257,
         "sha256": "91ba5f535354838f0dad44869160f1de04713ab89ad0c56ffe2669ba97d6423a"
       }
+    },
+    {
+      "id": "n-5gwaw74aq9",
+      "file": "NCTB/Bangla/Class-9-10/n-5gwaw74aq9.npdf",
+      "title": "24. খ্রিষ্টধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:47:03.785Z",
+      "stored": {
+        "key": "notes-1/n-43722f99a1c8480da2b8d5c164588762.npdf",
+        "size": 38973546,
+        "sha256": "1618b82837a65463a0f66808b69e0e8f1bed76e1b08dbe4e975c855bd4e27286"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
