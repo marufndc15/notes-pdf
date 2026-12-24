@@ -5505,6 +5505,21 @@
         "sha256": "c15c46ec07b02b8d84fea2d1c7e9b5fadeada0d6c98c013222176ca6e78e007a"
       },
       "cover": "covers/n-q6p9jns4zp.cover"
+    },
+    {
+      "id": "n-26c3qn2sbh",
+      "file": "NCTB/English/Class-7/n-26c3qn2sbh.npdf",
+      "title": "10. Physical Education and Health",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:11:07.132Z",
+      "stored": {
+        "key": "notes-1/n-65faf1c9fe8f4b8ba254a58dc8ee47ca.npdf",
+        "size": 20398020,
+        "sha256": "c334f41cd06b764b16d2b5dd6012c3b12ca0eb9e282a1c2380376b5d5533e3d0"
+      },
+      "cover": "covers/n-26c3qn2sbh.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
