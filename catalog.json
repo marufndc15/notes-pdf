@@ -7920,6 +7920,21 @@
         "sha256": "a564f26c86da12fad5dddf116600b607b0232e9b756b6efab97f5b6ae005230a"
       },
       "cover": "covers/n-ughfum5dde.cover"
+    },
+    {
+      "id": "n-hb7fcnf8td",
+      "file": "NCTB/Technical/Class-9-10/n-hb7fcnf8td.npdf",
+      "title": "44. প্লাম্বিং অ্যান্ড পাইপ ফিটিংস-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:34:48.089Z",
+      "stored": {
+        "key": "notes-1/n-2e88214408d84ba3b7f9c75f0c2aca76.npdf",
+        "size": 27402822,
+        "sha256": "dab0811af52f04cbace7ddef3c7b7e0e4eb14cb9b70c93718b5e73138af5d3a8"
+      },
+      "cover": "covers/n-hb7fcnf8td.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
