@@ -7185,6 +7185,21 @@
         "sha256": "1737ae7ce1a71aad3c07c626b5ce2a3627e97a3d322150f298c48d126e31b7e0"
       },
       "cover": "covers/n-qfugq25mv4.cover"
+    },
+    {
+      "id": "n-dfcur9vnzv",
+      "file": "NCTB/Madrasa/Class-3/n-dfcur9vnzv.npdf",
+      "title": "03. গণিত",
+      "in": [
+        "NCTB/Madrasa/Class-3"
+      ],
+      "uploaded": "2026-12-24T18:13:39.182Z",
+      "stored": {
+        "key": "notes-1/n-71299e379b4944aab6e742048aef7018.npdf",
+        "size": 46362700,
+        "sha256": "db03695456cc49fc153ff72d6e5e4e88ed8bc2ade997aa4d9cf0b3d7162ff5e3"
+      },
+      "cover": "covers/n-dfcur9vnzv.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
