@@ -3173,6 +3173,20 @@
         "size": 68528855,
         "sha256": "d29e04445cd2777580ff5a26faa9bb00130a9e11caec9f089e7205d653f9f68b"
       }
+    },
+    {
+      "id": "n-442c92putn",
+      "file": "NCTB/Bangla/Class-9-10/n-442c92putn.npdf",
+      "title": "14. অর্থনীতি",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:43:54.367Z",
+      "stored": {
+        "key": "notes-1/n-ff7fc537068d4663921d5d47dd111066.npdf",
+        "size": 50840517,
+        "sha256": "e456e1abe59f0f5f2855f8e7a98fed8136c4811b7f3dece32bcd19f4ad35096a"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
