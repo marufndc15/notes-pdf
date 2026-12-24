@@ -8025,6 +8025,21 @@
         "sha256": "9e64b9da8b79378c8b3b57b1e9bcb12b1a6d5d7af6ae4b07042c3a44f864ee7f"
       },
       "cover": "covers/n-f9cdsy659x.cover"
+    },
+    {
+      "id": "n-6vcqtx56vz",
+      "file": "NCTB/Technical/Class-9-10/n-6vcqtx56vz.npdf",
+      "title": "51. ওয়েন্ডিং অ্যান্ড ফেব্রিকেশন-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:38:00.159Z",
+      "stored": {
+        "key": "notes-1/n-cf3f085bd5a244a89b9d1cf9be9f6b46.npdf",
+        "size": 41629102,
+        "sha256": "83939e36f36dac93e9d8da8801d8617144ef111583f564617dd1db26a48bbe87"
+      },
+      "cover": "covers/n-6vcqtx56vz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
