@@ -2988,6 +2988,21 @@
         "size": 21761360,
         "sha256": "206789b8a644e2dbc5f7977a1926b7f4646e495d0f220b2b55561fb014704d59"
       }
+    },
+    {
+      "id": "n-8u5b2kd4g3",
+      "file": "NCTB/Bangla/Class-9-10/n-8u5b2kd4g3.npdf",
+      "title": "01. বাংলা সাহিত্য",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:34:36.328Z",
+      "stored": {
+        "key": "notes-1/n-d7872c7ad4a94c4bb6a882af216a80f4.npdf",
+        "size": 94549333,
+        "sha256": "3cfdc29ec01fa5dea2d2008632389e7054831fe0383bbacd58e4156970abdb09"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
