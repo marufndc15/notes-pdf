@@ -3688,6 +3688,21 @@
         "sha256": "8d63c5a872f8adafb8a0c27a5b45a44bb67968797c3af0c3171174fbc0178a95"
       },
       "cover": "covers/n-ejnf48qms7.cover"
+    },
+    {
+      "id": "n-8zdt9k244t",
+      "file": "NCTB/English/Class-8/n-8zdt9k244t.npdf",
+      "title": "17. Christian Religion Studies",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:13:07.768Z",
+      "stored": {
+        "key": "notes-1/n-14e6d436906c48b5b458801d43028639.npdf",
+        "size": 18215836,
+        "sha256": "43a6f1e2d175ec9baba6c1efbb2e836c5f5e9ffb22b73365fb43868c7ead9c4f"
+      },
+      "cover": "covers/n-8zdt9k244t.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
