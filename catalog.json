@@ -7935,6 +7935,21 @@
         "sha256": "dab0811af52f04cbace7ddef3c7b7e0e4eb14cb9b70c93718b5e73138af5d3a8"
       },
       "cover": "covers/n-hb7fcnf8td.cover"
+    },
+    {
+      "id": "n-p6gww3ufha",
+      "file": "NCTB/Technical/Class-9-10/n-p6gww3ufha.npdf",
+      "title": "45. রেফ্রিজারেশন অ্যান্ড এয়ার কন্ডিশনিং-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:35:23.932Z",
+      "stored": {
+        "key": "notes-1/n-6d0aa7f3fba047f8b6e77bd3b883d9fe.npdf",
+        "size": 62209655,
+        "sha256": "25744936f3e9e2778cf61211388413e794ce5d0a5bb046317cd01d8183c5bd24"
+      },
+      "cover": "covers/n-p6gww3ufha.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
