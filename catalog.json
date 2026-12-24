@@ -2736,6 +2736,20 @@
         "size": 61039283,
         "sha256": "02836e2748bcbe19fbc01c49437706dcd6f41712efd3efcf38a7173eb57f0100"
       }
+    },
+    {
+      "id": "n-uqcarxwmzq",
+      "file": "NCTB/English/Class-9-10/n-uqcarxwmzq.npdf",
+      "title": "29. Physical education, Health Science and Sports",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:59:11.098Z",
+      "stored": {
+        "key": "notes-1/n-5cda0ed9a0b643f6b86fa44e6dc62220.npdf",
+        "size": 42944754,
+        "sha256": "2c1247886d620c7d980e66055a6045966200638d2cd1c6742949eefd205afee7"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
