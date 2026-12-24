@@ -7365,6 +7365,21 @@
         "sha256": "6d32e3cd31def1200029d0af7b8d434a276552b87badc6474c3cdb3228ad88a5"
       },
       "cover": "covers/n-wtndprv3dw.cover"
+    },
+    {
+      "id": "n-grnwant7cn",
+      "file": "NCTB/Technical/Class-9-10/n-grnwant7cn.npdf",
+      "title": "07. উড ওয়ার্কিং -১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:18:51.298Z",
+      "stored": {
+        "key": "notes-1/n-1dcbbd619a3c412db6c6ccae6f8ab84a.npdf",
+        "size": 65954345,
+        "sha256": "800b9a97b69f4eff57d48bce479e540b95372506d306857e235db6fe489def5e"
+      },
+      "cover": "covers/n-grnwant7cn.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
