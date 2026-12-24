@@ -3159,6 +3159,20 @@
         "size": 100695727,
         "sha256": "34527970100e08906c3fe237d6949b41c51c2428d786a35f87b0d0e2e8934789"
       }
+    },
+    {
+      "id": "n-pmhud3hkbj",
+      "file": "NCTB/Bangla/Class-9-10/n-pmhud3hkbj.npdf",
+      "title": "13. ভূগোল ও পরিবেশ",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:43:41.945Z",
+      "stored": {
+        "key": "notes-1/n-cab12517e196433dbcae2e4fa4afc864.npdf",
+        "size": 68528855,
+        "sha256": "d29e04445cd2777580ff5a26faa9bb00130a9e11caec9f089e7205d653f9f68b"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
