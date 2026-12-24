@@ -3937,6 +3937,21 @@
         "sha256": "092a4842b2d2fcbd4d2636c8af6f72a790f8550c7f15a723aeb20ccba99d787f"
       },
       "cover": "covers/n-xghjxaszpa.cover"
+    },
+    {
+      "id": "n-8573hn73z2",
+      "file": "NCTB/Bangla/Class-7/n-8573hn73z2.npdf",
+      "title": "11. কর্ম ও জীবনমুখী শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:21:07.036Z",
+      "stored": {
+        "key": "notes-1/n-63f7201adf9d482a8fbad134cd56f1b2.npdf",
+        "size": 14727632,
+        "sha256": "f2ac77f5fadee8d4e4198edf0533a300d4515fe60b3c4e75b6586b3d979b78fe"
+      },
+      "cover": "covers/n-8573hn73z2.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
