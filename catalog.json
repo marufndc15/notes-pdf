@@ -2638,6 +2638,20 @@
         "size": 56274704,
         "sha256": "38275aeed4b3fe7805687af6362484f683dcc64a3aeb0045b56875658463e580"
       }
+    },
+    {
+      "id": "n-n7rsj3jn3u",
+      "file": "NCTB/English/Class-9-10/n-n7rsj3jn3u.npdf",
+      "title": "22. Hindu religion Studies",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:56:49.331Z",
+      "stored": {
+        "key": "notes-1/n-2de9217458b84d09bbe932d79e5ededd.npdf",
+        "size": 38010543,
+        "sha256": "b8af117e4f400f11c464686571405ba49c929808183ef8f5010b75a3a934a67d"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
