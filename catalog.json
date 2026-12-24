@@ -3075,6 +3075,20 @@
         "size": 106267524,
         "sha256": "6e90877bad5558b1678aad3997a23a7bea47f8c8138279853ad3bfe0f7fac470"
       }
+    },
+    {
+      "id": "n-jgmmm4amx2",
+      "file": "NCTB/Bangla/Class-9-10/n-jgmmm4amx2.npdf",
+      "title": "07. তথ্য ও যোগাযোগ প্রযুক্তি",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:40:15.352Z",
+      "stored": {
+        "key": "notes-1/n-5a458307322242cf8bafc61c130698ab.npdf",
+        "size": 59728413,
+        "sha256": "4a6f4fc471808a9025d15c99a002d1c491caf555489679d2cfe77a2cb4c8e62b"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
