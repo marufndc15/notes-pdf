@@ -3215,6 +3215,20 @@
         "size": 50527868,
         "sha256": "b79450ef35ab4841a222dc8477e30a74c6247f6622f23fcfdcc8ebd0864a9513"
       }
+    },
+    {
+      "id": "n-gv9fq27jm7",
+      "file": "NCTB/Bangla/Class-9-10/n-gv9fq27jm7.npdf",
+      "title": "17. পৌরনীতি ও নাগরিকতা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:44:31.363Z",
+      "stored": {
+        "key": "notes-1/n-ca0f458db33247e9ad6c5ebb2d89c336.npdf",
+        "size": 37629631,
+        "sha256": "f42e4411b7892b327309fad3fe08525c752ea8f6c6d7d0af35a6efa1565f3cd7"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
