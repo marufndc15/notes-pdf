@@ -3089,6 +3089,20 @@
         "size": 59728413,
         "sha256": "4a6f4fc471808a9025d15c99a002d1c491caf555489679d2cfe77a2cb4c8e62b"
       }
+    },
+    {
+      "id": "n-qvavrxkey9",
+      "file": "NCTB/Bangla/Class-9-10/n-qvavrxkey9.npdf",
+      "title": "08. বিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:40:31.172Z",
+      "stored": {
+        "key": "notes-1/n-febe3f606d96415aadd4dca4ec263532.npdf",
+        "size": 91959785,
+        "sha256": "339b2ec03d8e36324fb6a1b36ab0cd339050d7fa5dd403d2c53a93b803fc7c80"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
