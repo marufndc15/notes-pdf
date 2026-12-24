@@ -7440,6 +7440,21 @@
         "sha256": "a69d582c1d442ab30550028f40486421432f13d2bd46d4e323e3327837a40a0b"
       },
       "cover": "covers/n-neup7ee3b6.cover"
+    },
+    {
+      "id": "n-e6mu8fhefh",
+      "file": "NCTB/Technical/Class-9-10/n-e6mu8fhefh.npdf",
+      "title": "12. আইটি সাপোর্ট অ্যান্ড আইওটি বেসিকস-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:20:55.767Z",
+      "stored": {
+        "key": "notes-1/n-cc383508508b46448651b611a2d6a857.npdf",
+        "size": 63865109,
+        "sha256": "f63aba1c636aa2ff8c6aafe166f3e301e398205ac543070ae042728ca904bd22"
+      },
+      "cover": "covers/n-e6mu8fhefh.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
