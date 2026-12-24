@@ -4102,21 +4102,6 @@
         "sha256": "2d6e42c0c946717fafa762a093be8f37208eb75b6ebd60c4cc06d67cf36e8911"
       },
       "cover": "covers/n-s8f8s3wd5k.cover"
-    },
-    {
-      "id": "n-mkpmzxfgpg",
-      "file": "NCTB/Bangla/Class-6/n-mkpmzxfgpg.npdf",
-      "title": "22. সংগীত",
-      "in": [
-        "NCTB/Bangla/Class-6"
-      ],
-      "uploaded": "2026-12-24T16:26:03.770Z",
-      "stored": {
-        "key": "notes-1/n-5c897a743466452499b76370b4ccf180.npdf",
-        "size": 16456128,
-        "sha256": "0639ca0f071194d0ed0f9958b3df5aabf29cf02df9037f6123dfed5be3622b21"
-      },
-      "cover": "covers/n-mkpmzxfgpg.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
