@@ -7755,6 +7755,21 @@
         "sha256": "6e3171fcde745ca011d71f5909048defee992f1d687c19a608cd190760cb3779"
       },
       "cover": "covers/n-qfmrzthtwp.cover"
+    },
+    {
+      "id": "n-wypr3gdv73",
+      "file": "NCTB/Technical/Class-9-10/n-wypr3gdv73.npdf",
+      "title": "33. লাইভস্টক রিয়ারিং অ্যান্ড ফার্মিং-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:28:57.639Z",
+      "stored": {
+        "key": "notes-1/n-ac9f04dd4f3248f7a4a28e991dcdf47e.npdf",
+        "size": 83954497,
+        "sha256": "b15384d744d72c8db19fa67a2e5069cc3a363bf7a05f279975de3c22b419d7b0"
+      },
+      "cover": "covers/n-wypr3gdv73.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
