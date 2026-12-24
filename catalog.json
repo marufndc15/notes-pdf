@@ -8235,6 +8235,21 @@
         "sha256": "1114ddd7598dbd7ccaccd93f4caa175e7ce12cbfe357350b23e2fd49099300ec"
       },
       "cover": "covers/n-2mtpvdd3h2.cover"
+    },
+    {
+      "id": "n-uz7zszxgw4",
+      "file": "Guide/Bangla/Class-9-10/Physics/n-uz7zszxgw4.npdf",
+      "title": "09. অধ্যায় ৯ আলোর প্রতিসরণ",
+      "in": [
+        "Guide/Bangla/Class-9-10/Physics"
+      ],
+      "uploaded": "2026-12-24T18:56:42.279Z",
+      "stored": {
+        "key": "notes-1/n-f07f397f22de4e738d433ba3cd3f2f7e.npdf",
+        "size": 1202907,
+        "sha256": "7ad68162ca924acf2ce05f2050fdc9f3664f8376c266e96352fa53541d046b4a"
+      },
+      "cover": "covers/n-uz7zszxgw4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
