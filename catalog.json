@@ -7125,6 +7125,21 @@
         "sha256": "59e17e47d9fd48c17e7c20362daf53966a0d48f0d20ce05d4aaf8c339b9dbe66"
       },
       "cover": "covers/n-w6zjz6afrp.cover"
+    },
+    {
+      "id": "n-n3557f85e5",
+      "file": "NCTB/Madrasa/Class-4/n-n3557f85e5.npdf",
+      "title": "08. আদদুরুসুল আরাবিয়্যাহ",
+      "in": [
+        "NCTB/Madrasa/Class-4"
+      ],
+      "uploaded": "2026-12-24T18:11:54.732Z",
+      "stored": {
+        "key": "notes-1/n-e8c6cdf4e61240c897654334512fa7bd.npdf",
+        "size": 17853202,
+        "sha256": "2404a6019ef44c62d9704044fc20cb856d46feb01f6bdf54388e3ce78f37bf48"
+      },
+      "cover": "covers/n-n3557f85e5.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
