@@ -6780,6 +6780,21 @@
         "sha256": "919da9a045eef902d889e956210c0d8c407355ec7e369c171c9334f6604df557"
       },
       "cover": "covers/n-xvbau99has.cover"
+    },
+    {
+      "id": "n-z4ufhb8457",
+      "file": "NCTB/Madrasa/Class-6/n-z4ufhb8457.npdf",
+      "title": "11. শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T17:59:56.713Z",
+      "stored": {
+        "key": "notes-1/n-571229c3325c4d518dc927b01f13b785.npdf",
+        "size": 16090974,
+        "sha256": "4de12427de834f2f99d88c512fe77f17d96e0ccb201ba261f45fe59148a18398"
+      },
+      "cover": "covers/n-z4ufhb8457.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
