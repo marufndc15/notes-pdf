@@ -3313,6 +3313,20 @@
         "size": 33340197,
         "sha256": "82c54b61f7649aba83eb2d600ff8bab84ae398740f159eb3d4bc46b7b925781e"
       }
+    },
+    {
+      "id": "n-wvqe2e7exz",
+      "file": "NCTB/Bangla/Class-9-10/n-wvqe2e7exz.npdf",
+      "title": "28. বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:48:16.163Z",
+      "stored": {
+        "key": "notes-1/n-fd0009454a504a95a421f079359f63e7.npdf",
+        "size": 81843839,
+        "sha256": "143cc31ed48e4d1a435b5962352ba2989b1c307466de181d6579b8c3509e45b6"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
