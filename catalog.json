@@ -3299,6 +3299,20 @@
         "size": 37672534,
         "sha256": "f09bde373a10948b8326dde04bbd58a574167697b0517030c1c90adb56d7930e"
       }
+    },
+    {
+      "id": "n-5u7u9b7fhr",
+      "file": "NCTB/Bangla/Class-9-10/n-5u7u9b7fhr.npdf",
+      "title": "23. বৌদ্ধধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:46:54.475Z",
+      "stored": {
+        "key": "notes-1/n-30391ced8b184ec5ba04a9104b2f5a58.npdf",
+        "size": 54064257,
+        "sha256": "91ba5f535354838f0dad44869160f1de04713ab89ad0c56ffe2669ba97d6423a"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
