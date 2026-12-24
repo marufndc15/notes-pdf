@@ -6885,6 +6885,21 @@
         "sha256": "fb4f8da7c97c1437a387fab6ee52e43f5a1d6fd62bb377ebdfe38b23e6a5e3a3"
       },
       "cover": "covers/n-55wrdm2x6g.cover"
+    },
+    {
+      "id": "n-bez8gn6ckh",
+      "file": "NCTB/Technical/Class-7/n-bez8gn6ckh.npdf",
+      "title": "কর্মমুখী প্রকৌশল শিক্ষা-২",
+      "in": [
+        "NCTB/Technical/Class-7"
+      ],
+      "uploaded": "2026-12-24T18:03:11.814Z",
+      "stored": {
+        "key": "notes-1/n-22528135ba3043dc897c204f164f83cc.npdf",
+        "size": 54953399,
+        "sha256": "1df5240c802e5e7221c049c17bd519d18c45acb75693700204914f76d10b7cb9"
+      },
+      "cover": "covers/n-bez8gn6ckh.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
