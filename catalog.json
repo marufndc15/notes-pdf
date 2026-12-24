@@ -3229,6 +3229,20 @@
         "size": 37629631,
         "sha256": "f42e4411b7892b327309fad3fe08525c752ea8f6c6d7d0af35a6efa1565f3cd7"
       }
+    },
+    {
+      "id": "n-2tgwp6jh4g",
+      "file": "NCTB/Bangla/Class-9-10/n-2tgwp6jh4g.npdf",
+      "title": "18. হিসাববিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:44:56.375Z",
+      "stored": {
+        "key": "notes-1/n-0db24a8ab1204541a679cdd28f35510e.npdf",
+        "size": 75212126,
+        "sha256": "0ca4625d7c7b074bd37632bbd273ceeaab58d19a203c9addbd6f7ad599e4b35a"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
