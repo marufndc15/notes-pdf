@@ -3327,6 +3327,20 @@
         "size": 38973546,
         "sha256": "1618b82837a65463a0f66808b69e0e8f1bed76e1b08dbe4e975c855bd4e27286"
       }
+    },
+    {
+      "id": "n-zded8vwu9u",
+      "file": "NCTB/Bangla/Class-9-10/n-zded8vwu9u.npdf",
+      "title": "25. ক্যারিয়ার শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:47:12.149Z",
+      "stored": {
+        "key": "notes-1/n-3b2f89971df7433daf2e0b81c50b2706.npdf",
+        "size": 23792850,
+        "sha256": "4184e3c311a6420e407e2b2ad797deb1175ca1e1b0f027b4cfcb8415b8c1322c"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
