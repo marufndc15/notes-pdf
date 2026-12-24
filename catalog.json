@@ -6225,6 +6225,21 @@
         "sha256": "5a4d2b4136589264d5cfc34051542b5a536cb1f615cee3e9734ef9f35240094c"
       },
       "cover": "covers/n-cn9v9qw6be.cover"
+    },
+    {
+      "id": "n-yb84asem2v",
+      "file": "NCTB/Madrasa/Class-8/n-yb84asem2v.npdf",
+      "title": "06. বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:45:44.029Z",
+      "stored": {
+        "key": "notes-1/n-daa6054e40a949b29fbb1d38ac3b197f.npdf",
+        "size": 43382483,
+        "sha256": "dc873fea85e7b228afb5ac31f0a556cc58dedb3056e50c933b303979bb09efa5"
+      },
+      "cover": "covers/n-yb84asem2v.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
