@@ -4306,6 +4306,21 @@
         "sha256": "8157453a5e37e2b4f763eecf7c405ff2ef9d3919aa1cd3e93e3f1a102cc4614b"
       },
       "cover": "covers/n-drgpku9gk3.cover"
+    },
+    {
+      "id": "n-umtwvsdxkb",
+      "file": "NCTB/Bangla/Class-6/n-umtwvsdxkb.npdf",
+      "title": "13. গার্হস্থ্যবিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:33:23.187Z",
+      "stored": {
+        "key": "notes-1/n-7628185b107e40c984c2c308fdd25228.npdf",
+        "size": 26932350,
+        "sha256": "f66c91c52763402561c849593675fa1ce14822a4d1b5305eea9ce9e18a969895"
+      },
+      "cover": "covers/n-umtwvsdxkb.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
