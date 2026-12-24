@@ -4591,6 +4591,22 @@
         "sha256": "214550bf3d3a6e8f4258eb3408db50bb706831c703b27cfe411fe5416175db74"
       },
       "cover": "covers/n-5wh5gw84dw.cover"
+    },
+    {
+      "id": "n-8vb3mvv8m8",
+      "file": "NCTB/Bangla/Class-5/n-8vb3mvv8m8.npdf",
+      "title": "01. আমার বাংলা বই",
+      "in": [
+        "NCTB/Bangla/Class-5",
+        "NCTB/English/Class-5"
+      ],
+      "uploaded": "2026-12-24T16:39:49.192Z",
+      "stored": {
+        "key": "notes-1/n-76fa2f55cf3b49d583a2f87798f4de67.npdf",
+        "size": 42977406,
+        "sha256": "ef8d72166dd7b7d3d872e6835296c572ac8349aa620016bcffae6b14050f2ef4"
+      },
+      "cover": "covers/n-8vb3mvv8m8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
