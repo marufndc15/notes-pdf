@@ -4073,6 +4073,22 @@
         "sha256": "9025c49b24ff76b811e192b1ff62f39f93e6ae3f6a71187e7b4995899c357078"
       },
       "cover": "covers/n-u9u8vhfbgt.cover"
+    },
+    {
+      "id": "n-h6trewgph8",
+      "file": "NCTB/Bangla/Class-6/n-h6trewgph8.npdf",
+      "title": "02. আনন্দপাঠ",
+      "in": [
+        "NCTB/Bangla/Class-6",
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:28:54.881Z",
+      "stored": {
+        "key": "notes-1/n-9433199c09db4b57ad6534b04d0b23a4.npdf",
+        "size": 33498498,
+        "sha256": "6192b5034b5b1b19555fe85116f1b6656e45cc62eb61ce6131b6db11d33673a3"
+      },
+      "cover": "covers/n-h6trewgph8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
