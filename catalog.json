@@ -5362,6 +5362,21 @@
         "sha256": "2d82a6d5f0c697a36be32a3cd75211aad57dc2759e9ec228445898a38ef86689"
       },
       "cover": "covers/n-eaama63er8.cover"
+    },
+    {
+      "id": "n-mqw7wxq6wu",
+      "file": "NCTB/English/Class-3/n-mqw7wxq6wu.npdf",
+      "title": "09. Christian Religion Studies",
+      "in": [
+        "NCTB/English/Class-3"
+      ],
+      "uploaded": "2026-12-24T16:58:41.342Z",
+      "stored": {
+        "key": "notes-1/n-ee896808ecd241f0b69a7c61f53ce17b.npdf",
+        "size": 30285838,
+        "sha256": "fadf2f29e1a94c517ad47f2f04e4b46e11562151b610f370020ebb9e8f046dde"
+      },
+      "cover": "covers/n-mqw7wxq6wu.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
