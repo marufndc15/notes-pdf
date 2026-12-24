@@ -3436,7 +3436,8 @@
         "key": "notes-1/n-bc73203c69f74edca5afb191b85058c5.npdf",
         "size": 76241279,
         "sha256": "7284d8d74889967dce179c4f5ed5762418e79abc15db09ed6feaceacf44aa968"
-      }
+      },
+      "cover": "covers/n-s432ns3zcf.cover"
     },
     {
       "id": "n-u8gr2cjj4w",
@@ -3451,7 +3452,8 @@
         "key": "notes-1/n-6bae448efe1e40dca13e0861cf45d2e1.npdf",
         "size": 28072528,
         "sha256": "c541f3efabbc7f3b00039ff2d916438d6b3f72426aaf0bac3f1c6c83b8bc6ee0"
-      }
+      },
+      "cover": "covers/n-u8gr2cjj4w.cover"
     },
     {
       "id": "n-q8qpbagbsj",
@@ -3466,7 +3468,8 @@
         "key": "notes-1/n-68b61e4dbcdb499ab102a1f82ea71323.npdf",
         "size": 50497303,
         "sha256": "688036d60507a3896a1bb432367896305fa232084893330152706d52fbaab734"
-      }
+      },
+      "cover": "covers/n-q8qpbagbsj.cover"
     },
     {
       "id": "n-69uhn8jem5",
@@ -3481,7 +3484,8 @@
         "key": "notes-1/n-8a323de689724d27a1a9633643e320a0.npdf",
         "size": 36371817,
         "sha256": "1a0d2d532147674b7e8f1979527a965197110ae0f77037fcf60aedc2f08225b6"
-      }
+      },
+      "cover": "covers/n-69uhn8jem5.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
