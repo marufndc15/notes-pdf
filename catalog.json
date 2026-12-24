@@ -3846,6 +3846,22 @@
         "sha256": "138921593bd7117d97b4b48ad4173079078e182fc1705b3c7b339e0857bd61ca"
       },
       "cover": "covers/n-kgxmrjj65j.cover"
+    },
+    {
+      "id": "n-dz7uczm3hg",
+      "file": "NCTB/Bangla/Class-7/n-dz7uczm3hg.npdf",
+      "title": "05. English Grammar and Composition",
+      "in": [
+        "NCTB/Bangla/Class-7",
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:18:06.478Z",
+      "stored": {
+        "key": "notes-1/n-b431ab182b7042e4b8e3bc525f227f69.npdf",
+        "size": 46295301,
+        "sha256": "9434031e3f4e485ac380b79395b510d86c3ee3f619cb62f89691fdfbc23c3043"
+      },
+      "cover": "covers/n-dz7uczm3hg.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
