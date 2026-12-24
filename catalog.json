@@ -6120,6 +6120,21 @@
         "sha256": "2d53fa4dd16a66b86090364967c6a688732f008e187db2405892249aa7815036"
       },
       "cover": "covers/n-6fsehh465m.cover"
+    },
+    {
+      "id": "n-9jy6p9t4c6",
+      "file": "NCTB/Madrasa/Class-9-10/n-9jy6p9t4c6.npdf",
+      "title": "21. হাদিস শরিফ",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:41:55.645Z",
+      "stored": {
+        "key": "notes-1/n-8ded74defe194198a39a349209c11512.npdf",
+        "size": 238089907,
+        "sha256": "69929dc61bc29b759cff5ec2cb132e62d03a56d0c876460fd5d146be1962b31c"
+      },
+      "cover": "covers/n-9jy6p9t4c6.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
