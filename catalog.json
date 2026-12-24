@@ -2820,6 +2820,20 @@
         "size": 41903712,
         "sha256": "89f4df80c5f717c949c80f783bdd0c94b8f022b4c69756bf59329b984f6538b0"
       }
+    },
+    {
+      "id": "n-ds67pyhcaz",
+      "file": "NCTB/Bangla/Class-8/n-ds67pyhcaz.npdf",
+      "title": "02. আনন্দপাঠ",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:16:55.180Z",
+      "stored": {
+        "key": "notes-1/n-534ea6ae991d496e83e5b5c1bff6282b.npdf",
+        "size": 36942167,
+        "sha256": "e3ddf917b9b07f6ae83b4b63049af565eeab48fdb471859b5941dcd3b5490138"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
