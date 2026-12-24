@@ -5595,6 +5595,21 @@
         "sha256": "af52925a37ae795c30d8ee5731b16bdd2cafaa2592eef71b20b4f429c2904d96"
       },
       "cover": "covers/n-35muhxukbb.cover"
+    },
+    {
+      "id": "n-438x4ayztf",
+      "file": "NCTB/English/Class-7/n-438x4ayztf.npdf",
+      "title": "16. Hindu Religion Studies",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:12:39.828Z",
+      "stored": {
+        "key": "notes-1/n-c872fd2b75a749238d3860cefe2dc24e.npdf",
+        "size": 31762308,
+        "sha256": "1cc0ab699dc668c28673f8360a525e9ccd420cdf045779a294ad87fa06b92c4f"
+      },
+      "cover": "covers/n-438x4ayztf.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
