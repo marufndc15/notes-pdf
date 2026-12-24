@@ -6570,6 +6570,21 @@
         "sha256": "9d4632e3f5f19ef58498ef8cbeb8512e711dabdbbc3acb6d649d18f43d78d838"
       },
       "cover": "covers/n-72tme8ahbz.cover"
+    },
+    {
+      "id": "n-jgcfdnaqup",
+      "file": "NCTB/Madrasa/Class-7/n-jgcfdnaqup.npdf",
+      "title": "13. কুরআন মাজিদ ও তাজভিদ",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:54:46.696Z",
+      "stored": {
+        "key": "notes-1/n-1c1ff85edd254cc7b8ecfd9be3cd172e.npdf",
+        "size": 72584907,
+        "sha256": "b2026f22c07ec87cc2b40e3485a8a943cc98abd0d094d1c979304166a7488e2a"
+      },
+      "cover": "covers/n-jgcfdnaqup.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
