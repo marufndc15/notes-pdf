@@ -6465,6 +6465,21 @@
         "sha256": "2316279a2d3cb4d2e0c41193d80241ea93df45712c8fd8ce87618ceacdc0c648"
       },
       "cover": "covers/n-g75j4shsge.cover"
+    },
+    {
+      "id": "n-rvsjgeej9f",
+      "file": "NCTB/Madrasa/Class-7/n-rvsjgeej9f.npdf",
+      "title": "06. বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:52:21.906Z",
+      "stored": {
+        "key": "notes-1/n-c65b0a7809b54bc8b794f6a1a61df7db.npdf",
+        "size": 63688071,
+        "sha256": "38c931555384bb195b3ab091b2be8c7ae0db95d19f0c1a1353478739fedc0e1a"
+      },
+      "cover": "covers/n-rvsjgeej9f.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
