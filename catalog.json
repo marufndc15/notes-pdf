@@ -8145,6 +8145,21 @@
         "sha256": "0772c7bcff1bfdc914eb5ffe1ebcee027183403e8ac8356c37b5f355af9f68ae"
       },
       "cover": "covers/n-hdvr3fbwuj.cover"
+    },
+    {
+      "id": "n-hxug5533gm",
+      "file": "NCTB/Technical/Class-9-10/n-hxug5533gm.npdf",
+      "title": "59. ইঞ্জিনিয়ারিং ড্রয়িং",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:41:47.746Z",
+      "stored": {
+        "key": "notes-1/n-b33c180b6e224d2fb76ee51b441c16b0.npdf",
+        "size": 81806601,
+        "sha256": "17aaad297839288276775417bb689ffb1657adbf2c23c0cada8852287d3f8ad0"
+      },
+      "cover": "covers/n-hxug5533gm.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
