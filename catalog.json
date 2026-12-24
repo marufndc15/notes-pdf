@@ -8220,6 +8220,21 @@
         "sha256": "2ef1879e0fbc143888e377cd0754d108bc349fe7cfffce152c3ebe4ab238f2b1"
       },
       "cover": "covers/n-5hxtdug3zz.cover"
+    },
+    {
+      "id": "n-2mtpvdd3h2",
+      "file": "Guide/Bangla/Class-9-10/Physics/n-2mtpvdd3h2.npdf",
+      "title": "08. অধ্যায় ৮ আলোর প্রতিফলন",
+      "in": [
+        "Guide/Bangla/Class-9-10/Physics"
+      ],
+      "uploaded": "2026-12-24T18:56:33.741Z",
+      "stored": {
+        "key": "notes-1/n-86c5f355301d469f96c38add119f0a26.npdf",
+        "size": 1088992,
+        "sha256": "1114ddd7598dbd7ccaccd93f4caa175e7ce12cbfe357350b23e2fd49099300ec"
+      },
+      "cover": "covers/n-2mtpvdd3h2.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
