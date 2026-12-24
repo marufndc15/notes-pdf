@@ -2652,6 +2652,20 @@
         "size": 38010543,
         "sha256": "b8af117e4f400f11c464686571405ba49c929808183ef8f5010b75a3a934a67d"
       }
+    },
+    {
+      "id": "n-xrmbh3hjfr",
+      "file": "NCTB/English/Class-9-10/n-xrmbh3hjfr.npdf",
+      "title": "23. Buddhist Religion Studies",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:57:02.480Z",
+      "stored": {
+        "key": "notes-1/n-0c79c183c3844e7fb2b340048fc8222b.npdf",
+        "size": 38137188,
+        "sha256": "c6edb03d15bc22aa13515febb4de3af685b7c8673757075d9c787e148ba5689e"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
