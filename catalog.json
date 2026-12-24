@@ -3131,6 +3131,20 @@
         "size": 102945760,
         "sha256": "7f7983701caa82ffd884840b145ed9a8d98d272b9e7b69fba8689459b67da861"
       }
+    },
+    {
+      "id": "n-h4qr8y55jr",
+      "file": "NCTB/Bangla/Class-9-10/n-h4qr8y55jr.npdf",
+      "title": "11. জীববিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:42:35.415Z",
+      "stored": {
+        "key": "notes-1/n-70068a7c8010441ba12ff1fa2805020a.npdf",
+        "size": 107780133,
+        "sha256": "29f0178a10e4f8b8b3741cd8f366979713e71b56ad53b24d4150da93e536e317"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
