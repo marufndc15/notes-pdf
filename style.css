@@ -130,6 +130,11 @@ main { max-width: 1200px; margin: -56px auto 0; padding: 0 16px 40px; display: f
 .note > .row { gap: 10px; }
 .note .round { width: 40px; }
 .note.fresh .small { color: var(--wine); }
+.notes .search + * { margin-top: 12px; }
+.folder { width: 100%; min-height: 64px; padding: 10px 4px; gap: 12px; border-bottom: 1px solid var(--line); background: transparent; color: var(--wine); text-align: left; font-weight: 400; }
+.folder:hover { background: var(--paper); }
+.folder .grow > * { display: block; }
+.folder strong { color: var(--ink); font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
 .search { border-radius: 99px; background: var(--paper); }
 .undo { position: sticky; bottom: 12px; margin-top: 14px; box-shadow: 0 6px 18px rgba(74, 13, 32, .18); }
 

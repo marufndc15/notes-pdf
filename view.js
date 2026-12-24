@@ -2,7 +2,7 @@
 
 import { Component, h } from './vendor/preact.js';
 import htm from './vendor/htm.js';
-import { countIn, foldersIn, ICONS, outerOf, pathTo, placeName } from './library.js';
+import { browse, countIn, foldersIn, ICONS, outerOf, pathTo, placeName } from './library.js';
 import { isBig } from './releases.js';
 import { sealedSize } from './seal.js';
 import { bn, day, firstLetter, gigabytes, matches, size } from './text.js';
@@ -89,7 +89,8 @@ export function Page({ app, state, config, library, notes }) {
             </div>
           </div>`}
         <${Upload} app=${app} state=${state} catalog=${library.catalog} notes=${notes} />
-        <${Notes} app=${app} catalog=${library.catalog} notes=${notes} removed=${state.removed} />`}
+        <${Notes} app=${app} catalog=${library.catalog} notes=${notes} removed=${state.removed}
+          chosen=${inside(state.exam, state.subject)} />`}
     </main>`;
 }
 
@@ -418,19 +419,42 @@ function Go({ app, state, catalog }) {
     </button>`;
 }
 
+/** The notes, folder by folder. It goes along to the folder that is chosen for uploading. */
 class Notes extends Component {
-  state = { find: '', limit: SHOWN, editing: null };
+  state = { at: '', find: '', limit: SHOWN, editing: null };
 
-  render({ app, catalog, notes, removed }, { find, limit }) {
+  open = (at) => this.setState({ at, find: '', limit: SHOWN, editing: null });
+
+  componentDidUpdate(before) {
+    if (before.chosen !== this.props.chosen) this.open(this.props.chosen);
+  }
+
+  render({ app, catalog, notes, removed }, { at, find, limit }) {
     const nameOf = (note) => `${note.title} ${note.places.map((place) => placeName(catalog, place)).join(' ')}`;
-    const found = find.trim() ? notes.filter((note) => matches(find.trim(), nameOf(note))) : notes;
+    const here = browse(catalog, notes, at);
+    const isFinding = find.trim() !== '';
+    const found = isFinding ? notes.filter((note) => matches(find.trim(), nameOf(note))) : here.notes;
+    const folders = isFinding ? [] : here.folders;
+    const nothing = !notes.length ? 'এখনো কোনো নোট তোলা হয়নি।'
+      : isFinding ? 'এই নামে কোনো নোট নেই।' : 'এই ফোল্ডারে কোনো নোট নেই।';
     return html`
       <section class="card notes">
         <h2>আগে তোলা নোট</h2>
-        <input type="search" class="field search" aria-label="নোট খুঁজুন" placeholder="নাম বা বিষয় দিয়ে খুঁজুন" value=${find}
+        <input type="search" class="field search" aria-label="নোট খুঁজুন" placeholder="সব ফোল্ডারে খুঁজুন" value=${find}
           onInput=${(event) => this.setState({ find: event.target.value, limit: SHOWN })} />
-        <div>${found.slice(0, limit).map((note) => this.note(app, catalog, note))}</div>
-        ${!found.length && html`<p class="soft">${notes.length ? 'এই নামে কোনো নোট নেই।' : 'এখনো কোনো নোট তোলা হয়নি।'}</p>`}
+        ${at && !isFinding && html`
+          <div class="row">
+            <${Round} icon="back" look="filled" label="এক ধাপ পিছনে" onClick=${() => this.open(outerOf(at))} />
+            <strong class="grow">${placeName(catalog, at)}</strong>
+          </div>`}
+        ${folders.length > 0 && html`<div>${folders.map(({ place, count }, i) => html`
+          <button type="button" key=${place} class="folder row" onClick=${() => this.open(place)}>
+            <span class="letter" aria-hidden="true" style=${letterColor(i)}>${firstLetter(nameOfLast(catalog, place))}</span>
+            <span class="grow"><strong>${nameOfLast(catalog, place)}</strong><span class="small soft">${bn(count)}টা নোট</span></span>
+            <${Icon} name="next" />
+          </button>`)}</div>`}
+        <div>${found.slice(0, limit).map((note) => this.note(app, catalog, note, isFinding ? '' : at))}</div>
+        ${!found.length && !folders.length && html`<p class="soft">${nothing}</p>`}
         ${found.length > limit && html`
           <button type="button" class="pill" onClick=${() => this.setState({ limit: limit + SHOWN })}>আরও দেখুন (${bn(found.length - limit)})</button>`}
         ${removed && html`
@@ -441,14 +465,17 @@ class Notes extends Component {
       </section>`;
   }
 
-  note(app, catalog, note) {
+  /** One note. In the folder [at] it only tells in which other places it is. */
+  note(app, catalog, note, at) {
     const { file, title, places } = note;
     const { editing } = this.state;
     const draft = editing?.file === file ? editing : null;
-    const [examId, ...ids] = places[0].split('/');
+    const main = at || places[0];
+    const others = places.filter((place) => place !== at).map((place) => placeName(catalog, place)).join(', ');
+    const [examId, ...ids] = main.split('/');
     const index = foldersIn(catalog, examId, ids.slice(0, -1).join('/')).findIndex((folder) => folder.id === ids.at(-1));
     const when = day(note.uploaded);
-    const about = [placesText(catalog, places), size(note.size), when, !note.isSealed && 'encrypt করা নয়'];
+    const about = [at ? others && `আরও আছে: ${others}` : placesText(catalog, places), size(note.size), when, !note.isSealed && 'encrypt করা নয়'];
     const save = () => {
       const name = draft.title.trim().normalize('NFC') || title;
       if (name !== title || String(draft.places) !== String(places)) app.editNote(file, { title: name, places: draft.places });
@@ -461,7 +488,7 @@ class Notes extends Component {
     return html`
       <div key=${file} class="note ${when === 'এইমাত্র' ? 'fresh in' : ''}">
         <div class="row">
-          <span class="letter" aria-hidden="true" style=${letterColor(index)}>${firstLetter(nameOfLast(catalog, places[0]))}</span>
+          <span class="letter" aria-hidden="true" style=${letterColor(index)}>${firstLetter(nameOfLast(catalog, main))}</span>
           <div class="grow">
             ${draft
               ? html`<input ref=${focus} class="field new" aria-label="নতুন নাম" value=${draft.title}

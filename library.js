@@ -137,6 +137,28 @@ export const countIn = (notes, examId, path) => {
   return notes.filter((note) => note.places.some((place) => isWithin(place, outer))).length;
 };
 
+/**
+ * What is at a place, for looking through the notes: the notes right there, and the folders with notes
+ * in them, in the order of the catalog. The place '' has the exams. A folder that is not in the catalog
+ * comes last, so that every note can be found.
+ */
+export function browse(catalog, notes, at) {
+  const start = at ? `${at}/` : '';
+  const [examId, ...ids] = namesIn(at);
+  const order = (at ? foldersIn(catalog, examId, ids.join('/')) : catalog.exams).map(({ id }) => id);
+  const counts = new Map();
+  for (const { places } of notes) {
+    const inner = places.filter((place) => place.startsWith(start)).map((place) => place.slice(start.length).split('/')[0]);
+    for (const id of new Set(inner)) counts.set(id, (counts.get(id) ?? 0) + 1);
+  }
+  const rank = (id) => (order.includes(id) ? order.indexOf(id) : order.length);
+  return {
+    folders: [...counts].map(([id, count]) => ({ place: start + id, count })).sort((a, b) =>
+      rank(lastOf(a.place)) - rank(lastOf(b.place))),
+    notes: notes.filter(({ places }) => places.includes(at)),
+  };
+}
+
 /** Removes an exam, or one of its folders, unless there are notes in it. */
 export const removePlace = (examId, path) => (library) => {
   if (countIn(notesOf(library), examId, path) > 0) return library;
