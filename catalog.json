@@ -4638,6 +4638,21 @@
         "sha256": "52fa5b523eab300c1d65f5a7800aebbeece438382442554f049445bbbdf132de"
       },
       "cover": "covers/n-8pqcapqgef.cover"
+    },
+    {
+      "id": "n-urdgcce7sz",
+      "file": "NCTB/Bangla/Class-5/n-urdgcce7sz.npdf",
+      "title": "04. প্রাথমিক বিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-5"
+      ],
+      "uploaded": "2026-12-24T16:41:12.051Z",
+      "stored": {
+        "key": "notes-1/n-59106ace056f4683b27613851e3d5e67.npdf",
+        "size": 84839335,
+        "sha256": "6121d8f212c6e0ef5377337f13f33468b36a65c2014e6ea5b391872698b08ab2"
+      },
+      "cover": "covers/n-urdgcce7sz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
