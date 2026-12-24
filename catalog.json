@@ -7035,6 +7035,21 @@
         "sha256": "8be1ec7d23b6d2e22596b46cc22dcd74d347743905fdbb209167c91ee8101a14"
       },
       "cover": "covers/n-becpne2hha.cover"
+    },
+    {
+      "id": "n-ejhbgmqnze",
+      "file": "NCTB/Madrasa/Class-4/n-ejhbgmqnze.npdf",
+      "title": "01. আমার বাংলা বই",
+      "in": [
+        "NCTB/Madrasa/Class-4"
+      ],
+      "uploaded": "2026-12-24T18:06:54.794Z",
+      "stored": {
+        "key": "notes-1/n-11e290ab0f774ac5ad4a1af55f087c1a.npdf",
+        "size": 39490467,
+        "sha256": "60e6bce70e4bd9eeb42dfc1f847797b41aa067fd79a9de0071592d953dc59c3d"
+      },
+      "cover": "covers/n-ejhbgmqnze.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
