@@ -6660,6 +6660,21 @@
         "sha256": "4f1f361282c9a5d75fcf7d5838f2f296a983f2a78ceb882be3599c785095b425"
       },
       "cover": "covers/n-nm4put76gf.cover"
+    },
+    {
+      "id": "n-y6ev2wcuys",
+      "file": "NCTB/Madrasa/Class-6/n-y6ev2wcuys.npdf",
+      "title": "03. English Grammar and Composition",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T17:58:04.276Z",
+      "stored": {
+        "key": "notes-1/n-e078930a63384e9b9b7a1d048506bc2d.npdf",
+        "size": 30921602,
+        "sha256": "1b4c639e649ea296d6d2c31eb5590f1b8a1b1f329b764dcbf6de98586e7bcbb6"
+      },
+      "cover": "covers/n-y6ev2wcuys.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
