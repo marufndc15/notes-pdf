@@ -7845,6 +7845,21 @@
         "sha256": "f2340c7b70cfd0ddee11718c60833982f5d070a292df7614a79683bf69742c29"
       },
       "cover": "covers/n-2y36k3my4g.cover"
+    },
+    {
+      "id": "n-79246b97ay",
+      "file": "NCTB/Technical/Class-9-10/n-79246b97ay.npdf",
+      "title": "39. পেশেন্ট কেয়ার টেকনিক-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:32:26.664Z",
+      "stored": {
+        "key": "notes-1/n-19cc84f044c84856b3dbc9b2b7dc5a25.npdf",
+        "size": 84599006,
+        "sha256": "4b1065cc22cf627ff92f44bbca1c54793395153862b104926b6ac3b6f9f85edc"
+      },
+      "cover": "covers/n-79246b97ay.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
