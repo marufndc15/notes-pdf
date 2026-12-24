@@ -3018,6 +3018,21 @@
         "size": 46826404,
         "sha256": "29ef885d0573c1588307449566c72b161f757158f90704a3101c75d18f2940da"
       }
+    },
+    {
+      "id": "n-rx8z72xvn2",
+      "file": "NCTB/Bangla/Class-9-10/n-rx8z72xvn2.npdf",
+      "title": "03. বাংলা ভাষার ব্যাকরণ",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:35:44.574Z",
+      "stored": {
+        "key": "notes-1/n-c0a698b4827e42f58b094ae2a787ba05.npdf",
+        "size": 143180687,
+        "sha256": "8d718511dcea649a47b7c288ddcabcbe6ca9d3b19416a3193e544e2b9419d129"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
