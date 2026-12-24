@@ -7695,6 +7695,21 @@
         "sha256": "3518b3eb22f37fe8867f08d1b6110b0bc1938757e8a9fe482374c3250626cb8d"
       },
       "cover": "covers/n-bgrnph8mqx.cover"
+    },
+    {
+      "id": "n-hvwg7kzwze",
+      "file": "NCTB/Technical/Class-9-10/n-hvwg7kzwze.npdf",
+      "title": "29. ফুড প্রসেসিং অ্যান্ড প্রিজারভেশন-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:27:25.997Z",
+      "stored": {
+        "key": "notes-1/n-3554ac9cc609495e9336c51b3536f4bf.npdf",
+        "size": 67944019,
+        "sha256": "759786d1c358956714a6b55a64f0e8727f7c428115a1809a92470a0303c88833"
+      },
+      "cover": "covers/n-hvwg7kzwze.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
