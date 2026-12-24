@@ -3386,6 +3386,21 @@
         "size": 50497303,
         "sha256": "688036d60507a3896a1bb432367896305fa232084893330152706d52fbaab734"
       }
+    },
+    {
+      "id": "n-69uhn8jem5",
+      "file": "NCTB/Bangla/Class-9-10/n-69uhn8jem5.npdf",
+      "title": "33. সংগীত",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:51:38.198Z",
+      "stored": {
+        "key": "notes-1/n-8a323de689724d27a1a9633643e320a0.npdf",
+        "size": 36371817,
+        "sha256": "1a0d2d532147674b7e8f1979527a965197110ae0f77037fcf60aedc2f08225b6"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
