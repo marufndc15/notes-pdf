@@ -2484,6 +2484,20 @@
         "size": 53337954,
         "sha256": "b8df2d1efc733f2b89825aa77e21ff138a7bb6be660acc0adb1ad4a922895bb0"
       }
+    },
+    {
+      "id": "n-5pkpw6f2v4",
+      "file": "NCTB/English/Class-9-10/n-5pkpw6f2v4.npdf",
+      "title": "11. Biology",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:53:12.442Z",
+      "stored": {
+        "key": "notes-1/n-e900f8a189094562875dbf5290f562a0.npdf",
+        "size": 72473999,
+        "sha256": "7a797cebe6e9da28ef96085084ca55b1607ee74de411563b5996922f30a3901f"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
