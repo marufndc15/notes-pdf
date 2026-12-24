@@ -7890,6 +7890,21 @@
         "sha256": "11b56f065c4dda0fd1c0ea0faf9d315955b09b41e01ab3f319feb5d06b438d57"
       },
       "cover": "covers/n-jeypn63mt4.cover"
+    },
+    {
+      "id": "n-fgsudwy8u9",
+      "file": "NCTB/Technical/Class-9-10/n-fgsudwy8u9.npdf",
+      "title": "42. জেনারেলে ইলেকট্রিক্যাল ওয়ার্কস-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:33:59.322Z",
+      "stored": {
+        "key": "notes-1/n-83b503ddb0db4a8f98516a3152f0e78c.npdf",
+        "size": 63382180,
+        "sha256": "c7e37cc288db0796d006ae5d9b3c0ec1a235558ab234e974b6107854e603c7c9"
+      },
+      "cover": "covers/n-fgsudwy8u9.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
