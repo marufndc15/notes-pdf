@@ -2316,6 +2316,20 @@
         "size": 39483414,
         "sha256": "ba676744ba0ba00ca4fe89d963135a20330e54be88072050bab2833f9f10b2dd"
       }
+    },
+    {
+      "id": "n-sppbt6mnt4",
+      "file": "NCTB/Bangla/Class-9-10/n-sppbt6mnt4.npdf",
+      "title": "05. Secondary (BV)-2026 Class 9-10 English Grammar and Composition compressed",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:35:52.917Z",
+      "stored": {
+        "key": "notes-1/n-d3efb2e63b604d51b2465e0c40f1aa3f.npdf",
+        "size": 87562429,
+        "sha256": "0ed63a86dc77dc5aa8f11aa9a9535d2059a058ed4611e7056b101e09f9027929"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
