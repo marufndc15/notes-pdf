@@ -4970,6 +4970,21 @@
         "sha256": "3fc83079e8110f98c50ef2d5360ef29441f4d833b997de093b2a86624da83c89"
       },
       "cover": "covers/n-pdpb6tb76g.cover"
+    },
+    {
+      "id": "n-2frhgd2hnx",
+      "file": "NCTB/English/Class-4/n-2frhgd2hnx.npdf",
+      "title": "03. Elementary Mathematics",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:50:39.530Z",
+      "stored": {
+        "key": "notes-1/n-08fb113b9ff64cc295fdc6b037b2baf4.npdf",
+        "size": 49937656,
+        "sha256": "33577a6f569e35b9fe802e28f8cbd13cbddb7840e89eba2f4f7b3739bdaa1768"
+      },
+      "cover": "covers/n-2frhgd2hnx.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
