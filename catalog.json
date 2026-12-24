@@ -6750,6 +6750,21 @@
         "sha256": "ee3b1cae001722f083e175595daae651110db57c7b607ddd5409f40f01cb8d74"
       },
       "cover": "covers/n-cmtqtu54jw.cover"
+    },
+    {
+      "id": "n-rwrwajpgfz",
+      "file": "NCTB/Madrasa/Class-6/n-rwrwajpgfz.npdf",
+      "title": "09.কৃষিশিক্ষা",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T17:59:23.639Z",
+      "stored": {
+        "key": "notes-1/n-c7aa34be6c1d4b46913b01d872a3e49d.npdf",
+        "size": 22315716,
+        "sha256": "b5490b470416359bb01bb6db60725369e22cc245c2bcbd1316a12e243b959f56"
+      },
+      "cover": "covers/n-rwrwajpgfz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
