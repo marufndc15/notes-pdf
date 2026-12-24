@@ -5880,6 +5880,21 @@
         "sha256": "0cc9beddef1efd9becab68adc4fd3d2f809dd5575fae3af7b72b3b4fd84dceae"
       },
       "cover": "covers/n-9exjn3dg2u.cover"
+    },
+    {
+      "id": "n-7rvv4a32bz",
+      "file": "NCTB/Madrasa/Class-9-10/n-7rvv4a32bz.npdf",
+      "title": "05. গণিত",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:22:47.833Z",
+      "stored": {
+        "key": "notes-1/n-c5556b2f52ba4edb9f74e644db0587fe.npdf",
+        "size": 106542687,
+        "sha256": "ec7c6e2f8501546053c29a83b749a8263ff0faa27a11600555a93e4a019684a9"
+      },
+      "cover": "covers/n-7rvv4a32bz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
