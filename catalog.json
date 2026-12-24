@@ -8100,6 +8100,21 @@
         "sha256": "b010c10ebcd6e031e7f2907cdfd85ede38bd11ce76e329dc32ab3f22a9e1ed69"
       },
       "cover": "covers/n-b7qr8ha92s.cover"
+    },
+    {
+      "id": "n-tpyj9tdbf9",
+      "file": "NCTB/Technical/Class-9-10/n-tpyj9tdbf9.npdf",
+      "title": "56. নিটিং-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:39:49.934Z",
+      "stored": {
+        "key": "notes-1/n-1a8dccbf324a46c98137399161d79425.npdf",
+        "size": 75695850,
+        "sha256": "0095aafe3721389bcf75bd24179a015c6d80f2731196631a1c5e900666c70acc"
+      },
+      "cover": "covers/n-tpyj9tdbf9.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
