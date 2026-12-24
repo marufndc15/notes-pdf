@@ -4072,21 +4072,6 @@
         "sha256": "41bfa7f522fe92b083945d4cbe4b5cfed076b8f6d35cee05b1ef0c2d82497e7d"
       },
       "cover": "covers/n-avgdqck7cj.cover"
-    },
-    {
-      "id": "n-e6hxzn8zk5",
-      "file": "NCTB/Bangla/Class-6/n-e6hxzn8zk5.npdf",
-      "title": "20. সংস্কৃত",
-      "in": [
-        "NCTB/Bangla/Class-6"
-      ],
-      "uploaded": "2026-12-24T16:25:47.209Z",
-      "stored": {
-        "key": "notes-1/n-dbaf11aee0434d28ad6f42fb0c4a9f51.npdf",
-        "size": 43324988,
-        "sha256": "3a02919efd485e9502a19fcf2bc056e7dae6c7b32a4bb37b7e77bc9652b8e366"
-      },
-      "cover": "covers/n-e6hxzn8zk5.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
