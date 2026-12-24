@@ -4169,6 +4169,22 @@
         "sha256": "08437f5d31f1b57e802956c1fdc8c11fe74d2b1b98888a2aa481ffa6367c0af0"
       },
       "cover": "covers/n-v7nsqs2v7x.cover"
+    },
+    {
+      "id": "n-syuv958yp4",
+      "file": "NCTB/Bangla/Class-6/n-syuv958yp4.npdf",
+      "title": "21. পালি",
+      "in": [
+        "NCTB/Bangla/Class-6",
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:30:25.141Z",
+      "stored": {
+        "key": "notes-1/n-7873da2b017646e9b39af1616c393bc6.npdf",
+        "size": 18931819,
+        "sha256": "4573eccfdfff47cabf476848024315517b10d26fa385ed441bca39b429b8eae4"
+      },
+      "cover": "covers/n-syuv958yp4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
