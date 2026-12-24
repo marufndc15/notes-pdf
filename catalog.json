@@ -3718,6 +3718,22 @@
         "sha256": "0a1dd80d8cec50b9a932ea115dbc5e505bcda5e0b2d385e2c8c9acd94fd13a56"
       },
       "cover": "covers/n-4tba8vmckc.cover"
+    },
+    {
+      "id": "n-uyxcfzhyj2",
+      "file": "NCTB/Bangla/Class-7/n-uyxcfzhyj2.npdf",
+      "title": "19. সহজ আরবি পাঠ",
+      "in": [
+        "NCTB/Bangla/Class-7",
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:15:37.921Z",
+      "stored": {
+        "key": "notes-1/n-8d10a2894b014267bf149cc5ef3147e0.npdf",
+        "size": 12314855,
+        "sha256": "44e949875f51a33785db53994f2f89758bf5ed55ddb27f895f80d56922c26813"
+      },
+      "cover": "covers/n-uyxcfzhyj2.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
