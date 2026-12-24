@@ -5227,6 +5227,21 @@
         "sha256": "1740f98ba0da27c0f2fe1b53ed4e57df45c9bb11899af9828023dd9a8d1ea20e"
       },
       "cover": "covers/n-bfhs4fbq99.cover"
+    },
+    {
+      "id": "n-ngahacve86",
+      "file": "NCTB/Bangla/Class-3/n-ngahacve86.npdf",
+      "title": "07. হিন্দুধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-3"
+      ],
+      "uploaded": "2026-12-24T16:55:56.789Z",
+      "stored": {
+        "key": "notes-1/n-1643b32d256640fb97c5c758f3161992.npdf",
+        "size": 22066978,
+        "sha256": "6429e43fcf15c95f7f5b7daf597e2e1459da8717fa5ef0d02833d7e9d277a250"
+      },
+      "cover": "covers/n-ngahacve86.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
