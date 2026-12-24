@@ -7560,6 +7560,21 @@
         "sha256": "648d4f9d274c085bb7e8bb728dfa296f6ea106739801b288247783ff31525cea"
       },
       "cover": "covers/n-ua85x67bsd.cover"
+    },
+    {
+      "id": "n-v97wexhcmw",
+      "file": "NCTB/Technical/Class-9-10/n-v97wexhcmw.npdf",
+      "title": "20. অ্যাপারেল ম্যানুফেকচারিং বেসিকস-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:23:23.731Z",
+      "stored": {
+        "key": "notes-1/n-d5d09d7f492e44579fe0fc1ccfc86eaa.npdf",
+        "size": 43719312,
+        "sha256": "3ac8bafd983f559ec7226f3385760e0cc081df535d5f21a074b4bb2f30ad3877"
+      },
+      "cover": "covers/n-v97wexhcmw.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
