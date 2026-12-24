@@ -2568,6 +2568,20 @@
         "size": 48251910,
         "sha256": "c940252460397626dda1909bf6db798db1cfe6ea2ebbe8edd5a4c07108420b0c"
       }
+    },
+    {
+      "id": "n-kkwd98fy7y",
+      "file": "NCTB/English/Class-9-10/n-kkwd98fy7y.npdf",
+      "title": "17. Civics",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:55:00.303Z",
+      "stored": {
+        "key": "notes-1/n-1a83aca9b31a4b68a6f93f63938ddf4c.npdf",
+        "size": 64425830,
+        "sha256": "75ad69d290a0acb62dd4f3232b2ae28858e70331af80ef8d412df2b6d5862d4d"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
