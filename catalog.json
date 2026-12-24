@@ -7620,6 +7620,21 @@
         "sha256": "d4c1fb96946d0092a83ec18822d15b33aaa9dbe74d779c7ea066230cde680d60"
       },
       "cover": "covers/n-e6x7fzf4ev.cover"
+    },
+    {
+      "id": "n-gr6x3w88mq",
+      "file": "NCTB/Technical/Class-9-10/n-gr6x3w88mq.npdf",
+      "title": "24. ইলেকট্রিক্যাল মেইনটেন্যান্স ওয়ার্কস-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:24:56.041Z",
+      "stored": {
+        "key": "notes-1/n-9b6947aed8b848d5b19fda0e7ae29a7e.npdf",
+        "size": 72603188,
+        "sha256": "d591018b381dda57cfbb48df36ce0fbe316fde324c838a7a1882b235de0ddc0c"
+      },
+      "cover": "covers/n-gr6x3w88mq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
