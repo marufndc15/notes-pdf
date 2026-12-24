@@ -5970,6 +5970,21 @@
         "sha256": "780445daf2714247c29b6bdbddb2a96992686951e5753109482956afb2a19ebb"
       },
       "cover": "covers/n-3a644gbg77.cover"
+    },
+    {
+      "id": "n-cat3darxw7",
+      "file": "NCTB/Madrasa/Class-9-10/n-cat3darxw7.npdf",
+      "title": "11. রসায়ন",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:25:28.556Z",
+      "stored": {
+        "key": "notes-1/n-cec92f32b02943fca6b8bd87e4dbe201.npdf",
+        "size": 103105872,
+        "sha256": "3a9cae73dfb7ab10643d3a3a5c691a94a0bb6c7765430dbce85d5ba7fcd5fbd0"
+      },
+      "cover": "covers/n-cat3darxw7.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
