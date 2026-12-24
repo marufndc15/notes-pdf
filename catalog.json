@@ -5455,6 +5455,22 @@
         "sha256": "e54dfda76edb853e4e54fd655d195c96944bb3ac4e6e0d866d4380884e8a0a09"
       },
       "cover": "covers/n-hfwvaatksw.cover"
+    },
+    {
+      "id": "n-zh8p2bkqj9",
+      "file": "NCTB/Bangla/Class-1/n-zh8p2bkqj9.npdf",
+      "title": "02. English for Today",
+      "in": [
+        "NCTB/Bangla/Class-1",
+        "NCTB/English/Class-1"
+      ],
+      "uploaded": "2026-12-24T17:01:28.929Z",
+      "stored": {
+        "key": "notes-1/n-ba0ed8e2cc4c411495d03e3d239ca271.npdf",
+        "size": 14742446,
+        "sha256": "2d0d1e8288b94994d1d8424f8fd91a72b8ea62fc9c3cebfc84042b44c3ea8499"
+      },
+      "cover": "covers/n-zh8p2bkqj9.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
