@@ -4516,6 +4516,21 @@
         "sha256": "b9d39684e73df79b977a09241bc8fc1b526345dfaad8d77009d2d13af797237f"
       },
       "cover": "covers/n-2uh7vrmehw.cover"
+    },
+    {
+      "id": "n-drew27pn4c",
+      "file": "NCTB/English/Class-6/n-drew27pn4c.npdf",
+      "title": "14. Arts and Crafts",
+      "in": [
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:37:54.038Z",
+      "stored": {
+        "key": "notes-1/n-7331de0251c14a089abdaad60174bc1c.npdf",
+        "size": 11809676,
+        "sha256": "fb1ba11585162d6d7f60accea4a6f965b82bd4f099ecb9ab1e53f7375e0671da"
+      },
+      "cover": "covers/n-drew27pn4c.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
