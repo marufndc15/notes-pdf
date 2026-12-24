@@ -5445,6 +5445,21 @@
         "sha256": "a3f1873d1aa02243865916fec446a3190fb9b5ae2a5dd263a4edd07719971a1a"
       },
       "cover": "covers/n-wv37kpvhas.cover"
+    },
+    {
+      "id": "n-btuczvg5yn",
+      "file": "NCTB/English/Class-7/n-btuczvg5yn.npdf",
+      "title": "06. General Mathematics",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:10:11.670Z",
+      "stored": {
+        "key": "notes-1/n-784d5d33fd5948eab02dd5cdad173a63.npdf",
+        "size": 54828825,
+        "sha256": "dae5ce378b2f44a376dd4d373f51778af976ef58393a81017ade7633ce256b53"
+      },
+      "cover": "covers/n-btuczvg5yn.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
