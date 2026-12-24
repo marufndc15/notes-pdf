@@ -2596,6 +2596,20 @@
         "size": 66069790,
         "sha256": "b44ff21e9add7fbd08a34b0bc82af2bbe9f687db71a965af9c0bbebd3f2d1359"
       }
+    },
+    {
+      "id": "n-q2xhcuw8vv",
+      "file": "NCTB/English/Class-9-10/n-q2xhcuw8vv.npdf",
+      "title": "19. Finance & Banking",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:55:34.064Z",
+      "stored": {
+        "key": "notes-1/n-d3e33ba5ffb54d72b2dba4532d1fc947.npdf",
+        "size": 44754093,
+        "sha256": "12887c0491d97f58d5da3057f8cf8293e360b6aa663e50bb796f67e0ebee49b1"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
