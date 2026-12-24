@@ -7290,6 +7290,21 @@
         "sha256": "f29d1cfbcf892d92b6283fdc1c9d3e388b1db61b2f49a339f481f578057ce636"
       },
       "cover": "covers/n-yy2d77w4ue.cover"
+    },
+    {
+      "id": "n-rve7239k5k",
+      "file": "NCTB/Technical/Class-9-10/n-rve7239k5k.npdf",
+      "title": "02. অ্যাগ্রোবেসড ফুড- ২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:17:06.813Z",
+      "stored": {
+        "key": "notes-1/n-dda4044c9151464298b8c89e3f43af2d.npdf",
+        "size": 63711856,
+        "sha256": "46f1968634e150115c637f88b9cef0696519970d71f6c52af2d031246e9e4293"
+      },
+      "cover": "covers/n-rve7239k5k.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
