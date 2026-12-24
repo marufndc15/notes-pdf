@@ -7680,6 +7680,21 @@
         "sha256": "659eaad7d970f6e0cd6ad365e6041c09d1d5ef68c9721d28cc47c0a7cd97e86b"
       },
       "cover": "covers/n-qx5nwr63te.cover"
+    },
+    {
+      "id": "n-bgrnph8mqx",
+      "file": "NCTB/Technical/Class-9-10/n-bgrnph8mqx.npdf",
+      "title": "28. ফিস কালচার অ্যান্ড ব্রিডিং-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:27:04.416Z",
+      "stored": {
+        "key": "notes-1/n-1999c6c6ed8d44eb8bc0d4e7c7f4fcd2.npdf",
+        "size": 63262692,
+        "sha256": "3518b3eb22f37fe8867f08d1b6110b0bc1938757e8a9fe482374c3250626cb8d"
+      },
+      "cover": "covers/n-bgrnph8mqx.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
