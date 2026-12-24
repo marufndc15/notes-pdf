@@ -3047,6 +3047,20 @@
         "size": 39483414,
         "sha256": "dc1ec1ea127560a977f6eeb18f2ef837d9de0fd0631b5c869266de12eb9b2deb"
       }
+    },
+    {
+      "id": "n-gkcjv8zd86",
+      "file": "NCTB/Bangla/Class-9-10/n-gkcjv8zd86.npdf",
+      "title": "05. গণিত",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:37:14.752Z",
+      "stored": {
+        "key": "notes-1/n-2b1a3409fc304462a1cf58890077e54f.npdf",
+        "size": 87562429,
+        "sha256": "46b9cd5d7262da0e42371cd7c88d8ab0c792bc96a75979650b2a9441c356f2c5"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
