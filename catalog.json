@@ -6900,6 +6900,21 @@
         "sha256": "1df5240c802e5e7221c049c17bd519d18c45acb75693700204914f76d10b7cb9"
       },
       "cover": "covers/n-bez8gn6ckh.cover"
+    },
+    {
+      "id": "n-uyqkucndft",
+      "file": "NCTB/Technical/Class-8/n-uyqkucndft.npdf",
+      "title": "কর্মমুখী প্রকৌশল শিক্ষা-৩",
+      "in": [
+        "NCTB/Technical/Class-8"
+      ],
+      "uploaded": "2026-12-24T18:03:33.313Z",
+      "stored": {
+        "key": "notes-1/n-61326c3666784652a00b8d91cb542c16.npdf",
+        "size": 73398971,
+        "sha256": "d17789ac045a789bdc6d8824b075472537f2bb458483fecbb2ce9132705a1199"
+      },
+      "cover": "covers/n-uyqkucndft.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
