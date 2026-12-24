@@ -3598,6 +3598,21 @@
         "sha256": "c8bb30bce0dadc44aef949a1b5a5a46418649ce70c4c0acd54024449420fbbc6"
       },
       "cover": "covers/n-vbgm8ha7ua.cover"
+    },
+    {
+      "id": "n-q7nrcz62jm",
+      "file": "NCTB/English/Class-8/n-q7nrcz62jm.npdf",
+      "title": "11. Work and Life Oriented Education",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:11:23.197Z",
+      "stored": {
+        "key": "notes-1/n-c507b7dab37e49218d5c4b33fbd63c54.npdf",
+        "size": 36139897,
+        "sha256": "8040fa301b550fd5abcb618b0acb3f54755ba393f63be708dc42014c72dce962"
+      },
+      "cover": "covers/n-q7nrcz62jm.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
