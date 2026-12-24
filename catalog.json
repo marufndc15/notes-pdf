@@ -2750,6 +2750,20 @@
         "size": 42944754,
         "sha256": "2c1247886d620c7d980e66055a6045966200638d2cd1c6742949eefd205afee7"
       }
+    },
+    {
+      "id": "n-mmt9z48rb4",
+      "file": "NCTB/English/Class-9-10/n-mmt9z48rb4.npdf",
+      "title": "30. Arabic",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:59:29.626Z",
+      "stored": {
+        "key": "notes-1/n-28f148583cc841279349948f0ad31f61.npdf",
+        "size": 76241279,
+        "sha256": "807fe73035eefca38f851f1daa5d7b5f31bb303b4ea641c481949f9a91d8b0f4"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
