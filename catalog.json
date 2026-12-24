@@ -3016,6 +3016,20 @@
         "size": 22494014,
         "sha256": "9e9c68f4ec90a21a36df3801a076c9ca0170d41b1c1fc0ef7e154df1166fdfb0"
       }
+    },
+    {
+      "id": "n-jmgdra4fqs",
+      "file": "NCTB/Bangla/Class-8/n-jmgdra4fqs.npdf",
+      "title": "21.পালি",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:21:15.174Z",
+      "stored": {
+        "key": "notes-1/n-9261a9938fd94e29ac331bc9a8d71ee6.npdf",
+        "size": 44866307,
+        "sha256": "ddc8d885d868bda23fa9c027a7761f69cd4f543fb12e7e780d6c1a35f65c14c6"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
