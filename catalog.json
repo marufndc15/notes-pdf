@@ -6150,6 +6150,21 @@
         "sha256": "dd14a34bb134f85bb14e2cadc168dbdfc5ac59a6b26243d512e1ab261df9883e"
       },
       "cover": "covers/n-qpwrs7t87u.cover"
+    },
+    {
+      "id": "n-89nn42qbs8",
+      "file": "NCTB/Madrasa/Class-8/n-89nn42qbs8.npdf",
+      "title": "01. সাহিত্য-কণিকা",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:43:56.375Z",
+      "stored": {
+        "key": "notes-1/n-207d2aa38542465bbd7ba76a394e1084.npdf",
+        "size": 44608407,
+        "sha256": "28d579936ea29722c225f3ca1279482fc4ecf5101f16c98a6075eadd29d3ff7f"
+      },
+      "cover": "covers/n-89nn42qbs8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
