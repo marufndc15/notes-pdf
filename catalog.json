@@ -3830,6 +3830,22 @@
         "sha256": "93ded957b068d7f7ccc4fe2d2f39e0e1d5da87805b40fc16ffd7d907cca474cc"
       },
       "cover": "covers/n-787tfjhhtv.cover"
+    },
+    {
+      "id": "n-kgxmrjj65j",
+      "file": "NCTB/Bangla/Class-7/n-kgxmrjj65j.npdf",
+      "title": "04. English For Today",
+      "in": [
+        "NCTB/Bangla/Class-7",
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:17:52.551Z",
+      "stored": {
+        "key": "notes-1/n-31c086f7a04841218c1f44ff1a1cae8b.npdf",
+        "size": 32695753,
+        "sha256": "138921593bd7117d97b4b48ad4173079078e182fc1705b3c7b339e0857bd61ca"
+      },
+      "cover": "covers/n-kgxmrjj65j.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
