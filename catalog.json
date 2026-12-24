@@ -3033,6 +3033,20 @@
         "size": 143180687,
         "sha256": "8d718511dcea649a47b7c288ddcabcbe6ca9d3b19416a3193e544e2b9419d129"
       }
+    },
+    {
+      "id": "n-jeebejcak4",
+      "file": "NCTB/Bangla/Class-9-10/n-jeebejcak4.npdf",
+      "title": "04. English for Today",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:36:59.248Z",
+      "stored": {
+        "key": "notes-1/n-ce9b56f9914f4ba49a34ce198e0bb481.npdf",
+        "size": 39483414,
+        "sha256": "dc1ec1ea127560a977f6eeb18f2ef837d9de0fd0631b5c869266de12eb9b2deb"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
