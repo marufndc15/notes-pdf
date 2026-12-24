@@ -2372,6 +2372,20 @@
         "size": 46826404,
         "sha256": "853a0ef66865be812fce3ed6b7e12b71d46edd6e2c95857238529c99dec90d99"
       }
+    },
+    {
+      "id": "n-ux7y72vmff",
+      "file": "NCTB/English/Class-9-10/n-ux7y72vmff.npdf",
+      "title": "03.Bangla Grammar",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:51:19.441Z",
+      "stored": {
+        "key": "notes-1/n-8b13cd175b81457b8c177708e06162f7.npdf",
+        "size": 143180687,
+        "sha256": "d30b7eff2a322e24c6c0f711ebedbe1d94cc5df87ae9e6f2fa86c64a26b9b092"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
