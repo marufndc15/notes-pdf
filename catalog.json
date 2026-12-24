@@ -5030,6 +5030,21 @@
         "sha256": "32495e48912576f8a7bbbc231e3c5dc0d0121451394caba0b50a682111e8c396"
       },
       "cover": "covers/n-hc78s5zhf4.cover"
+    },
+    {
+      "id": "n-eqnnf9yepc",
+      "file": "NCTB/English/Class-4/n-eqnnf9yepc.npdf",
+      "title": "07. Hindu Religion Studies",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:51:42.405Z",
+      "stored": {
+        "key": "notes-1/n-03205c56d8df4a28a0e10ea5425b5b87.npdf",
+        "size": 4593173,
+        "sha256": "0587defac0d4cff47a8693234ae1060098fa18cd894997337f6e4cdc16c1e531"
+      },
+      "cover": "covers/n-eqnnf9yepc.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
