@@ -4027,6 +4027,21 @@
         "sha256": "9a6a4ee65c985f24256734c1ed26b7c0f1249b88928f0f00266c3afb24aaa172"
       },
       "cover": "covers/n-cqnmp36wzv.cover"
+    },
+    {
+      "id": "n-pwt9y8dfs8",
+      "file": "NCTB/Bangla/Class-7/n-pwt9y8dfs8.npdf",
+      "title": "17. খ্রীষ্টধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:23:12.369Z",
+      "stored": {
+        "key": "notes-1/n-6dcaf079f3b74e249ddfb17465724acc.npdf",
+        "size": 40645393,
+        "sha256": "69ff30d12c26a76ef584f5dfee0c0a04bc48dd21efde22336fa60faabbe4683a"
+      },
+      "cover": "covers/n-pwt9y8dfs8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
