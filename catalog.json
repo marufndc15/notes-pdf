@@ -2414,6 +2414,20 @@
         "size": 87562429,
         "sha256": "6a791533f801eb7129246ef96736bbfce051a85ca37998c5e30dccd9aaa5d255"
       }
+    },
+    {
+      "id": "n-8wk95fgr2j",
+      "file": "NCTB/English/Class-9-10/n-8wk95fgr2j.npdf",
+      "title": "06. General Mathematics",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:52:02.269Z",
+      "stored": {
+        "key": "notes-1/n-d9ffc8d7f5d840cd9004845a0abc37a2.npdf",
+        "size": 75563668,
+        "sha256": "2423be7641deca657f5330f8845193e9d6f23a04b08a33d7752a5c2a6781a9f1"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
