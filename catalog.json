@@ -6135,6 +6135,21 @@
         "sha256": "69929dc61bc29b759cff5ec2cb132e62d03a56d0c876460fd5d146be1962b31c"
       },
       "cover": "covers/n-9jy6p9t4c6.cover"
+    },
+    {
+      "id": "n-qpwrs7t87u",
+      "file": "NCTB/Madrasa/Class-9-10/n-qpwrs7t87u.npdf",
+      "title": "22. ইসলামের ইতিহাস",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:43:00.113Z",
+      "stored": {
+        "key": "notes-1/n-daddb43b668541e4b7d80445daf8a164.npdf",
+        "size": 111440763,
+        "sha256": "dd14a34bb134f85bb14e2cadc168dbdfc5ac59a6b26243d512e1ab261df9883e"
+      },
+      "cover": "covers/n-qpwrs7t87u.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
