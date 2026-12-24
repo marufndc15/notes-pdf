@@ -3782,6 +3782,22 @@
         "sha256": "72c8ff247638e58ce07f781dfcbed05cb013098a1072c8ff3d319706c3f842c9"
       },
       "cover": "covers/n-hxh3qga2tt.cover"
+    },
+    {
+      "id": "n-k64f6hf3cs",
+      "file": "NCTB/Bangla/Class-7/n-k64f6hf3cs.npdf",
+      "title": "01. সপ্তবর্ণা",
+      "in": [
+        "NCTB/Bangla/Class-7",
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:16:20.676Z",
+      "stored": {
+        "key": "notes-1/n-801ecd3ffd9b472187c49641ad9ea6d0.npdf",
+        "size": 29316258,
+        "sha256": "10044d34276708c49743ffc10cb4a15eb3bcf568d3d0374573012b25f4c4ae9b"
+      },
+      "cover": "covers/n-k64f6hf3cs.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
