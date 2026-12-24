@@ -2582,6 +2582,20 @@
         "size": 64425830,
         "sha256": "75ad69d290a0acb62dd4f3232b2ae28858e70331af80ef8d412df2b6d5862d4d"
       }
+    },
+    {
+      "id": "n-23a2x7qcyg",
+      "file": "NCTB/English/Class-9-10/n-23a2x7qcyg.npdf",
+      "title": "18. Accounting",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:55:19.469Z",
+      "stored": {
+        "key": "notes-1/n-2768dc8592224453b1c29c8d292e1d82.npdf",
+        "size": 66069790,
+        "sha256": "b44ff21e9add7fbd08a34b0bc82af2bbe9f687db71a965af9c0bbebd3f2d1359"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
