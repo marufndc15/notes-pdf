@@ -5439,6 +5439,22 @@
         "sha256": "e773c18eb4d5d2c06f12361328461d8404b05f3d1ba9ec0020460f4b10dc3d75"
       },
       "cover": "covers/n-d4rrcg5ate.cover"
+    },
+    {
+      "id": "n-hfwvaatksw",
+      "file": "NCTB/Bangla/Class-1/n-hfwvaatksw.npdf",
+      "title": "01. আমার বাংলা বই",
+      "in": [
+        "NCTB/Bangla/Class-1",
+        "NCTB/English/Class-1"
+      ],
+      "uploaded": "2026-12-24T17:01:16.277Z",
+      "stored": {
+        "key": "notes-1/n-7efd4bd12caa42a8afc64dfb7a141599.npdf",
+        "size": 8902966,
+        "sha256": "e54dfda76edb853e4e54fd655d195c96944bb3ac4e6e0d866d4380884e8a0a09"
+      },
+      "cover": "covers/n-hfwvaatksw.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
