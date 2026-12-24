@@ -2610,6 +2610,20 @@
         "size": 44754093,
         "sha256": "12887c0491d97f58d5da3057f8cf8293e360b6aa663e50bb796f67e0ebee49b1"
       }
+    },
+    {
+      "id": "n-5srvjyeds3",
+      "file": "NCTB/English/Class-9-10/n-5srvjyeds3.npdf",
+      "title": "20. Business Entrepreneurship",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:56:07.818Z",
+      "stored": {
+        "key": "notes-1/n-46f894a1a6864651bea5738dfb1ff46b.npdf",
+        "size": 49217271,
+        "sha256": "11e624f152736295f0c6a0edb8ee76d7f9e6f638db5cfdddaade6ae43d8d64d0"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
