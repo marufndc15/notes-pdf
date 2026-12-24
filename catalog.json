@@ -4291,6 +4291,21 @@
         "sha256": "59a479acae12674b5e9726f052117d1be6f9b0eacab6f4ee1d02b15e22db40f9"
       },
       "cover": "covers/n-9rbqr9dhyr.cover"
+    },
+    {
+      "id": "n-drgpku9gk3",
+      "file": "NCTB/Bangla/Class-6/n-drgpku9gk3.npdf",
+      "title": "12. কৃষিশিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:33:13.943Z",
+      "stored": {
+        "key": "notes-1/n-e0bcf84feaf34a518b67d61e5ef9a159.npdf",
+        "size": 22126751,
+        "sha256": "8157453a5e37e2b4f763eecf7c405ff2ef9d3919aa1cd3e93e3f1a102cc4614b"
+      },
+      "cover": "covers/n-drgpku9gk3.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
