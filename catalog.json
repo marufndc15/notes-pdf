@@ -2680,6 +2680,20 @@
         "size": 31353751,
         "sha256": "2a9a07a2895ec2c2075514050212f08e6a2068f1a95acd0c482757f90ed2449f"
       }
+    },
+    {
+      "id": "n-td9fh395yq",
+      "file": "NCTB/English/Class-9-10/n-td9fh395yq.npdf",
+      "title": "25. Career Education",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:57:56.157Z",
+      "stored": {
+        "key": "notes-1/n-659c1edc567749569247bb307c9e7acb.npdf",
+        "size": 26134073,
+        "sha256": "309ca0772b2636013ce3e2d1803656eaff6aeb5aad8bfaf3036333fac5989f0c"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
