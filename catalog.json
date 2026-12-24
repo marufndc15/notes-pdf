@@ -3201,6 +3201,20 @@
         "size": 56126593,
         "sha256": "0f83c0c85d90ea767d863867f78a801e0c688272b5a8c73598fdd85a58e78eeb"
       }
+    },
+    {
+      "id": "n-7psg8q3kgt",
+      "file": "NCTB/Bangla/Class-9-10/n-7psg8q3kgt.npdf",
+      "title": "16. গার্হস্থ্য বিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:44:21.937Z",
+      "stored": {
+        "key": "notes-1/n-08e3a209c0bc41f7ad505e838aa5e6fe.npdf",
+        "size": 50527868,
+        "sha256": "b79450ef35ab4841a222dc8477e30a74c6247f6622f23fcfdcc8ebd0864a9513"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
