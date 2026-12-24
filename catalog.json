@@ -5347,6 +5347,21 @@
         "sha256": "54862cd6f435b49fa39f8d5c4ffb38e1184e236adf6c09536621d954028e2814"
       },
       "cover": "covers/n-kb7awbvrzm.cover"
+    },
+    {
+      "id": "n-eaama63er8",
+      "file": "NCTB/English/Class-3/n-eaama63er8.npdf",
+      "title": "08. Buddhist Religion Studies",
+      "in": [
+        "NCTB/English/Class-3"
+      ],
+      "uploaded": "2026-12-24T16:58:31.250Z",
+      "stored": {
+        "key": "notes-1/n-7e6ec0f154a64ae89e35545b7bc3efdd.npdf",
+        "size": 23337767,
+        "sha256": "2d82a6d5f0c697a36be32a3cd75211aad57dc2759e9ec228445898a38ef86689"
+      },
+      "cover": "covers/n-eaama63er8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
