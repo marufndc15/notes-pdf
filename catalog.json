@@ -6390,6 +6390,21 @@
         "sha256": "6f624bd23c2105cc903eb7530cdad5373e2a13e65cc56fddc46d0c6db79e1cbb"
       },
       "cover": "covers/n-8gvpgxkmdg.cover"
+    },
+    {
+      "id": "n-re5urmzahp",
+      "file": "NCTB/Madrasa/Class-7/n-re5urmzahp.npdf",
+      "title": "01. সপ্তবর্ণা",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:50:26.685Z",
+      "stored": {
+        "key": "notes-1/n-5d413bab99e042cd98b1f2fc9fa15d06.npdf",
+        "size": 29634982,
+        "sha256": "091c8134ffcef396cee82ce9fbdcb7fb911ba05849dbbf899df9bc88ed6811a4"
+      },
+      "cover": "covers/n-re5urmzahp.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
