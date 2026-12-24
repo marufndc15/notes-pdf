@@ -2708,6 +2708,20 @@
         "size": 73769477,
         "sha256": "5ad8c42ba6c563c8f3ba51a1209879071319cfdc715f2582fb4a98d28f33d974"
       }
+    },
+    {
+      "id": "n-dvsch5qq54",
+      "file": "NCTB/English/Class-9-10/n-dvsch5qq54.npdf",
+      "title": "27. Arts and Crafts",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:58:28.930Z",
+      "stored": {
+        "key": "notes-1/n-4e48af75b10f48d493fc78142e5ac8b8.npdf",
+        "size": 37842077,
+        "sha256": "0566d1fbcf685b2f740c04697feeb2b85423af1947d4ad3ae7ea4aed97a024b8"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
