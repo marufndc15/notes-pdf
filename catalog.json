@@ -2456,6 +2456,20 @@
         "size": 50386565,
         "sha256": "333d3ec505f18506929aee11e54f329f35f125e921ea819b2cddc0f409962f99"
       }
+    },
+    {
+      "id": "n-jegcd6w6v2",
+      "file": "NCTB/English/Class-9-10/n-jegcd6w6v2.npdf",
+      "title": "09. Physics",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:52:41.541Z",
+      "stored": {
+        "key": "notes-1/n-611a0aba07484fa09c0075d927300dae.npdf",
+        "size": 52890251,
+        "sha256": "984ad51ac0e1a25d5a0bdc2d5410f48ce4b56f4a339b99a204f8d5b8d9bc73ea"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
