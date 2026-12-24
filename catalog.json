@@ -2848,6 +2848,20 @@
         "size": 25971868,
         "sha256": "d02de6304cdb45e115161166fd891314ded3a808b26abaa0310f67347b3862ec"
       }
+    },
+    {
+      "id": "n-haj793wy7y",
+      "file": "NCTB/Bangla/Class-8/n-haj793wy7y.npdf",
+      "title": "04. English For Today",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:17:12.635Z",
+      "stored": {
+        "key": "notes-1/n-ceb563f0c2134f5a90fbd802e2cf3aa9.npdf",
+        "size": 44221366,
+        "sha256": "547f35e8bbe3925947ddebf7ece7cb48d873720c2b929b6c269867af83584a8a"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
