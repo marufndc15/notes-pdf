@@ -2,6 +2,7 @@
 
 import { Component, h, render } from './vendor/preact.js';
 import { config } from './config.js';
+import { firstPage } from './cover.js';
 import { GitHubStore, StoreError } from './github.js';
 import {
   addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, hasNote, isWithin, moveExamUp,
@@ -283,16 +284,26 @@ class App extends Component {
 
   async send(item, signal) {
     this.lock ??= await readLock(config.publicKey);
+    const cover = await this.sendCover(item, signal);
     const contents = await (this.storage ? this.sendWhole(item, signal) : this.sendPieces(item, signal));
     if (signal.aborted) throw new StoreError('cancelled');
 
     const { target, title, places, replaces } = item;
-    const about = { ...contents, uploaded: new Date().toISOString() };
+    const about = { ...contents, cover, uploaded: new Date().toISOString() };
     const library = await (replaces
       ? this.change(`Put a new version of ${target.id}`, replaceNote(replaces.file, target.file, about))
       : this.change(`Add the note ${target.id}`, addNote(target, { ...about, title, places })));
     if (!hasNote(library, target.file)) throw new StoreError('other', 'নোটটা এর মধ্যে মুছে গেছে');
     if (!this.storage) this.set({ usedBytes: this.now.usedBytes + sealedSize(item.file.size) });
+  }
+
+  /** Puts the first page in the repo, sealed like the PDF. Without one, the app shows "PDF" there. */
+  async sendCover(item, signal) {
+    const picture = await firstPage(item.file);
+    if (!picture) return null;
+    const parts = [];
+    for await (const bytes of seal(picture, this.lock)) parts.push(bytes);
+    return this.persist(() => this.store.upload(parts[0], { signal }), signal, this.noteFor(item));
   }
 
   /** Puts a PDF in the storage as one file. */

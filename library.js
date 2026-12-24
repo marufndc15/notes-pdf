@@ -228,6 +228,15 @@ export const restoreFolder = (examId, path, before) => (library) => {
     .reduce((next, { file }) => restoreNote(file, before)(next), back);
 };
 
+/** Gives a note its cover, unless it has one by now or is gone. */
+export const addCover = (file, cover) => (library) => {
+  const entry = entryOf(library.catalog, file);
+  if (!entry || entry.cover) return library;
+  const path = coverPath(entry.file);
+  const next = editNote(file, { cover: path })(library);
+  return { ...next, files: withCover(next.files, null, path, cover) };
+};
+
 /** Changes what the catalog says about a PDF, also when it says nothing yet. */
 export const editNote = (file, change) => (library) => {
   const { catalog } = library;
@@ -255,15 +264,27 @@ const withPieces = (files, file, pieces = []) => {
   return next;
 };
 
+/** Takes the cover away that belongs to an entry of the catalog, and puts [cover] at [path] if there is one. */
+const withCover = (files, entry, path, cover) => {
+  const next = new Map(files);
+  if (entry?.cover) next.delete(entry.cover);
+  if (cover) next.set(path, cover);
+  return next;
+};
+const coverPath = (file) => `covers/${file.slice(file.lastIndexOf('/') + 1).replace(/\.npdf$/, '')}.cover`;
+
 /**
  * The contents of a note are either [pieces], which are files in the repo, or [stored], which is one
  * file in the storage: { key, size, sha256 }. Then [storage] is the address that the key belongs to.
+ * [cover] is a file in the repo with the first page, or null.
  */
-export const addNote = ({ id, file }, { title, places, pieces, stored, storage, uploaded }) => ({ catalog, files }) => ({
-  files: withPieces(files, file, pieces),
+export const addNote = ({ id, file }, { title, places, pieces, stored, storage, uploaded, cover }) => ({ catalog, files }) => ({
+  files: withCover(withPieces(files, file, pieces), null, coverPath(file), cover),
   catalog: {
     ...withStorage(catalog, storage),
-    notes: [...catalog.notes.filter((note) => note.id !== id), { id, file, title, in: places, uploaded, ...(stored && { stored }) }],
+    notes: [...catalog.notes.filter((note) => note.id !== id), {
+      id, file, title, in: places, uploaded, ...(stored && { stored }), ...(cover && { cover: coverPath(file) }),
+    }],
   },
 });
 
@@ -271,26 +292,27 @@ export const addNote = ({ id, file }, { title, places, pieces, stored, storage, 
  * Puts a new version of a note in place of the old one. The app must go on seeing the same note, with
  * its star and its reading position, so the id stays; a note without one has its path as id.
  */
-export const replaceNote = (oldFile, file, { pieces, stored, storage, uploaded }) => (library) => {
+export const replaceNote = (oldFile, file, { pieces, stored, storage, uploaded, cover }) => (library) => {
   const { catalog, files } = library;
   const old = notesOf(library).find((note) => note.file === oldFile);
   if (!old && !entryOf(catalog, file)) return library;
-  const { stored: _, ...entry } = entryOf(catalog, oldFile) ?? entryOf(catalog, file) ?? { title: old.title, in: old.places };
-  const kept = withPieces(files, oldFile);
+  const before = entryOf(catalog, oldFile) ?? entryOf(catalog, file) ?? { title: old.title, in: old.places };
+  const { stored: _, cover: __, ...entry } = before;
+  const kept = withCover(withPieces(files, oldFile), before, coverPath(file), cover);
   return {
     files: withPieces(kept, file, pieces),
     catalog: {
       ...withStorage(catalog, storage),
       notes: [
         ...catalog.notes.filter((note) => note.file !== entry.file),
-        { ...entry, id: entry.id ?? oldFile, title: entry.title ?? old.title, file, uploaded, ...(stored && { stored }) },
+        { ...entry, id: entry.id ?? oldFile, title: entry.title ?? old.title, file, uploaded, ...(stored && { stored }), ...(cover && { cover: coverPath(file) }) },
       ],
     },
   };
 };
 
 export const removeNote = (file) => ({ catalog, files }) => ({
-  files: withPieces(files, file),
+  files: withCover(withPieces(files, file), entryOf(catalog, file)),
   catalog: { ...catalog, notes: catalog.notes.filter((note) => !samePath(note.file, file)) },
 });
 
@@ -299,6 +321,7 @@ export const restoreNote = (file, before) => ({ catalog, files }) => {
   const entry = entryOf(before.catalog, file);
   const next = new Map(files);
   for (const path of pathsOf(before.files, file)) next.set(path, before.files.get(path));
+  if (before.files.has(entry?.cover)) next.set(entry.cover, before.files.get(entry.cover));
   const others = catalog.notes.filter((note) => !samePath(note.file, file));
   return { files: next, catalog: { ...catalog, notes: entry ? [...others, entry] : others } };
 };
