@@ -8205,6 +8205,21 @@
         "sha256": "8e22d20c3baec22d5892f697741da47e7fdbe68842c3b865e6b94357d2f1e834"
       },
       "cover": "covers/n-k39hfnjvh8.cover"
+    },
+    {
+      "id": "n-5hxtdug3zz",
+      "file": "Guide/Bangla/Class-9-10/Physics/n-5hxtdug3zz.npdf",
+      "title": "07. অধ্যায় ৭ তরঙ্গ ও শব্দ",
+      "in": [
+        "Guide/Bangla/Class-9-10/Physics"
+      ],
+      "uploaded": "2026-12-24T18:56:25.025Z",
+      "stored": {
+        "key": "notes-1/n-f6cb5e2457e34419b14b15b86a6a7167.npdf",
+        "size": 1116611,
+        "sha256": "2ef1879e0fbc143888e377cd0754d108bc349fe7cfffce152c3ebe4ab238f2b1"
+      },
+      "cover": "covers/n-5hxtdug3zz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
