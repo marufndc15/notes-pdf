@@ -4486,6 +4486,21 @@
         "sha256": "f90cf605580101d8083346ba715db15f5d36a5f237d841e9885adfa30928b43f"
       },
       "cover": "covers/n-mmxge5qayk.cover"
+    },
+    {
+      "id": "n-5fvxneep2n",
+      "file": "NCTB/English/Class-6/n-5fvxneep2n.npdf",
+      "title": "12. Agriculture Studies",
+      "in": [
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:37:36.760Z",
+      "stored": {
+        "key": "notes-1/n-276908deab7646d1916425dd5956d11e.npdf",
+        "size": 32670956,
+        "sha256": "c0190409f1700695a9d2d18392b9d7ffd2e09f29b80546f0feab48242945a904"
+      },
+      "cover": "covers/n-5fvxneep2n.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
