@@ -7335,6 +7335,21 @@
         "sha256": "97585a87bdc51155083c4cc699a669465fb74eca5e1578f0811f8ec5a975a78e"
       },
       "cover": "covers/n-qq6daad7z6.cover"
+    },
+    {
+      "id": "n-kn4539hwb7",
+      "file": "NCTB/Technical/Class-9-10/n-kn4539hwb7.npdf",
+      "title": "05. জেনারেল ইলেকট্রনিক্স- ১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:18:21.788Z",
+      "stored": {
+        "key": "notes-1/n-70a1322f48bd4aa8b56e9bffe65a16a0.npdf",
+        "size": 84155079,
+        "sha256": "3856f4380f8a80066e740bafd9320f771662e8fa40bbbc0717ce3f11a9c86a36"
+      },
+      "cover": "covers/n-kn4539hwb7.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
