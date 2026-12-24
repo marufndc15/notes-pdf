@@ -2890,6 +2890,20 @@
         "size": 16113534,
         "sha256": "7a0fc0fd3926a6fe321595b87ee41c901993df82a8ef4f587ffb29972a70cf04"
       }
+    },
+    {
+      "id": "n-cuqqxnskcx",
+      "file": "NCTB/Bangla/Class-8/n-cuqqxnskcx.npdf",
+      "title": "12. কৃষিশিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:19:15.333Z",
+      "stored": {
+        "key": "notes-1/n-cf9377037f6544d498bf24f539b7d73e.npdf",
+        "size": 44545049,
+        "sha256": "78eac37b54faafc05f189bd730a83255056a1a70f89c5c1b0e0f89c0f797c1c5"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
