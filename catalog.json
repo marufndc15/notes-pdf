@@ -2540,6 +2540,20 @@
         "size": 31077892,
         "sha256": "1c221ede4e81074f8c21561776ee95da26e628d2ce4f3d8d568d2286a003df58"
       }
+    },
+    {
+      "id": "n-7aphbsv42y",
+      "file": "NCTB/English/Class-9-10/n-7aphbsv42y.npdf",
+      "title": "15. Agriculture",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:54:27.871Z",
+      "stored": {
+        "key": "notes-1/n-be2bfe71936f4cb29f50f415eab8f894.npdf",
+        "size": 79767724,
+        "sha256": "f1e4116ae70187805b5dc6ac87c041dae4763254a43570e55d30fe3dfcdbd729"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
