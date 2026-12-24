@@ -3508,6 +3508,21 @@
         "sha256": "2426d139cce077e07686d50d1b71c957375918ad4e93b21d9921040dd347711d"
       },
       "cover": "covers/n-8dhub7zdzp.cover"
+    },
+    {
+      "id": "n-8ewey367bs",
+      "file": "NCTB/English/Class-8/n-8ewey367bs.npdf",
+      "title": "05. English Grammar and Composition",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:10:00.943Z",
+      "stored": {
+        "key": "notes-1/n-72f9742a7a3247cda066e4be2c7d32cb.npdf",
+        "size": 62877050,
+        "sha256": "b582ae3beeb229063434cfb26c76d1f98ce90e2bb75877be88e3f63ddf729a11"
+      },
+      "cover": "covers/n-8ewey367bs.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
