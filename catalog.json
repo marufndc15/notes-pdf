@@ -2526,6 +2526,20 @@
         "size": 64856484,
         "sha256": "c13ca3f8c5d35a5926eb6cf39002152c6b67b73c279420d2d589f83e2e0f5155"
       }
+    },
+    {
+      "id": "n-qab6p926nr",
+      "file": "NCTB/English/Class-9-10/n-qab6p926nr.npdf",
+      "title": "14. Economics",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:54:08.108Z",
+      "stored": {
+        "key": "notes-1/n-7b123bd79cbe4f90872090faea02d791.npdf",
+        "size": 31077892,
+        "sha256": "1c221ede4e81074f8c21561776ee95da26e628d2ce4f3d8d568d2286a003df58"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
