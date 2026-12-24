@@ -2302,6 +2302,20 @@
         "size": 143180687,
         "sha256": "358b95050637225266811f7505832e511637e570c8a4fd7ccc418249ce040b47"
       }
+    },
+    {
+      "id": "n-wbz6rwwwfe",
+      "file": "NCTB/Bangla/Class-9-10/n-wbz6rwwwfe.npdf",
+      "title": "04. Secondary (BV)-2026 Class 9-10 English For Today compressed",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:35:23.838Z",
+      "stored": {
+        "key": "notes-1/n-b46a32424c7449b9ab59a5733201570e.npdf",
+        "size": 39483414,
+        "sha256": "ba676744ba0ba00ca4fe89d963135a20330e54be88072050bab2833f9f10b2dd"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
