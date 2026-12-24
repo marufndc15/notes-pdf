@@ -4216,6 +4216,21 @@
         "sha256": "a9285a395bef7107feab086215e074c05fca6969cf464023585e915446b3ebef"
       },
       "cover": "covers/n-vjufrd57nj.cover"
+    },
+    {
+      "id": "n-ndfykdmfm4",
+      "file": "NCTB/Bangla/Class-6/n-ndfykdmfm4.npdf",
+      "title": "07. তথ্য ও যোগাযোগ প্রযুক্তি",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:32:03.912Z",
+      "stored": {
+        "key": "notes-1/n-ed9a3e1581224c8faaee337e2ca0c232.npdf",
+        "size": 21366464,
+        "sha256": "29587b5f42b7b72c6becb750cc3b4575a0852e61576766de6ad50757981fbefb"
+      },
+      "cover": "covers/n-ndfykdmfm4.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
