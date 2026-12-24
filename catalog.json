@@ -2512,6 +2512,20 @@
         "size": 66204814,
         "sha256": "5c6433b13c96782393c92284a912d6cba028065865bd558409f329519c566b48"
       }
+    },
+    {
+      "id": "n-f478we5cpx",
+      "file": "NCTB/English/Class-9-10/n-f478we5cpx.npdf",
+      "title": "13. Geography",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:53:58.491Z",
+      "stored": {
+        "key": "notes-1/n-87a8b5a0259741ab83f5b87d9bcfadf7.npdf",
+        "size": 64856484,
+        "sha256": "c13ca3f8c5d35a5926eb6cf39002152c6b67b73c279420d2d589f83e2e0f5155"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
