@@ -3798,6 +3798,22 @@
         "sha256": "10044d34276708c49743ffc10cb4a15eb3bcf568d3d0374573012b25f4c4ae9b"
       },
       "cover": "covers/n-k64f6hf3cs.cover"
+    },
+    {
+      "id": "n-ypcckcrvvb",
+      "file": "NCTB/Bangla/Class-7/n-ypcckcrvvb.npdf",
+      "title": "02. আনন্দপাঠ",
+      "in": [
+        "NCTB/Bangla/Class-7",
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:16:38.373Z",
+      "stored": {
+        "key": "notes-1/n-b1f407783c834607ad67e414f10f07ff.npdf",
+        "size": 37989354,
+        "sha256": "261f972dd24e41d5136f3be2a654f04b9d1c563a65f7cb8ad290746b3e8f99a4"
+      },
+      "cover": "covers/n-ypcckcrvvb.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
