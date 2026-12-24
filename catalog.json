@@ -7515,6 +7515,21 @@
         "sha256": "440dda5035ed19b7a07dc1658fecf862e0e83637fa97ed33ae4af65d127180f6"
       },
       "cover": "covers/n-xxbvknn8ex.cover"
+    },
+    {
+      "id": "n-ddh5qxwcdv",
+      "file": "NCTB/Technical/Class-9-10/n-ddh5qxwcdv.npdf",
+      "title": "17. সিভিল ড্রাফটিং উইথ ক্যাড-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:22:21.257Z",
+      "stored": {
+        "key": "notes-1/n-dfec2082c4e74e87baac99bf7d91ef2c.npdf",
+        "size": 34200877,
+        "sha256": "3912c89d5d93401ff8933dd385472da4132a290c28bc11668f13601621ae38c4"
+      },
+      "cover": "covers/n-ddh5qxwcdv.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
