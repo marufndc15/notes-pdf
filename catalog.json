@@ -3285,6 +3285,20 @@
         "size": 57219069,
         "sha256": "2b1699d819cabdc6be2a03dedcd913ee9cdf5eb958e99f2bda6424ff09a1d3f5"
       }
+    },
+    {
+      "id": "n-t8vnq97a8c",
+      "file": "NCTB/Bangla/Class-9-10/n-t8vnq97a8c.npdf",
+      "title": "22. হিন্দুধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:46:28.705Z",
+      "stored": {
+        "key": "notes-1/n-c4dba63bcf864d84958a194c4955f397.npdf",
+        "size": 37672534,
+        "sha256": "f09bde373a10948b8326dde04bbd58a574167697b0517030c1c90adb56d7930e"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
