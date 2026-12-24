@@ -2862,6 +2862,20 @@
         "size": 43253738,
         "sha256": "79fb5a09780b689fc4df2a1258209d3b9d7f2f65b1e88b2c24f97fc968da06ee"
       }
+    },
+    {
+      "id": "n-zh4rjckg7p",
+      "file": "NCTB/Bangla/Class-8/n-zh4rjckg7p.npdf",
+      "title": "10. শারীরিক শিক্ষা ও স্বাস্থ্য",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:18:29.074Z",
+      "stored": {
+        "key": "notes-1/n-12a849ebd5da42cfa7054ea5e545cf46.npdf",
+        "size": 22616578,
+        "sha256": "8fadc5542398092e40c81974057d66fe97bf7fdff1a263d26c7e9ac91608925f"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
