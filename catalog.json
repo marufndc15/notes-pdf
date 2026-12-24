@@ -3299,6 +3299,20 @@
         "size": 88571779,
         "sha256": "b4e443fc4d3319bff5bc4c1a259f2bdb389e7cfb9ec2661b34e2af834e96b5c3"
       }
+    },
+    {
+      "id": "n-nd5g8ee79p",
+      "file": "NCTB/Bangla/Class-9-10/n-nd5g8ee79p.npdf",
+      "title": "27. চারু ও কারুকলা",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:48:02.543Z",
+      "stored": {
+        "key": "notes-1/n-fd4397aecf584e1f85382e36e82edd42.npdf",
+        "size": 33340197,
+        "sha256": "82c54b61f7649aba83eb2d600ff8bab84ae398740f159eb3d4bc46b7b925781e"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
