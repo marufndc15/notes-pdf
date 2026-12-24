@@ -6765,6 +6765,21 @@
         "sha256": "b5490b470416359bb01bb6db60725369e22cc245c2bcbd1316a12e243b959f56"
       },
       "cover": "covers/n-rwrwajpgfz.cover"
+    },
+    {
+      "id": "n-xvbau99has",
+      "file": "NCTB/Madrasa/Class-6/n-xvbau99has.npdf",
+      "title": "10. গার্হস্থ্য বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T17:59:35.281Z",
+      "stored": {
+        "key": "notes-1/n-7c4ff5b639f74c669d712ea9f04ab053.npdf",
+        "size": 27211583,
+        "sha256": "919da9a045eef902d889e956210c0d8c407355ec7e369c171c9334f6604df557"
+      },
+      "cover": "covers/n-xvbau99has.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
