@@ -7082,21 +7082,6 @@
       "cover": "covers/n-crgjgasgdg.cover"
     },
     {
-      "id": "n-5f5ssrksuf",
-      "file": "NCTB/Madrasa/Class-4/n-5f5ssrksuf.npdf",
-      "title": "04. বিজ্ঞান",
-      "in": [
-        "NCTB/Madrasa/Class-4"
-      ],
-      "uploaded": "2026-12-24T18:10:12.522Z",
-      "stored": {
-        "key": "notes-1/n-886eb920985f40ea8726070896c2ed6a.npdf",
-        "size": 484542637,
-        "sha256": "3423f994b2f0ffe7a15f9fd87287633df1d70a2466f44b0089d7a62adfa45ead"
-      },
-      "cover": "covers/n-5f5ssrksuf.cover"
-    },
-    {
       "id": "n-ed8a9uyrnf",
       "file": "NCTB/Madrasa/Class-4/n-ed8a9uyrnf.npdf",
       "title": "05. বাংলাদেশ ও বিশ্বপরিচয়",
