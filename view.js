@@ -3,6 +3,7 @@
 import { Component, h } from './vendor/preact.js';
 import htm from './vendor/htm.js';
 import { countIn, foldersIn, ICONS, outerOf, pathTo, placeName } from './library.js';
+import { isBig } from './releases.js';
 import { sealedSize } from './seal.js';
 import { bn, day, firstLetter, gigabytes, matches, size } from './text.js';
 
@@ -319,7 +320,7 @@ class Upload extends Component {
           <text x="85" y="109" text-anchor="middle" font-size="28" font-weight="700" fill="#4A0D20">${subject ? firstLetter(subject.name) : '+'}</text>
         </svg>
         <strong>${isOver ? 'এবার ছেড়ে দিন' : 'PDF টেনে এনে ছাড়ুন, বা চাপ দিয়ে বাছুন'}</strong>
-        <span>একসঙ্গে অনেকগুলো নেওয়া যাবে, প্রতিটা ১০০ MB-র কম</span>
+        <span>ছোট-বড় একসঙ্গে দেওয়া যাবে। ৯৪ MB-র বড় হলে কম্পিউটারে "Big PDF helper" চালু রাখুন।</span>
       </label>`;
   }
 }
@@ -370,7 +371,7 @@ function Item({ item, app, catalog }) {
   const { id, status, title, file, replaces } = item;
   const percent = percentOf(item);
   const note = item.note || {
-    ready: () => `${size(file.size)} · তোলার জন্য তৈরি`,
+    ready: () => `${size(file.size)} · তোলার জন্য তৈরি${isBig(sealedSize(file.size)) ? ' · Big PDF helper লাগবে' : ''}`,
     up: () => (percent === 100 ? 'সেভ হচ্ছে…'
       : percent ? `${bn(percent)}% · ${size(file.size)}-এর মধ্যে ${size(item.sent)} উঠেছে` : 'অপেক্ষায় আছে'),
     done: () => `${replaces ? 'নতুন version উঠেছে' : 'হয়ে গেছে'} · ${placesText(catalog, item.places)}`,

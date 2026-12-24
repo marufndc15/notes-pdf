@@ -13,7 +13,7 @@ import { readLock, seal, sealedSize } from './seal.js';
 import { bn, titleOf } from './text.js';
 import { Page } from './view.js';
 
-const LARGEST_MB = config.relay ? 94 : 100; // Cloudflare passes on 100 million bytes at most
+const LARGEST_MB = config.relay ? 1000 : 100; // GitHub takes twice that, but the browser needs room for it
 const UNDO_TIME = 12_000;
 const WAITS = [2, 5, 15, 30, 60]; // seconds before each new try
 const TOKEN = 'notes-upload-token';
@@ -26,6 +26,7 @@ const PROBLEMS = {
   server: 'GitHub এখন ঠিকমতো সাড়া দিচ্ছে না। একটু পরে আবার চেষ্টা করুন।',
   catalog: 'Repo-র catalog.json ফাইলে ভুল আছে। সেটা ঠিক না হলে এই page কিছু লিখবে না, যাতে কিছু মুছে না যায়।',
 };
+PROBLEMS.helper = 'বড় PDF-এর জন্য কম্পিউটারে "Big PDF helper" চালু করুন, তারপর আবার তুলুন। Browser অনুমতি চাইলে Allow দিন। ফোনে থাকলে Prepora অ্যাপ থেকে তুলুন।';
 PROBLEMS.moved = 'নোট রাখার জায়গা বদলে গেছে। Page-টা refresh করে আবার চেষ্টা করুন।';
 const describe = (error) => PROBLEMS[error.kind] ?? `কিছু একটা ভুল হয়েছে: ${error.message}`;
 
@@ -298,6 +299,7 @@ class App extends Component {
   async sendWhole(item, signal) {
     const { storage } = this.storage;
     if ((this.library().catalog.storage ?? storage) !== storage) throw new StoreError('moved');
+    await this.storage.makeSure(sealedSize(item.file.size));
     const parts = [];
     for await (const bytes of seal(item.file, this.lock)) parts.push(new Blob([bytes]));
     const onProgress = (part) => this.edit(item.id, { sent: part * sealedSize(item.file.size) });

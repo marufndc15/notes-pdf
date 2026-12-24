@@ -7,7 +7,7 @@ const CATALOG = 'catalog.json';
 const FILE = '100644';
 const TRIES = 5;
 
-/** kind: token, rights, limit, offline, server, catalog, cancelled or other. */
+/** kind: token, rights, limit, offline, server, catalog, cancelled, helper or other. */
 export class StoreError extends Error {
   constructor(kind, message = kind, waitSeconds = 0) {
     super(message);
