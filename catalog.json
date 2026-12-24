@@ -6630,6 +6630,21 @@
         "sha256": "c802b6c3e09932aadad0dc5041f5e35abd3950218fdb56d1816bca0efff9ec25"
       },
       "cover": "covers/n-c2ceghp33h.cover"
+    },
+    {
+      "id": "n-gcn9bzwcev",
+      "file": "NCTB/Madrasa/Class-6/n-gcn9bzwcev.npdf",
+      "title": "01. চারুপাঠ",
+      "in": [
+        "NCTB/Madrasa/Class-6"
+      ],
+      "uploaded": "2026-12-24T17:57:29.788Z",
+      "stored": {
+        "key": "notes-1/n-8311ee3b85c446f9921065a02c710c08.npdf",
+        "size": 27689616,
+        "sha256": "0e428c2ce574a28eda41fc1ff4b79543265f150f2384331d541f981e37bad753"
+      },
+      "cover": "covers/n-gcn9bzwcev.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
