@@ -7830,6 +7830,21 @@
         "sha256": "c6e56cca0013579edbc2e39f1ea2e4f43b8431a0093761d43bab3a9a6256de3c"
       },
       "cover": "covers/n-fggj3vqzw8.cover"
+    },
+    {
+      "id": "n-2y36k3my4g",
+      "file": "NCTB/Technical/Class-9-10/n-2y36k3my4g.npdf",
+      "title": "38. পোল্ট্রি রিয়ারিং অ্যান্ড ফার্মিং-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:31:58.673Z",
+      "stored": {
+        "key": "notes-1/n-c8f8ec6ab0d643839a5ad74b5a345e74.npdf",
+        "size": 67985186,
+        "sha256": "f2340c7b70cfd0ddee11718c60833982f5d070a292df7614a79683bf69742c29"
+      },
+      "cover": "covers/n-2y36k3my4g.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
