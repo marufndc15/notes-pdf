@@ -3145,6 +3145,20 @@
         "size": 107780133,
         "sha256": "29f0178a10e4f8b8b3741cd8f366979713e71b56ad53b24d4150da93e536e317"
       }
+    },
+    {
+      "id": "n-92ngn62zcy",
+      "file": "NCTB/Bangla/Class-9-10/n-92ngn62zcy.npdf",
+      "title": "12. উচ্চতর গণিত",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:43:20.228Z",
+      "stored": {
+        "key": "notes-1/n-426565816b314b519b9b328b2adf4a55.npdf",
+        "size": 100695727,
+        "sha256": "34527970100e08906c3fe237d6949b41c51c2428d786a35f87b0d0e2e8934789"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
