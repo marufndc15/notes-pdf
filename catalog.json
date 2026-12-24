@@ -2890,6 +2890,20 @@
         "size": 29593936,
         "sha256": "c64aa2a707ea6361be5e96ba931eb352171a7f140f1b948e79ba473691d2c382"
       }
+    },
+    {
+      "id": "n-7fkstzehrd",
+      "file": "NCTB/Bangla/Class-8/n-7fkstzehrd.npdf",
+      "title": "07. তথ্য ও যোগাযোগ প্রযুক্তি",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:17:41.543Z",
+      "stored": {
+        "key": "notes-1/n-41bb054ac3664caea69d91a1c4267995.npdf",
+        "size": 29298685,
+        "sha256": "de5638dac2034a7ccfca20da574a9b6f2fc7900f6e348a9bc053b05abe256cb6"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
