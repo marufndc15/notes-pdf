@@ -3907,6 +3907,21 @@
         "sha256": "92cd129491981533290d731e5d06ceae677a11830107d89970caaa29e3bb385b"
       },
       "cover": "covers/n-run6zyafwq.cover"
+    },
+    {
+      "id": "n-4z6d6q65bh",
+      "file": "NCTB/Bangla/Class-7/n-4z6d6q65bh.npdf",
+      "title": "09. বিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:20:34.199Z",
+      "stored": {
+        "key": "notes-1/n-eaea87503d09464497642774e4829de6.npdf",
+        "size": 62568497,
+        "sha256": "9ed6a590c882a018bd0d06babe67c00c8f76475f0bcb1f5c84b6c2986b2c9e3b"
+      },
+      "cover": "covers/n-4z6d6q65bh.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
