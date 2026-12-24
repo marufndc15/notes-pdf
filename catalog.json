@@ -7740,6 +7740,21 @@
         "sha256": "a7e08c168e7a39e343d6871de18bcf97989ad62bcc502c1f2c1ee47bf1fbde26"
       },
       "cover": "covers/n-7yqknbcmv8.cover"
+    },
+    {
+      "id": "n-qfmrzthtwp",
+      "file": "NCTB/Technical/Class-9-10/n-qfmrzthtwp.npdf",
+      "title": "32. জেনারেল মেকানিক্স-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:28:36.813Z",
+      "stored": {
+        "key": "notes-1/n-073cf5ba19d54aaeb484d2b0633dab3a.npdf",
+        "size": 46154456,
+        "sha256": "6e3171fcde745ca011d71f5909048defee992f1d687c19a608cd190760cb3779"
+      },
+      "cover": "covers/n-qfmrzthtwp.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
