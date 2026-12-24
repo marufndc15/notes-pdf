@@ -5790,6 +5790,21 @@
         "sha256": "5b781fb99e208e5c19901e3f7227c50eb0716a6abc6859dcc932145237de0690"
       },
       "cover": "covers/n-zagd6zkced.cover"
+    },
+    {
+      "id": "n-bhn7x4a7cf",
+      "file": "NCTB/Madrasa/Class-2/n-bhn7x4a7cf.npdf",
+      "title": "05. আকাইদ ও ফিকহ",
+      "in": [
+        "NCTB/Madrasa/Class-2"
+      ],
+      "uploaded": "2026-12-24T17:18:36.929Z",
+      "stored": {
+        "key": "notes-1/n-08e69f93338647bba4cedc9dcc8e9b83.npdf",
+        "size": 47966998,
+        "sha256": "aaa1602ec3c572ec59fda584f4f4ce002ccf74148163084a8724a51ad787e50a"
+      },
+      "cover": "covers/n-bhn7x4a7cf.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
