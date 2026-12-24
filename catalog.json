@@ -6255,6 +6255,21 @@
         "sha256": "097d650118b65e205a04c658e98d395015353aa6d4b7a643a98b95a4c8a205d4"
       },
       "cover": "covers/n-g9saaucnr6.cover"
+    },
+    {
+      "id": "n-7brhqmar3n",
+      "file": "NCTB/Madrasa/Class-8/n-7brhqmar3n.npdf",
+      "title": "08. তথ্য ও যোগাযোগ প্রযুক্তি",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:46:10.714Z",
+      "stored": {
+        "key": "notes-1/n-c1b8ec4c000c4352a13ed3eb0c271246.npdf",
+        "size": 29349445,
+        "sha256": "4351970906640167b4d93dffebc64c04702750d32836ad03e0c3860dd3c5017f"
+      },
+      "cover": "covers/n-7brhqmar3n.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
