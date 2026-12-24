@@ -3243,6 +3243,20 @@
         "size": 75212126,
         "sha256": "0ca4625d7c7b074bd37632bbd273ceeaab58d19a203c9addbd6f7ad599e4b35a"
       }
+    },
+    {
+      "id": "n-95ft9xbhva",
+      "file": "NCTB/Bangla/Class-9-10/n-95ft9xbhva.npdf",
+      "title": "19. ফিন্যান্স ও ব্যাংকিং",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:45:12.717Z",
+      "stored": {
+        "key": "notes-1/n-e78eb69a63a54837970c45ff0400fa96.npdf",
+        "size": 71553387,
+        "sha256": "d815da85543497baa3e7c3f0ed7b59c40fc277a06abebb8d3ea30633aacf67f4"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
