@@ -3892,6 +3892,21 @@
         "sha256": "bfce6c91dec6c67cfda1f691abf552367feb3eaed6257c6dd80f9533a3538549"
       },
       "cover": "covers/n-ant46whhda.cover"
+    },
+    {
+      "id": "n-run6zyafwq",
+      "file": "NCTB/Bangla/Class-7/n-run6zyafwq.npdf",
+      "title": "08. বাংলাদেশ ও বিশ্বপরিচয়",
+      "in": [
+        "NCTB/Bangla/Class-7"
+      ],
+      "uploaded": "2026-12-24T16:19:58.649Z",
+      "stored": {
+        "key": "notes-1/n-ee199ae3216e46ddb3e44271245441d1.npdf",
+        "size": 42221557,
+        "sha256": "92cd129491981533290d731e5d06ceae677a11830107d89970caaa29e3bb385b"
+      },
+      "cover": "covers/n-run6zyafwq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
