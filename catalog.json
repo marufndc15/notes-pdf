@@ -2498,6 +2498,20 @@
         "size": 72473999,
         "sha256": "7a797cebe6e9da28ef96085084ca55b1607ee74de411563b5996922f30a3901f"
       }
+    },
+    {
+      "id": "n-gaapbnqvhw",
+      "file": "NCTB/English/Class-9-10/n-gaapbnqvhw.npdf",
+      "title": "12. Higher Mathematics",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:53:26.967Z",
+      "stored": {
+        "key": "notes-1/n-fe8fc132e104486da6c6ac3db5b4d499.npdf",
+        "size": 66204814,
+        "sha256": "5c6433b13c96782393c92284a912d6cba028065865bd558409f329519c566b48"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
