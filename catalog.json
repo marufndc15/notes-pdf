@@ -5940,6 +5940,21 @@
         "sha256": "c9aaa77d56846a3193e6629e46da3fecd8b78b09c62c21ebdb693bbde3d0b9a4"
       },
       "cover": "covers/n-rgpufgqw9m.cover"
+    },
+    {
+      "id": "n-f33w3pbjsk",
+      "file": "NCTB/Madrasa/Class-9-10/n-f33w3pbjsk.npdf",
+      "title": "09. ক্যারিয়ার শিক্ষা",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:24:05.027Z",
+      "stored": {
+        "key": "notes-1/n-0198b2716dc8493693a7247a40f901c6.npdf",
+        "size": 26369504,
+        "sha256": "9bda8f2ac8710ab4aed1d024f8e9cf8c3a286704707c86083aa5a3b0588692ce"
+      },
+      "cover": "covers/n-f33w3pbjsk.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
