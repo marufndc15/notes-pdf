@@ -2554,6 +2554,20 @@
         "size": 79767724,
         "sha256": "f1e4116ae70187805b5dc6ac87c041dae4763254a43570e55d30fe3dfcdbd729"
       }
+    },
+    {
+      "id": "n-fbtphcbmcx",
+      "file": "NCTB/English/Class-9-10/n-fbtphcbmcx.npdf",
+      "title": "16. Home Science",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:54:42.912Z",
+      "stored": {
+        "key": "notes-1/n-734b8c0541fd4d57bce2f20b5751f8ab.npdf",
+        "size": 48251910,
+        "sha256": "c940252460397626dda1909bf6db798db1cfe6ea2ebbe8edd5a4c07108420b0c"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
