@@ -88,6 +88,11 @@ main { max-width: 1200px; margin: -56px auto 0; padding: 0 16px 40px; display: f
 .places { display: grid; gap: 14px; margin-top: 12px; }
 .places strong { display: block; margin-bottom: 8px; font-weight: 600; }
 .places button { min-height: 44px; padding: 0 16px; border: 2px solid var(--edge); border-radius: 99px; background: #fff; color: var(--deep); font-weight: 500; }
+.places .opens { display: inline-flex; align-items: center; gap: 4px; padding-right: 10px; }
+.places .round { padding: 0; }
+.places .row strong { margin: 0; }
+.places .row + .wrap { margin-top: 8px; }
+.deeper { margin-top: 12px; }
 .places .on { border-color: var(--wine); background: var(--wine); color: #fff; }
 
 .zone { position: relative; margin-top: 20px; min-height: 250px; padding: 24px 20px; border-radius: 22px; background: linear-gradient(145deg, #4A0D20, #7A1B38); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; overflow: hidden; }

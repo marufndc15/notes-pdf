@@ -4,8 +4,8 @@ import { Component, h, render } from './vendor/preact.js';
 import { config } from './config.js';
 import { GitHubStore, StoreError } from './github.js';
 import {
-  addExam, addNote, addSubject, countIn, editExam, editNote, editSubject, moveExamUp, moveSubjectUp, newExam,
-  newFile, newSubject, notesOf, readCatalog, removeNote, removePlace, replaceNote, restoreNote,
+  addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, isWithin, moveExamUp, moveFolderUp,
+  newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeNote, removePlace, replaceNote, restoreNote,
 } from './library.js';
 import { readLock, seal, sealedSize } from './seal.js';
 import { bn, titleOf } from './text.js';
@@ -44,7 +44,7 @@ class App extends Component {
     usedBytes: 0,
     queue: [],
     exam: '',
-    subject: '',
+    subject: '', // the path of the chosen folder inside the exam, such as "Bangla/Class-9"
     also: [],
     removed: null, // the last note that was deleted: { file, before }
   };
@@ -158,15 +158,16 @@ class App extends Component {
     return action();
   }
 
-  // Exams and subjects
+  // Exams and their folders
 
-  /** Goes to an exam and one of its subjects, or to the first ones if these are not there. */
+  /** Goes to an exam and one of its folders, or to the nearest or the first ones if these are not there. */
   choose = (examId, subjectId) => {
-    const { exams } = this.library().catalog;
-    const exam = exams.find((e) => e.id === examId) ?? exams[0];
-    const subject = exam?.subjects.find((s) => s.id === subjectId) ?? exam?.subjects[0];
-    const same = exam?.id === this.now.exam && subject?.id === this.now.subject;
-    this.set({ exam: exam?.id ?? '', subject: subject?.id ?? '', also: same ? this.now.also : [] });
+    const { catalog } = this.library();
+    const exam = (catalog.exams.find((e) => e.id === examId) ?? catalog.exams[0])?.id ?? '';
+    const known = pathTo(catalog, exam, subjectId ?? '').map((folder) => folder.id).join('/');
+    const subject = known || (foldersIn(catalog, exam)[0]?.id ?? '');
+    const same = exam === this.now.exam && subject === this.now.subject;
+    this.set({ exam, subject, also: same ? this.now.also : [] });
   };
 
   addExam = (name) => {
@@ -177,30 +178,31 @@ class App extends Component {
     return this.choose(exam.id);
   };
 
-  addSubject = (name) => {
+  /** Adds a folder to the exam, or inside its folder [outer], and goes there. */
+  addFolder = (outer, name) => {
     const { exam } = this.now;
-    const { subjects } = this.library().catalog.exams.find((e) => e.id === exam);
-    const known = subjects.find((subject) => subject.name === name);
-    if (known) return this.choose(exam, known.id);
-    const subject = newSubject(this.library(), exam, name);
-    this.change(`Add the subject ${exam}/${subject.id}`, addSubject(exam, subject));
-    return this.choose(exam, subject.id);
+    const inside = (id) => (outer ? `${outer}/${id}` : id);
+    const known = foldersIn(this.library().catalog, exam, outer).find((folder) => folder.name === name);
+    if (known) return this.choose(exam, inside(known.id));
+    const folder = newFolder(this.library(), exam, outer, name);
+    this.change(`Add the folder ${exam}/${inside(folder.id)}`, addFolder(exam, outer, folder));
+    return this.choose(exam, inside(folder.id));
   };
 
   editExam = (id, change) => this.change(`Change the exam ${id}`, editExam(id, change));
   moveExamUp = (id) => this.change(`Move the exam ${id}`, moveExamUp(id));
-  editSubject = (exam, id, change) => this.change(`Change the subject ${exam}/${id}`, editSubject(exam, id, change));
-  moveSubjectUp = (exam, id) => this.change(`Move the subject ${exam}/${id}`, moveSubjectUp(exam, id));
+  editFolder = (exam, path, change) => this.change(`Change the folder ${exam}/${path}`, editFolder(exam, path, change));
+  moveFolderUp = (exam, path) => this.change(`Move the folder ${exam}/${path}`, moveFolderUp(exam, path));
 
-  /** Whether an exam or subject can go: nothing is in it, and nothing is on its way there. */
-  isEmpty = (notes, examId, subjectId) => {
-    const place = subjectId ? `${examId}/${subjectId}` : `${examId}/`;
-    return countIn(notes, examId, subjectId) === 0 &&
-      !this.now.queue.some((item) => item.status === 'up' && item.places.some((p) => p.startsWith(place)));
+  /** Whether an exam or folder can go: nothing is in it, and nothing is on its way there. */
+  isEmpty = (notes, examId, path) => {
+    const outer = path ? `${examId}/${path}` : examId;
+    return countIn(notes, examId, path) === 0 &&
+      !this.now.queue.some((item) => item.status === 'up' && item.places.some((place) => isWithin(place, outer)));
   };
 
-  removePlace = (exam, subject) => {
-    this.change(`Remove ${subject ? `the subject ${exam}/${subject}` : `the exam ${exam}`}`, removePlace(exam, subject));
+  removePlace = (exam, path) => {
+    this.change(`Remove ${path ? `the folder ${exam}/${path}` : `the exam ${exam}`}`, removePlace(exam, path));
     this.choose(this.now.exam, this.now.subject);
   };
 

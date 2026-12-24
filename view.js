@@ -2,7 +2,7 @@
 
 import { Component, h } from './vendor/preact.js';
 import htm from './vendor/htm.js';
-import { countIn, ICONS, placeName } from './library.js';
+import { countIn, foldersIn, ICONS, outerOf, pathTo, placeName } from './library.js';
 import { sealedSize } from './seal.js';
 import { bn, day, firstLetter, gigabytes, matches, size } from './text.js';
 
@@ -18,6 +18,8 @@ const PATHS = {
   cross: 'M6 6l12 12M18 6 6 18',
   up: 'M12 19V5M6 11l6-6 6 6',
   down: 'M6 9l6 6 6-6',
+  back: 'M15 6l-6 6 6 6',
+  next: 'M9 6l6 6-6 6',
   pen: 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
   again: 'M20 11a8 8 0 0 0-14.5-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.5 4L20 15M20 20v-5h-5',
   bin: 'M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5',
@@ -47,6 +49,8 @@ const Icon = ({ name, width = 2, box = 20, ...rest }) => html`
 const Round = ({ icon, label, look = '', ...rest }) => html`
   <button type="button" class="round ${look}" aria-label=${label} title=${label} ...${rest}><${Icon} name=${icon} /></button>`;
 
+const inside = (outer, id) => (outer ? `${outer}/${id}` : id);
+const nameOfLast = (catalog, place) => placeName(catalog, place).split(' › ').at(-1);
 const focus = (element) => element?.focus();
 const letterColor = (index) => ({ background: COLORS[Math.max(0, index) % COLORS.length] });
 
@@ -157,6 +161,7 @@ const NewName = ({ label, hint, add, close }) => html`
   </form>`;
 
 class Upload extends Component {
+  // adding: 'exam', or 'in ' and the path of the folder that gets a new one
   state = { sorting: false, adding: '', sharing: false, isOver: false, icons: '' };
 
   render({ app, state, catalog, notes }, { sorting, adding, sharing }) {
@@ -167,9 +172,9 @@ class Upload extends Component {
         <div class="between">
           <h2>কোন পরীক্ষা?</h2>
           <button type="button" class="pill" aria-pressed=${sorting}
-            onClick=${() => this.setState({ sorting: !sorting, adding: '', icons: '' })}>${sorting ? 'হয়ে গেছে' : 'home সাজান'}</button>
+            onClick=${() => this.setState({ sorting: !sorting, adding: '', icons: '', outer: null })}>${sorting ? 'হয়ে গেছে' : 'home সাজান'}</button>
         </div>
-        ${sorting ? this.sorter(app, catalog, exam, notes) : html`
+        ${sorting ? this.sorter(app, state, catalog, exam, notes) : html`
           <div class="wrap">
             ${catalog.exams.map((e) => html`
               <button type="button" key=${e.id} class="pill big ${e === exam ? 'on' : ''}" aria-pressed=${e === exam}
@@ -179,21 +184,9 @@ class Upload extends Component {
               : html`<button type="button" class="pill big dashed" onClick=${() => this.setState({ adding: 'exam' })}>+ নতুন পরীক্ষা</button>`}
           </div>
           ${exam && html`
-            <h2>${exam.name}-এর কোন বিষয়?</h2>
-            <div class="subjects">
-              ${exam.subjects.map((s, i) => html`
-                <button type="button" key=${`${exam.id}/${s.id}`} class="subject ${s.id === state.subject ? 'on' : ''}"
-                  aria-pressed=${s.id === state.subject} onClick=${() => app.choose(exam.id, s.id)}>
-                  <span class="letter" aria-hidden="true" style=${letterColor(i)}>${firstLetter(s.name)}</span>
-                  <span><strong>${s.name}</strong><span class="small">${bn(countIn(notes, exam.id, s.id))}টা নোট</span></span>
-                  ${s.id === state.subject && html`<span class="tick pop"><${Icon} name="tick" width="3" box="16" /></span>`}
-                </button>`)}
-              ${adding === 'subject'
-                ? html`<${NewName} label="নতুন বিষয়ের নাম" hint="যেমন কম্পিউটার" add=${app.addSubject} close=${close} />`
-                : html`<button type="button" class="subject dashed" onClick=${() => this.setState({ adding: 'subject' })}>+ নতুন বিষয়</button>`}
-            </div>`}`}
+            ${this.folders(app, state, catalog, notes)}`}`}
         ${!sorting && state.subject && this.share(app, state, catalog, sharing)}
-        ${this.zone(app, exam?.subjects.find((s) => s.id === state.subject))}
+        ${this.zone(app, pathTo(catalog, state.exam, state.subject).at(-1))}
         ${state.queue.length > 0 && html`<div class="queue stack">
           ${state.queue.map((item) => html`<${Item} key=${item.id} item=${item} app=${app} catalog=${catalog} />`)}
         </div>`}
@@ -201,13 +194,59 @@ class Upload extends Component {
       </section>`;
   }
 
-  sorter(app, catalog, exam, notes) {
+  /** The folders of the exam, and under them those inside the chosen one, and so on. */
+  folders(app, { exam: examId, subject }, catalog, notes) {
+    const { adding } = this.state;
+    const chosen = pathTo(catalog, examId, subject);
+    const levels = [{ outer: '', name: catalog.exams.find((e) => e.id === examId).name, list: foldersIn(catalog, examId) }];
+    for (const folder of chosen) {
+      if (folder.folders?.length) levels.push({ outer: inside(levels.at(-1).outer, folder.id), name: folder.name, list: folder.folders });
+      else break;
+    }
+    const adder = (outer) => html`<${NewName} label="নতুন ফোল্ডারের নাম" hint="যেমন কম্পিউটার"
+      add=${(name) => app.addFolder(outer, name)} close=${() => this.setState({ adding: '' })} />`;
+    const add = (outer) => () => this.setState({ adding: `in ${outer}` });
+    const isLeaf = chosen.length > 0 && !chosen.at(-1).folders?.length;
+    return html`
+      ${levels.map(({ outer, name, list }, depth) => {
+        const isPassed = depth < levels.length - 1;
+        return html`
+          <h2 key=${`title ${examId}/${outer}`}>${name}-এর কোন ফোল্ডার?</h2>
+          <div key=${`${examId}/${outer}`} class=${isPassed ? 'wrap' : 'subjects'}>
+            ${list.map((folder, i) => {
+              const path = inside(outer, folder.id);
+              const isOn = folder === chosen[depth];
+              const go = () => app.choose(examId, path);
+              if (isPassed) {
+                return html`<button type="button" key=${path} class="pill big ${isOn ? 'on' : ''}" aria-pressed=${isOn} onClick=${go}>${folder.name}</button>`;
+              }
+              const count = folder.folders?.length;
+              return html`
+                <button type="button" key=${path} class="subject ${isOn ? 'on' : ''}" aria-pressed=${isOn} onClick=${go}>
+                  <span class="letter" aria-hidden="true" style=${letterColor(i)}>${firstLetter(folder.name)}</span>
+                  <span><strong>${folder.name}</strong><span class="small">${count ? `${bn(count)}টা ফোল্ডার · ` : ''}${bn(countIn(notes, examId, path))}টা নোট</span></span>
+                  ${isOn && html`<span class="tick pop"><${Icon} name="tick" width="3" box="16" /></span>`}
+                </button>`;
+            })}
+            ${adding === `in ${outer}` ? adder(outer)
+              : html`<button type="button" class=${isPassed ? 'pill big dashed' : 'subject dashed'} onClick=${add(outer)}>+ নতুন ফোল্ডার</button>`}
+          </div>`;
+      })}
+      ${isLeaf && html`<div key="inside" class="wrap deeper">${adding === `in ${subject}` ? adder(subject)
+        : html`<button type="button" class="pill big dashed" onClick=${add(subject)}>+ ${chosen.at(-1).name}-এর ভিতরে ফোল্ডার</button>`}</div>`}`;
+  }
+
+  sorter(app, state, catalog, exam, notes) {
     const { icons } = this.state;
+    // The folders inside the chosen one, or those beside it when it has none.
+    const chosen = pathTo(catalog, state.exam, state.subject);
+    const outer = this.state.outer ?? (chosen.at(-1)?.folders?.length ? state.subject : outerOf(state.subject));
+    const open = (path) => this.setState({ outer: path });
     return html`
       <div class="stack in">
         <p class="soft">অ্যাপের home-এ এই ক্রমেই দেখাবে। নাম আর ছবিও এখানে বদলানো যাবে। খালি হলে মোছাও যাবে।</p>
         ${catalog.exams.map((e, i) => html`
-          <div key=${e.id} class="sorted ${e === exam ? 'on' : ''}" onFocusIn=${() => e !== exam && app.choose(e.id)}>
+          <div key=${e.id} class="sorted ${e === exam ? 'on' : ''}" onFocusIn=${() => { if (e !== exam) { app.choose(e.id); open(''); } }}>
             <div class="row">
               <${Round} icon=${ICONS.includes(e.icon) ? e.icon : 'book'} label="${e.name}: ছবি বদলান" look="filled"
                 aria-expanded=${icons === e.id} onClick=${() => this.setState({ icons: icons === e.id ? '' : e.id })} />
@@ -225,28 +264,36 @@ class Upload extends Component {
               </div>`}
           </div>`)}
         ${exam && html`
-          <h2>${exam.name}-এর বিষয়</h2>
-          ${exam.subjects.map((s, i) => html`
-            <div key=${`${exam.id}/${s.id}`} class="row">
-              <input key=${s.name} class="field" aria-label="বিষয়ের নাম" defaultValue=${s.name} onKeyDown=${leaveOnEnter}
-                onChange=${commit(s.name, (name) => app.editSubject(exam.id, s.id, { name }))} />
-              <${Round} icon="up" label="${s.name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveSubjectUp(exam.id, s.id)} />
-              ${app.isEmpty(notes, exam.id, s.id) && html`
-                <${Round} icon="bin" look="danger" label="${s.name}: মুছুন" onClick=${() => app.removePlace(exam.id, s.id)} />`}
-            </div>`)}`}
+          <div class="row">
+            ${outer && html`<${Round} icon="back" label="এক ধাপ পিছনে" onClick=${() => open(outerOf(outer))} />`}
+            <h2 class="grow">${placeName(catalog, inside(exam.id, outer))}-এর ফোল্ডার</h2>
+          </div>
+          ${foldersIn(catalog, exam.id, outer).map((folder, i) => {
+            const { name } = folder;
+            const path = inside(outer, folder.id);
+            return html`
+              <div key=${`${exam.id}/${path}`} class="row">
+                <input key=${name} class="field" aria-label="ফোল্ডারের নাম" defaultValue=${name} onKeyDown=${leaveOnEnter}
+                  onChange=${commit(name, (text) => app.editFolder(exam.id, path, { name: text }))} />
+                <${Round} icon="up" label="${name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveFolderUp(exam.id, path)} />
+                ${app.isEmpty(notes, exam.id, path) && !folder.folders?.length && html`
+                  <${Round} icon="bin" look="danger" label="${name}: মুছুন" onClick=${() => app.removePlace(exam.id, path)} />`}
+                ${folder.folders?.length > 0 && html`
+                  <${Round} icon="next" label="${name}: ভিতরের ফোল্ডার" onClick=${() => open(path)} />`}
+              </div>`;
+          })}`}
       </div>`;
   }
 
-  share(app, { exam, also }, catalog, sharing) {
-    if (!catalog.exams.some((e) => e.id !== exam && e.subjects.length)) return null;
+  share(app, { exam, subject, also }, catalog, sharing) {
     return html`
       <button type="button" class="share between" aria-expanded=${sharing} onClick=${() => this.setState({ sharing: !sharing })}>
         <span>${also.length
           ? `আরও ${bn(also.length)} জায়গায় দেখাবে: ${also.map((place) => placeName(catalog, place)).join(', ')}`
-          : 'অন্য পরীক্ষাতেও দেখাবেন?'}</span>
+          : 'অন্য জায়গাতেও দেখাবেন?'}</span>
         <${Icon} name="down" />
       </button>
-      ${sharing && html`<${Places} catalog=${catalog} without=${exam} chosen=${also} toggle=${app.toggleAlso} />`}`;
+      ${sharing && html`<${Places} catalog=${catalog} without=${`${exam}/${subject}`} chosen=${also} toggle=${app.toggleAlso} />`}`;
   }
 
   zone(app, subject) {
@@ -272,20 +319,40 @@ class Upload extends Component {
   }
 }
 
-/** The subjects of all exams, or all but one, to choose where a note shows. */
-const Places = ({ catalog, without, chosen, toggle }) => html`
-  <div class="places in">
-    ${catalog.exams.filter((exam) => exam.id !== without && exam.subjects.length).map((exam) => html`
-      <div key=${exam.id}>
-        <strong>${exam.name}</strong>
-        <div class="wrap">${exam.subjects.map((subject) => {
-          const place = `${exam.id}/${subject.id}`;
-          const isOn = chosen.includes(place);
-          return html`<button type="button" key=${place} class=${isOn ? 'on' : ''} aria-pressed=${isOn}
-            onClick=${() => toggle(place)}>${subject.name}</button>`;
-        })}</div>
-      </div>`)}
-  </div>`;
+/** Goes through the folders to choose where a note shows. [without] is the place it already has. */
+class Places extends Component {
+  state = { at: '' };
+
+  render({ catalog, without, chosen, toggle }, { at }) {
+    const [examId, ...ids] = at.split('/');
+    const list = at ? foldersIn(catalog, examId, ids.join('/')) : catalog.exams;
+    const mark = (place, name) => place !== without && html`
+      <button type="button" key=${`mark ${place}`} class=${chosen.includes(place) ? 'on' : ''} aria-pressed=${chosen.includes(place)}
+        onClick=${() => toggle(place)}>${name}</button>`;
+    return html`
+      <div class="places in">
+        ${chosen.length > 0 && html`<div>
+          <strong>যেখানে দেখাবে</strong>
+          <div class="wrap">${chosen.map((place) => mark(place, placeName(catalog, place)))}</div>
+        </div>`}
+        <div>
+          <div class="row">
+            ${at && html`<${Round} icon="back" label="এক ধাপ পিছনে" onClick=${() => this.setState({ at: outerOf(at) })} />`}
+            <strong class="grow">${at ? placeName(catalog, at) : 'আরও জায়গা বাছুন'}</strong>
+          </div>
+          <div class="wrap">
+            ${ids.length > 0 && mark(at, 'এই ফোল্ডারেই')}
+            ${list.map((item) => {
+              const place = inside(at, item.id);
+              const isOpen = at ? item.folders?.length > 0 : item.subjects.length > 0;
+              if (!isOpen) return at && mark(place, item.name);
+              return html`<button type="button" key=${place} class="opens" onClick=${() => this.setState({ at: place })}>${item.name}<${Icon} name="next" box="16" /></button>`;
+            })}
+          </div>
+        </div>
+      </div>`;
+  }
+}
 
 function placesText(catalog, places) {
   const more = places.length > 1 ? ` · আরও ${bn(places.length - 1)} জায়গায়` : '';
@@ -335,7 +402,7 @@ function Go({ app, state, catalog }) {
   const total = run.reduce((sum, item) => sum + sealedSize(item.file.size), 0);
   const sent = run.reduce((sum, item) => sum + (item.status === 'done' ? sealedSize(item.file.size) : item.sent), 0);
   const text = busy ? 'উঠছে, page বন্ধ করবেন না'
-    : ready && !subject ? 'আগে একটা বিষয় যোগ করুন'
+    : ready && !subject ? 'আগে একটা ফোল্ডার যোগ করুন'
       : ready ? `${placeName(catalog, `${exam}/${subject}`)}, ${bn(ready)}টা PDF তুলুন`
         : allDone ? 'সব উঠে গেছে' : 'আগে PDF বাছুন';
   return html`
@@ -372,8 +439,8 @@ class Notes extends Component {
     const { file, title, places } = note;
     const { editing } = this.state;
     const draft = editing?.file === file ? editing : null;
-    const [examId, subjectId] = places[0].split('/');
-    const index = catalog.exams.find((e) => e.id === examId)?.subjects.findIndex((s) => s.id === subjectId) ?? 0;
+    const [examId, ...ids] = places[0].split('/');
+    const index = foldersIn(catalog, examId, ids.slice(0, -1).join('/')).findIndex((folder) => folder.id === ids.at(-1));
     const when = day(note.uploaded);
     const about = [placesText(catalog, places), size(note.size), when, !note.isSealed && 'encrypt করা নয়'];
     const save = () => {
@@ -388,7 +455,7 @@ class Notes extends Component {
     return html`
       <div key=${file} class="note ${when === 'এইমাত্র' ? 'fresh in' : ''}">
         <div class="row">
-          <span class="letter" aria-hidden="true" style=${letterColor(index)}>${firstLetter(placeName(catalog, places[0]).split(' › ')[1])}</span>
+          <span class="letter" aria-hidden="true" style=${letterColor(index)}>${firstLetter(nameOfLast(catalog, places[0]))}</span>
           <div class="grow">
             ${draft
               ? html`<input ref=${focus} class="field new" aria-label="নতুন নাম" value=${draft.title}

@@ -12,6 +12,7 @@ export const ICONS = ['book', 'government', 'bank', 'graduation', 'school', 'med
 export const OTHERS = 'Others';
 
 const nfc = (text) => text.normalize('NFC');
+const namesIn = (path) => path.split('/').filter(Boolean);
 const samePath = (a, b) => nfc(a) === nfc(b);
 const folderOf = (path) => path.slice(0, Math.max(0, path.lastIndexOf('/')));
 
@@ -21,7 +22,8 @@ export function readCatalog(text) {
   const listOf = (list, field) => Array.isArray(list) && list.every((item) => typeof item?.[field] === 'string');
   const exams = catalog.exams ?? [];
   const notes = catalog.notes ?? [];
-  if (!listOf(exams, 'id') || !listOf(notes, 'file') || !exams.every((exam) => listOf(exam.subjects ?? [], 'id'))) {
+  const areFolders = (list) => listOf(list, 'id') && list.every((folder) => areFolders(folder.folders ?? []));
+  if (!listOf(exams, 'id') || !listOf(notes, 'file') || !exams.every((exam) => areFolders(exam.subjects ?? []))) {
     throw new SyntaxError('This is not a list of exams');
   }
   return { ...catalog, exams: exams.map((exam) => ({ ...exam, subjects: exam.subjects ?? [] })), notes };
@@ -48,32 +50,60 @@ export function notesOf({ catalog, files }) {
       size,
       isSealed: file.endsWith('.npdf'),
       title: entry?.title ?? titleOf(file.slice(file.lastIndexOf('/') + 1)),
-      places: entry?.in?.length ? entry.in : [folderPlace(file)],
+      places: entry?.in?.length ? entry.in : [folderPlace(catalog, file)],
       uploaded: entry?.uploaded ?? null,
     };
   }).sort((a, b) => (b.uploaded ?? '').localeCompare(a.uploaded ?? '') || a.title.localeCompare(b.title, 'bn'));
 }
 
-function folderPlace(file) {
-  const folders = file.split('/').slice(0, -1);
-  return folders.length >= 2 ? `${folders[0]}/${folders[1]}` : `${OTHERS}/${folders[0] ?? OTHERS}`;
+/** The folder a file lies in: the innermost one in the catalog, or else the subject. The app does the same. */
+function folderPlace(catalog, file) {
+  const [exam, ...folders] = file.split('/').slice(0, -1);
+  if (!folders.length) return `${OTHERS}/${exam ?? OTHERS}`;
+  const known = pathTo(catalog, exam, folders.join('/')).map((folder) => folder.id);
+  return [exam, ...(known.length ? known : folders.slice(0, 1))].join('/');
 }
 
 export function placeName(catalog, place) {
-  const [examId, subjectId] = place.split('/');
-  const exam = catalog.exams.find((e) => e.id === examId);
-  const subject = exam?.subjects.find((s) => s.id === subjectId);
+  const [examId, ...ids] = namesIn(place);
+  const known = pathTo(catalog, examId, ids.join('/'));
   const nameOf = (id) => (id === OTHERS ? 'অন্যান্য' : titleOf(id));
-  return `${exam?.name ?? nameOf(examId)} › ${subject?.name ?? nameOf(subjectId)}`;
+  const exam = catalog.exams.find((e) => e.id === examId);
+  return [exam?.name ?? nameOf(examId), ...ids.map((id, i) => known[i]?.name ?? nameOf(id))].join(' › ');
 }
 
-// Exams and subjects
+// Exams and their folders. A folder is known by its path inside the exam, such as "Bangla/Class-9".
+
+/** The folders of an exam, or those inside one of its folders. */
+export const foldersIn = (catalog, examId, path = '') => namesIn(path).reduce(
+  (list, id) => list.find((folder) => folder.id === id)?.folders ?? [],
+  catalog.exams.find((exam) => exam.id === examId)?.subjects ?? [],
+);
+
+/** The folders on the way to a path, for as far as they are in the catalog. */
+export function pathTo(catalog, examId, path) {
+  const found = [];
+  let list = foldersIn(catalog, examId);
+  for (const id of namesIn(path)) {
+    const folder = list.find((f) => f.id === id);
+    if (!folder) break;
+    found.push(folder);
+    list = folder.folders ?? [];
+  }
+  return found;
+}
+
+export const outerOf = folderOf;
+const lastOf = (path) => path.slice(path.lastIndexOf('/') + 1);
 
 const withExams = (library, exams) => ({ ...library, catalog: { ...library.catalog, exams } });
 const changeExam = (library, id, change) =>
   withExams(library, library.catalog.exams.map((exam) => (exam.id === id ? change(exam) : exam)));
-const changeSubjects = (library, examId, change) =>
-  changeExam(library, examId, (exam) => ({ ...exam, subjects: change(exam.subjects) }));
+const changeFolders = (library, examId, path, change) => {
+  const within = (list, [id, ...rest]) => (id === undefined ? change(list)
+    : list.map((folder) => (folder.id === id ? { ...folder, folders: within(folder.folders ?? [], rest) } : folder)));
+  return changeExam(library, examId, (exam) => ({ ...exam, subjects: within(exam.subjects, namesIn(path)) }));
+};
 const add = (list, item) => (list.some((other) => other.id === item.id) ? list : [...list, item]);
 
 function moveUp(list, id) {
@@ -84,26 +114,34 @@ function moveUp(list, id) {
 
 export const newExam = ({ catalog }, name) =>
   ({ id: folderName(name, [OTHERS, ...catalog.exams.map((e) => e.id)]), name, icon: 'book', subjects: [] });
-export const newSubject = ({ catalog }, examId, name) =>
-  ({ id: folderName(name, catalog.exams.find((e) => e.id === examId).subjects.map((s) => s.id)), name });
+export const newFolder = ({ catalog }, examId, outer, name) =>
+  ({ id: folderName(name, foldersIn(catalog, examId, outer).map((folder) => folder.id)), name });
 
 export const addExam = (exam) => (library) => withExams(library, add(library.catalog.exams, exam));
 export const editExam = (id, change) => (library) => changeExam(library, id, (exam) => ({ ...exam, ...change }));
 export const moveExamUp = (id) => (library) => withExams(library, moveUp(library.catalog.exams, id));
-export const addSubject = (examId, subject) => (library) =>
-  changeSubjects(library, examId, (subjects) => add(subjects, subject));
-export const editSubject = (examId, id, change) => (library) =>
-  changeSubjects(library, examId, (subjects) => subjects.map((s) => (s.id === id ? { ...s, ...change } : s)));
-export const moveSubjectUp = (examId, id) => (library) =>
-  changeSubjects(library, examId, (subjects) => moveUp(subjects, id));
+export const addFolder = (examId, outer, folder) => (library) =>
+  changeFolders(library, examId, outer, (folders) => add(folders, folder));
+export const editFolder = (examId, path, change) => (library) => changeFolders(library, examId, outerOf(path), (folders) =>
+  folders.map((folder) => (folder.id === lastOf(path) ? { ...folder, ...change } : folder)));
+export const moveFolderUp = (examId, path) => (library) =>
+  changeFolders(library, examId, outerOf(path), (folders) => moveUp(folders, lastOf(path)));
 
-export const countIn = (notes, examId, subjectId) => notes.filter((note) =>
-  note.places.some((place) => (subjectId ? place === `${examId}/${subjectId}` : place.startsWith(`${examId}/`)))).length;
+/** Whether a place is the exam or folder [outer], or somewhere inside it. */
+export const isWithin = (place, outer) => place === outer || place.startsWith(`${outer}/`);
 
-/** Removes an exam, or one of its subjects, unless there are notes in it. */
-export const removePlace = (examId, subjectId) => (library) => {
-  if (countIn(notesOf(library), examId, subjectId) > 0) return library;
-  if (subjectId) return changeSubjects(library, examId, (subjects) => subjects.filter((s) => s.id !== subjectId));
+/** How many notes are in an exam, or in one of its folders and all that is inside it. */
+export const countIn = (notes, examId, path) => {
+  const outer = path ? `${examId}/${path}` : examId;
+  return notes.filter((note) => note.places.some((place) => isWithin(place, outer))).length;
+};
+
+/** Removes an exam, or one of its folders, unless there are notes in it. */
+export const removePlace = (examId, path) => (library) => {
+  if (countIn(notesOf(library), examId, path) > 0) return library;
+  if (path) {
+    return changeFolders(library, examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
+  }
   return withExams(library, library.catalog.exams.filter((exam) => exam.id !== examId));
 };
 
