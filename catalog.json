@@ -2694,6 +2694,20 @@
         "size": 26134073,
         "sha256": "309ca0772b2636013ce3e2d1803656eaff6aeb5aad8bfaf3036333fac5989f0c"
       }
+    },
+    {
+      "id": "n-4gva2dnt6c",
+      "file": "NCTB/English/Class-9-10/n-4gva2dnt6c.npdf",
+      "title": "26. Bangladesh and Global Studies",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:58:14.897Z",
+      "stored": {
+        "key": "notes-1/n-660d9f1ff8264996bdbee9a7b0102d4f.npdf",
+        "size": 73769477,
+        "sha256": "5ad8c42ba6c563c8f3ba51a1209879071319cfdc715f2582fb4a98d28f33d974"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
