@@ -8130,6 +8130,21 @@
         "sha256": "e4a77a65605b29f7c9d3e1595966085f50e5c2a6178f534aa749d81c68759ffc"
       },
       "cover": "covers/n-eq8cq2j4ye.cover"
+    },
+    {
+      "id": "n-hdvr3fbwuj",
+      "file": "NCTB/Technical/Class-9-10/n-hdvr3fbwuj.npdf",
+      "title": "58. শ্রিম্প কালচার অ্যান্ড ব্রিডিং-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:41:10.749Z",
+      "stored": {
+        "key": "notes-1/n-9b51b08a252c4af1ab8d9eaf0a7e6bbf.npdf",
+        "size": 80471706,
+        "sha256": "0772c7bcff1bfdc914eb5ffe1ebcee027183403e8ac8356c37b5f355af9f68ae"
+      },
+      "cover": "covers/n-hdvr3fbwuj.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
