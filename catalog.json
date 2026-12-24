@@ -7485,6 +7485,21 @@
         "sha256": "ef625dc695ad8a0186ff64b5f8f94e710b62a6870a8b9fecb91f3ead05a3dce0"
       },
       "cover": "covers/n-bmh5maun7c.cover"
+    },
+    {
+      "id": "n-wgzyxect4h",
+      "file": "NCTB/Technical/Class-9-10/n-wgzyxect4h.npdf",
+      "title": "15. মেকানিক্যাল ড্রাফটিং উইথ ক্যাড-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:21:55.080Z",
+      "stored": {
+        "key": "notes-1/n-d8afe29f4ee9455ca8bd84ccb83e65da.npdf",
+        "size": 51210408,
+        "sha256": "6f0bbd5f1625be87fdb79d9710f5658f26a916a1b6944328fa36592b4b85e88f"
+      },
+      "cover": "covers/n-wgzyxect4h.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
