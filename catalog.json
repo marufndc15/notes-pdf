@@ -8010,6 +8010,21 @@
         "sha256": "dbad481db5d70f039e3355c5ce8ca43b94fb6643e5a8f0199cd29a99818637c9"
       },
       "cover": "covers/n-26fqc2wx8k.cover"
+    },
+    {
+      "id": "n-f9cdsy659x",
+      "file": "NCTB/Technical/Class-9-10/n-f9cdsy659x.npdf",
+      "title": "50. উইভিং-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:37:44.284Z",
+      "stored": {
+        "key": "notes-1/n-46de3f0fcc9a47edb25ab474eaa442ff.npdf",
+        "size": 42724468,
+        "sha256": "9e64b9da8b79378c8b3b57b1e9bcb12b1a6d5d7af6ae4b07042c3a44f864ee7f"
+      },
+      "cover": "covers/n-f9cdsy659x.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
