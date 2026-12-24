@@ -2470,6 +2470,20 @@
         "size": 52890251,
         "sha256": "984ad51ac0e1a25d5a0bdc2d5410f48ce4b56f4a339b99a204f8d5b8d9bc73ea"
       }
+    },
+    {
+      "id": "n-hn5wr2ar8k",
+      "file": "NCTB/English/Class-9-10/n-hn5wr2ar8k.npdf",
+      "title": "10. Chemistry",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:52:55.407Z",
+      "stored": {
+        "key": "notes-1/n-06272929e7d247408bc2f14b0a8a540c.npdf",
+        "size": 53337954,
+        "sha256": "b8df2d1efc733f2b89825aa77e21ff138a7bb6be660acc0adb1ad4a922895bb0"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
