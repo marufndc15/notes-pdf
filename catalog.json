@@ -3341,6 +3341,21 @@
         "size": 39826140,
         "sha256": "144143eae849c6d678fafad08da36b17c058ca11cb2996493766939c78657d8e"
       }
+    },
+    {
+      "id": "n-s432ns3zcf",
+      "file": "NCTB/Bangla/Class-9-10/n-s432ns3zcf.npdf",
+      "title": "30. আরবি",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:50:44.763Z",
+      "stored": {
+        "key": "notes-1/n-bc73203c69f74edca5afb191b85058c5.npdf",
+        "size": 76241279,
+        "sha256": "7284d8d74889967dce179c4f5ed5762418e79abc15db09ed6feaceacf44aa968"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
