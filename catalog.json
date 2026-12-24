@@ -5490,6 +5490,21 @@
         "sha256": "b64c5d421c6d5acc5b1f3274dff35ce33db367b558016c96a54217759504f601"
       },
       "cover": "covers/n-exu9uh85xv.cover"
+    },
+    {
+      "id": "n-q6p9jns4zp",
+      "file": "NCTB/English/Class-7/n-q6p9jns4zp.npdf",
+      "title": "09. Science",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:10:43.889Z",
+      "stored": {
+        "key": "notes-1/n-9a07763b0c994d7e83ee38fe69ccce1e.npdf",
+        "size": 66820844,
+        "sha256": "c15c46ec07b02b8d84fea2d1c7e9b5fadeada0d6c98c013222176ca6e78e007a"
+      },
+      "cover": "covers/n-q6p9jns4zp.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
