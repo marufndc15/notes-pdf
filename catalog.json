@@ -6045,6 +6045,21 @@
         "sha256": "52c6891688fcf78c02a4d03380f377b9b83801d866f32dd319a9630f07eccda5"
       },
       "cover": "covers/n-hejbcb3bzu.cover"
+    },
+    {
+      "id": "n-zsf6vfvq38",
+      "file": "NCTB/Madrasa/Class-9-10/n-zsf6vfvq38.npdf",
+      "title": "16. কৃষিশিক্ষা",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:30:09.663Z",
+      "stored": {
+        "key": "notes-1/n-02dca7bcd97540af82a739faa45b573c.npdf",
+        "size": 56291201,
+        "sha256": "6dcb313ca069c36169585bb5f81712e4b3f10ea61321607a33f20d5eed4b422c"
+      },
+      "cover": "covers/n-zsf6vfvq38.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
