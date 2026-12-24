@@ -2932,6 +2932,20 @@
         "size": 23556002,
         "sha256": "b908fae9c0ff26b820b1ea75b1b1e2bfe091cf6f689abe869b2c676b76b40d58"
       }
+    },
+    {
+      "id": "n-ucygwnjbjm",
+      "file": "NCTB/Bangla/Class-8/n-ucygwnjbjm.npdf",
+      "title": "15. ইসলাম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:19:51.431Z",
+      "stored": {
+        "key": "notes-1/n-49b7b583beea44c0a89176ca4aa0661e.npdf",
+        "size": 33851950,
+        "sha256": "6ce96a3461587ffad697a24016f1e01e19eb3269ed2bce82fb6f8a47c49f71b9"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
