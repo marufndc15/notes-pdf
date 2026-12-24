@@ -4940,6 +4940,21 @@
         "sha256": "a1cf1c5db594cc916d8cd49bbcfcb0826c9dbf3d4f2ef32a4b57b2799ead8187"
       },
       "cover": "covers/n-zdfx9b8st4.cover"
+    },
+    {
+      "id": "n-tvgrtxbgy6",
+      "file": "NCTB/Bangla/Class-4/n-tvgrtxbgy6.npdf",
+      "title": "08. বৌদ্ধধর্ম শিক্ষা",
+      "in": [
+        "NCTB/Bangla/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:49:38.245Z",
+      "stored": {
+        "key": "notes-1/n-cfebf91393d64f8ca53d6aec65f871e8.npdf",
+        "size": 46894417,
+        "sha256": "11618c84a27e09de47540d3eb229a3d384363250bbae3633218f4ed5027eb9c8"
+      },
+      "cover": "covers/n-tvgrtxbgy6.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
