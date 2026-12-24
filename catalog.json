@@ -7650,6 +7650,21 @@
         "sha256": "5663e62e1ede12fa90b9a38d409635148e84461422fdb721e91f5a824ec7123d"
       },
       "cover": "covers/n-mcrqqsprym.cover"
+    },
+    {
+      "id": "n-jwu7vhjsv9",
+      "file": "NCTB/Technical/Class-9-10/n-jwu7vhjsv9.npdf",
+      "title": "26. ফার্ম মেশিনারি-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:25:59.980Z",
+      "stored": {
+        "key": "notes-1/n-8deaf952dcbb4708b063c4cf0758b8f9.npdf",
+        "size": 97266702,
+        "sha256": "95eef2404c3a707f7105c38ed52dde251ad1bd674205094058a29cac24126ed7"
+      },
+      "cover": "covers/n-jwu7vhjsv9.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
