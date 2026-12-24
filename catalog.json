@@ -7575,6 +7575,21 @@
         "sha256": "3ac8bafd983f559ec7226f3385760e0cc081df535d5f21a074b4bb2f30ad3877"
       },
       "cover": "covers/n-v97wexhcmw.cover"
+    },
+    {
+      "id": "n-py2fkjt7hw",
+      "file": "NCTB/Technical/Class-9-10/n-py2fkjt7hw.npdf",
+      "title": "21. ডাইং, প্রিন্টিং অ্যান্ড ফিনিশিং-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:23:41.160Z",
+      "stored": {
+        "key": "notes-1/n-31a3f5a840cf4f75a0089af054a9fc3a.npdf",
+        "size": 71962891,
+        "sha256": "61a0b2728d25ed5b9f0ba9b22b50342312b9258aee317062f8eb01bb6ff3eee6"
+      },
+      "cover": "covers/n-py2fkjt7hw.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
