@@ -6240,6 +6240,21 @@
         "sha256": "dc873fea85e7b228afb5ac31f0a556cc58dedb3056e50c933b303979bb09efa5"
       },
       "cover": "covers/n-yb84asem2v.cover"
+    },
+    {
+      "id": "n-g9saaucnr6",
+      "file": "NCTB/Madrasa/Class-8/n-g9saaucnr6.npdf",
+      "title": "07. বাংলাদেশ ও বিশ্বপরিচয়",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:45:59.522Z",
+      "stored": {
+        "key": "notes-1/n-dbf3b41bd0a649b8ab691962d61f41a2.npdf",
+        "size": 60917575,
+        "sha256": "097d650118b65e205a04c658e98d395015353aa6d4b7a643a98b95a4c8a205d4"
+      },
+      "cover": "covers/n-g9saaucnr6.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
