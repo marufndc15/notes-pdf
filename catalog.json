@@ -7980,6 +7980,21 @@
         "sha256": "66440353a63952bd405fc327ab0a5804b8e922e87dbde79b31611780e73c536a"
       },
       "cover": "covers/n-49z6f7xd7f.cover"
+    },
+    {
+      "id": "n-a5qv64w5pq",
+      "file": "NCTB/Technical/Class-9-10/n-a5qv64w5pq.npdf",
+      "title": "48. ফ্রুট অ্যান্ড ভেজিটেবল কাল্টিভেশন-২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:36:37.698Z",
+      "stored": {
+        "key": "notes-1/n-fd62d3fd33324b3d99ee511338ce0073.npdf",
+        "size": 84617606,
+        "sha256": "61ff98668331562d85a8395bb12becd4a917796883a8ba577b63522e0520c4c2"
+      },
+      "cover": "covers/n-a5qv64w5pq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
