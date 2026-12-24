@@ -5820,6 +5820,21 @@
         "sha256": "9e6b8d271456a9109be5fa924d5c6d703173044a4ae8044a9a1434b752f19ef7"
       },
       "cover": "covers/n-kwsrbuekw2.cover"
+    },
+    {
+      "id": "n-7tv7zmavpz",
+      "file": "NCTB/Madrasa/Class-9-10/n-7tv7zmavpz.npdf",
+      "title": "01. বাংলা সাহিত্য",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:20:32.232Z",
+      "stored": {
+        "key": "notes-1/n-b2b72dfc9efb4629a9649fc88e5f9f8f.npdf",
+        "size": 96444568,
+        "sha256": "c228e2c1c75d65968944257f0b25914f648f8f84a2cd6eae62cfeb42ad0f1009"
+      },
+      "cover": "covers/n-7tv7zmavpz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
