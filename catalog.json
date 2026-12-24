@@ -4201,6 +4201,21 @@
         "sha256": "d170c4c0d16334d39631fad71559e80edcfea444861e39db2dd9c8b46290b25a"
       },
       "cover": "covers/n-y3jmvwtxag.cover"
+    },
+    {
+      "id": "n-vjufrd57nj",
+      "file": "NCTB/Bangla/Class-6/n-vjufrd57nj.npdf",
+      "title": "06. গণিত",
+      "in": [
+        "NCTB/Bangla/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:31:54.210Z",
+      "stored": {
+        "key": "notes-1/n-abe6bf1a36e445e99491a6a7830443cf.npdf",
+        "size": 36091161,
+        "sha256": "a9285a395bef7107feab086215e074c05fca6969cf464023585e915446b3ebef"
+      },
+      "cover": "covers/n-vjufrd57nj.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
