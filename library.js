@@ -43,6 +43,7 @@ export function notesOf({ catalog, files }) {
     if (!/\.n?pdf$/i.test(file)) continue;
     found.set(file, (found.get(file) ?? 0) + size);
   }
+  for (const { file, stored } of catalog.notes) if (stored) found.set(file, stored.size);
   return [...found].map(([file, size]) => {
     const entry = listed.get(nfc(file));
     return {
@@ -151,10 +152,17 @@ const entryOf = (catalog, file) => catalog.notes.find((note) => samePath(note.fi
 const pathsOf = (files, file) =>
   [...files.keys()].filter((path) => path === file || path.startsWith(`${file}/`));
 
+/** Whether the contents of a PDF are there, in the repo or in the storage. */
+export const hasNote = ({ catalog, files }, file) =>
+  pathsOf(files, file).length > 0 || !!entryOf(catalog, file)?.stored;
+
+/** The files in the storage that belong to a note. */
+export const storedKeys = ({ catalog }) => catalog.notes.flatMap((note) => note.stored?.key ?? []);
+
 /** Changes what the catalog says about a PDF, also when it says nothing yet. */
 export const editNote = (file, change) => (library) => {
-  const { catalog, files } = library;
-  if (!pathsOf(files, file).length) return library;
+  const { catalog } = library;
+  if (!hasNote(library, file)) return library;
   const entry = entryOf(catalog, file);
   const notes = entry
     ? catalog.notes.map((note) => (note === entry ? { ...note, ...change } : note))
@@ -169,18 +177,24 @@ export function newFile(place) {
   return { id: `n-${id}`, file: `${place}/n-${id}.npdf` };
 }
 
-const withPieces = (files, file, pieces) => {
+const withStorage = (catalog, storage) => (storage ? { ...catalog, storage } : catalog);
+
+const withPieces = (files, file, pieces = []) => {
   const next = new Map(files);
   for (const path of pathsOf(files, file)) next.delete(path);
   pieces.forEach((piece, i) => next.set(`${file}/${String(i + 1).padStart(2, '0')}`, piece));
   return next;
 };
 
-export const addNote = ({ id, file }, { title, places, pieces, uploaded }) => ({ catalog, files }) => ({
+/**
+ * The contents of a note are either [pieces], which are files in the repo, or [stored], which is one
+ * file in the storage: { key, size, sha256 }. Then [storage] is the address that the key belongs to.
+ */
+export const addNote = ({ id, file }, { title, places, pieces, stored, storage, uploaded }) => ({ catalog, files }) => ({
   files: withPieces(files, file, pieces),
   catalog: {
-    ...catalog,
-    notes: [...catalog.notes.filter((note) => note.id !== id), { id, file, title, in: places, uploaded }],
+    ...withStorage(catalog, storage),
+    notes: [...catalog.notes.filter((note) => note.id !== id), { id, file, title, in: places, uploaded, ...(stored && { stored }) }],
   },
 });
 
@@ -188,26 +202,26 @@ export const addNote = ({ id, file }, { title, places, pieces, uploaded }) => ({
  * Puts a new version of a note in place of the old one. The app must go on seeing the same note, with
  * its star and its reading position, so the id stays; a note without one has its path as id.
  */
-export const replaceNote = (oldFile, file, { pieces, uploaded }) => (library) => {
+export const replaceNote = (oldFile, file, { pieces, stored, storage, uploaded }) => (library) => {
   const { catalog, files } = library;
   const old = notesOf(library).find((note) => note.file === oldFile);
   if (!old && !entryOf(catalog, file)) return library;
-  const entry = entryOf(catalog, oldFile) ?? entryOf(catalog, file) ?? { title: old.title, in: old.places };
-  const kept = withPieces(files, oldFile, []);
+  const { stored: _, ...entry } = entryOf(catalog, oldFile) ?? entryOf(catalog, file) ?? { title: old.title, in: old.places };
+  const kept = withPieces(files, oldFile);
   return {
     files: withPieces(kept, file, pieces),
     catalog: {
-      ...catalog,
+      ...withStorage(catalog, storage),
       notes: [
-        ...catalog.notes.filter((note) => note !== entry),
-        { ...entry, id: entry.id ?? oldFile, title: entry.title ?? old.title, file, uploaded },
+        ...catalog.notes.filter((note) => note.file !== entry.file),
+        { ...entry, id: entry.id ?? oldFile, title: entry.title ?? old.title, file, uploaded, ...(stored && { stored }) },
       ],
     },
   };
 };
 
 export const removeNote = (file) => ({ catalog, files }) => ({
-  files: withPieces(files, file, []),
+  files: withPieces(files, file),
   catalog: { ...catalog, notes: catalog.notes.filter((note) => !samePath(note.file, file)) },
 });
 

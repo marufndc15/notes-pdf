@@ -112,36 +112,48 @@ export class GitHubStore {
     }
   }
 
-  /** One request. This is not fetch(), because that cannot tell how much of an upload has gone. */
   #json(method, path, body, { signal, onProgress } = {}) {
-    return new Promise((resolve, reject) => {
-      if (signal?.aborted) return reject(new StoreError('cancelled'));
-      const request = new XMLHttpRequest();
-      const stop = () => request.abort();
-      signal?.addEventListener('abort', stop);
-      // GitHub lets browsers keep an answer for a minute. The time in the address makes each one new.
-      const fresh = method === 'GET' ? `${path.includes('?') ? '&' : '?'}t=${Date.now()}` : '';
-      request.open(method, this.root + path + fresh);
+    const text = body && typeof body !== 'string' ? JSON.stringify(body) : body;
+    return send(method, this.root + path, text, { token: this.token, signal, onProgress });
+  }
+}
+
+/**
+ * One request to GitHub, with text or a file as [body]. This is not fetch(), because that cannot tell
+ * how much of an upload has gone.
+ */
+export function send(method, url, body, { token, signal, onProgress } = {}) {
+  return new Promise((resolve, reject) => {
+    if (signal?.aborted) return reject(new StoreError('cancelled'));
+    const request = new XMLHttpRequest();
+    const stop = () => request.abort();
+    signal?.addEventListener('abort', stop);
+    // GitHub lets browsers keep an answer for a minute. The time in the address makes each one new.
+    const fresh = method === 'GET' ? `${url.includes('?') ? '&' : '?'}t=${Date.now()}` : '';
+    request.open(method, url + fresh);
+    request.setRequestHeader('Authorization', `Bearer ${token}`);
+    if (body instanceof Blob) {
+      request.setRequestHeader('Content-Type', 'application/octet-stream');
+    } else {
       request.setRequestHeader('Accept', 'application/vnd.github+json');
-      request.setRequestHeader('Authorization', `Bearer ${this.token}`);
       request.setRequestHeader('X-GitHub-Api-Version', '2022-11-28');
       if (body) request.setRequestHeader('Content-Type', 'application/json');
-      if (onProgress) request.upload.onprogress = (event) => onProgress(event.loaded / event.total);
-      request.onloadend = () => {
-        signal?.removeEventListener('abort', stop);
-        if (signal?.aborted) return reject(new StoreError('cancelled'));
-        if (request.status >= 200 && request.status < 300) {
-          try {
-            return resolve(JSON.parse(request.responseText));
-          } catch {
-            return reject(new StoreError('server', 'GitHub sent something unreadable'));
-          }
+    }
+    if (onProgress) request.upload.onprogress = (event) => onProgress(event.loaded / event.total);
+    request.onloadend = () => {
+      signal?.removeEventListener('abort', stop);
+      if (signal?.aborted) return reject(new StoreError('cancelled'));
+      if (request.status >= 200 && request.status < 300) {
+        try {
+          return resolve(JSON.parse(request.responseText));
+        } catch {
+          return reject(new StoreError('server', 'GitHub sent something unreadable'));
         }
-        return reject(errorFrom(request));
-      };
-      request.send(body && typeof body !== 'string' ? JSON.stringify(body) : body);
-    });
-  }
+      }
+      return reject(errorFrom(request));
+    };
+    request.send(body);
+  });
 }
 
 function errorFrom(request) {

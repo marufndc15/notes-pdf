@@ -65,7 +65,7 @@ const leaveOnEnter = (event) => event.key === 'Enter' && event.target.blur();
 export function Page({ app, state, config, library, notes }) {
   const { stage, problem } = state;
   return html`
-    <${Header} state=${state} app=${app} />
+    <${Header} state=${state} app=${app} notes=${notes} config=${config} />
     <main>
       ${stage === 'setup' && html`<${Setup} connect=${app.connect} problem=${problem} config=${config} />`}
       ${stage === 'loading' && html`<section class="card setup" role="status"><p>GitHub থেকে তালিকা আনা হচ্ছে…</p></section>`}
@@ -92,7 +92,7 @@ export function Page({ app, state, config, library, notes }) {
     </main>`;
 }
 
-function Header({ state, app }) {
+function Header({ state, app, notes, config }) {
   const { stage, usedBytes, queue, pending, saveProblem } = state;
   const waiting = queue.filter((item) => ['ready', 'up'].includes(item.status))
     .reduce((sum, item) => sum + sealedSize(item.file.size), 0);
@@ -108,7 +108,12 @@ function Header({ state, app }) {
           ${saveProblem ? 'সেভ আটকে আছে' : pending.length ? 'সেভ হচ্ছে…' : 'সব সেভ হয়ে আছে'}
         </p>`}
       </div>
-      ${stage === 'ready' && html`
+      ${stage === 'ready' && config.relay && html`
+        <div class="meter">
+          <div class="between"><span>মোট নোট</span><strong>${gigabytes(notes.reduce((sum, n) => sum + n.size, 0))} GB</strong></div>
+          <p class="small">${waiting ? note : 'মোট জায়গার সীমা নেই'}</p>
+        </div>`}
+      ${stage === 'ready' && !config.relay && html`
         <div class="meter">
           <div class="between"><span>মোট জায়গা</span><strong>৫ GB-র মধ্যে ${gigabytes(usedBytes)} GB</strong></div>
           <div class="bar"><i style=${percent(usedBytes)} /><i style=${percent(waiting)} /></div>

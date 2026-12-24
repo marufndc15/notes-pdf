@@ -4,14 +4,16 @@ import { Component, h, render } from './vendor/preact.js';
 import { config } from './config.js';
 import { GitHubStore, StoreError } from './github.js';
 import {
-  addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, isWithin, moveExamUp, moveFolderUp,
-  newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeNote, removePlace, replaceNote, restoreNote,
+  addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, hasNote, isWithin, moveExamUp,
+  moveFolderUp, newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeNote, removePlace, replaceNote,
+  restoreNote, storedKeys,
 } from './library.js';
+import { ReleaseFiles } from './releases.js';
 import { readLock, seal, sealedSize } from './seal.js';
 import { bn, titleOf } from './text.js';
 import { Page } from './view.js';
 
-const LARGEST = 100 * 1024 * 1024;
+const LARGEST_MB = config.relay ? 94 : 100; // Cloudflare passes on 100 million bytes at most
 const UNDO_TIME = 12_000;
 const WAITS = [2, 5, 15, 30, 60]; // seconds before each new try
 const TOKEN = 'notes-upload-token';
@@ -24,6 +26,7 @@ const PROBLEMS = {
   server: 'GitHub এখন ঠিকমতো সাড়া দিচ্ছে না। একটু পরে আবার চেষ্টা করুন।',
   catalog: 'Repo-র catalog.json ফাইলে ভুল আছে। সেটা ঠিক না হলে এই page কিছু লিখবে না, যাতে কিছু মুছে না যায়।',
 };
+PROBLEMS.moved = 'নোট রাখার জায়গা বদলে গেছে। Page-টা refresh করে আবার চেষ্টা করুন।';
 const describe = (error) => PROBLEMS[error.kind] ?? `কিছু একটা ভুল হয়েছে: ${error.message}`;
 
 const memory = {
@@ -78,6 +81,7 @@ class App extends Component {
         this.store = new GitHubStore(config, token, readCatalog(start));
       }
       this.store.use(token);
+      this.storage = config.relay ? new ReleaseFiles(config, token) : null;
       await this.store.check();
       memory.set(token);
       const { library, usedBytes } = await this.store.load();
@@ -278,28 +282,44 @@ class App extends Component {
 
   async send(item, signal) {
     this.lock ??= await readLock(config.publicKey);
+    const contents = await (this.storage ? this.sendWhole(item, signal) : this.sendPieces(item, signal));
+    if (signal.aborted) throw new StoreError('cancelled');
+
+    const { target, title, places, replaces } = item;
+    const about = { ...contents, uploaded: new Date().toISOString() };
+    const library = await (replaces
+      ? this.change(`Put a new version of ${target.id}`, replaceNote(replaces.file, target.file, about))
+      : this.change(`Add the note ${target.id}`, addNote(target, { ...about, title, places })));
+    if (!hasNote(library, target.file)) throw new StoreError('other', 'নোটটা এর মধ্যে মুছে গেছে');
+    if (!this.storage) this.set({ usedBytes: this.now.usedBytes + sealedSize(item.file.size) });
+  }
+
+  /** Puts a PDF in the storage as one file. */
+  async sendWhole(item, signal) {
+    const { storage } = this.storage;
+    if ((this.library().catalog.storage ?? storage) !== storage) throw new StoreError('moved');
+    const parts = [];
+    for await (const bytes of seal(item.file, this.lock)) parts.push(new Blob([bytes]));
+    const onProgress = (part) => this.edit(item.id, { sent: part * sealedSize(item.file.size) });
+    const stored = await this.persist(
+      () => this.storage.put(parts, storedKeys(this.library()), { signal, onProgress }), signal, this.noteFor(item));
+    return { stored, storage };
+  }
+
+  /** Puts a PDF in the repo, in pieces. */
+  async sendPieces(item, signal) {
     const pieces = [];
     let sent = 0;
     for await (const bytes of seal(item.file, this.lock)) {
       const onProgress = (part) => this.edit(item.id, { sent: sent + part * bytes.length });
-      pieces.push(await this.persist(
-        () => this.store.upload(bytes, { signal, onProgress }),
-        signal,
-        (note) => this.edit(item.id, { note: note && `${note} নিজে থেকেই আবার চেষ্টা হচ্ছে।` }),
-      ));
+      pieces.push(await this.persist(() => this.store.upload(bytes, { signal, onProgress }), signal, this.noteFor(item)));
       sent += bytes.length;
       this.edit(item.id, { sent });
     }
-    if (signal.aborted) throw new StoreError('cancelled');
-
-    const { target, title, places, replaces } = item;
-    const about = { pieces, uploaded: new Date().toISOString() };
-    const library = await (replaces
-      ? this.change(`Put a new version of ${target.id}`, replaceNote(replaces.file, target.file, about))
-      : this.change(`Add the note ${target.id}`, addNote(target, { ...about, title, places })));
-    if (!library.files.has(`${target.file}/01`)) throw new StoreError('other', 'নোটটা এর মধ্যে মুছে গেছে');
-    this.set({ usedBytes: this.now.usedBytes + sealedSize(item.file.size) });
+    return { pieces };
   }
+
+  noteFor = ({ id }) => (note) => this.edit(id, { note: note && `${note} নিজে থেকেই আবার চেষ্টা হচ্ছে।` });
 
   // Notes
 
@@ -329,8 +349,8 @@ class App extends Component {
 /** Looks whether a file can be uploaded, by more than its name. */
 async function inspect(file) {
   const bad = (note) => ({ status: 'bad', note });
-  if (file.size > LARGEST) {
-    return bad(`${bn(Math.ceil(file.size / 1024 / 1024))} MB, ১০০ MB-র বেশি। ছোট করে বা ভাগ করে আবার দিন।`);
+  if (file.size > LARGEST_MB * 1024 * 1024) {
+    return bad(`${bn(Math.ceil(file.size / 1024 / 1024))} MB, ${bn(LARGEST_MB)} MB-র বেশি। ছোট করে বা ভাগ করে আবার দিন।`);
   }
   try {
     const start = await file.slice(0, 1024).text();
