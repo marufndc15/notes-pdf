@@ -6300,6 +6300,21 @@
         "sha256": "3dc1ad3bdc8dd21cfb7a18ca5e409a81f3dc8b86d4800f9e7a94259a1dd74c00"
       },
       "cover": "covers/n-mnwae8f6b5.cover"
+    },
+    {
+      "id": "n-t2evgj9qdf",
+      "file": "NCTB/Madrasa/Class-8/n-t2evgj9qdf.npdf",
+      "title": "11. গার্হস্থ্য বিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-8"
+      ],
+      "uploaded": "2026-12-24T17:46:46.974Z",
+      "stored": {
+        "key": "notes-1/n-4924160767254915a797efa50debb0d8.npdf",
+        "size": 44581388,
+        "sha256": "dcb082bd1a39912135bccc0fc51994cc56bd00a1cbbafe0a6ea1ee1f78b7d226"
+      },
+      "cover": "covers/n-t2evgj9qdf.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
