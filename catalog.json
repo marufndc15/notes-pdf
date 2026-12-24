@@ -4561,6 +4561,21 @@
         "sha256": "6cc6a668c069c2eb4b3ffab1bc1fa5495dacdead28323402f82050819f3a3e38"
       },
       "cover": "covers/n-8v3n6b89ep.cover"
+    },
+    {
+      "id": "n-yz2rxny3cv",
+      "file": "NCTB/English/Class-6/n-yz2rxny3cv.npdf",
+      "title": "17. Christian Religion Studies",
+      "in": [
+        "NCTB/English/Class-6"
+      ],
+      "uploaded": "2026-12-24T16:38:20.235Z",
+      "stored": {
+        "key": "notes-1/n-44f262ae91134610aad0dae84f268020.npdf",
+        "size": 24955127,
+        "sha256": "450c8c4d4936f31184fc5fda8404259b872ba6c60c3e375b8f1ac7ede9cb7fba"
+      },
+      "cover": "covers/n-yz2rxny3cv.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
