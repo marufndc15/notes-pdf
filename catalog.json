@@ -3538,6 +3538,21 @@
         "sha256": "7628db857c7ba55753cf552382ec35e24127fe5955f110e571fa2a530357a970"
       },
       "cover": "covers/n-g9cmp326pr.cover"
+    },
+    {
+      "id": "n-e8d8pqb7gk",
+      "file": "NCTB/English/Class-8/n-e8d8pqb7gk.npdf",
+      "title": "07. Information And Communication Technology",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:10:36.259Z",
+      "stored": {
+        "key": "notes-1/n-f9f5258a2d2a430d8e264def3c7f8b6e.npdf",
+        "size": 17064354,
+        "sha256": "523b5e0227bebde132e039e2e05840bd1d00fe6f1fa93b6779230d06a3f55e1e"
+      },
+      "cover": "covers/n-e8d8pqb7gk.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
