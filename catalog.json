@@ -7725,6 +7725,21 @@
         "sha256": "06a0a61665be89df65e53b145723c71c88fd78efc94967c25be8286130a3e3fb"
       },
       "cover": "covers/n-t2ez7atcdv.cover"
+    },
+    {
+      "id": "n-7yqknbcmv8",
+      "file": "NCTB/Technical/Class-9-10/n-7yqknbcmv8.npdf",
+      "title": "31. জেনারেল মেকানিক্স-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:28:21.667Z",
+      "stored": {
+        "key": "notes-1/n-84e2c24f26594272aae9de54e71a1a9c.npdf",
+        "size": 65089870,
+        "sha256": "a7e08c168e7a39e343d6871de18bcf97989ad62bcc502c1f2c1ee47bf1fbde26"
+      },
+      "cover": "covers/n-7yqknbcmv8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
