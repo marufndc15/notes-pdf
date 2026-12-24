@@ -5550,6 +5550,21 @@
         "sha256": "c0194aa4bbb159e3276ce6f69d56fe127289a9a8e5c1eef29a78dd6e1bdbc1da"
       },
       "cover": "covers/n-sv47w47yaw.cover"
+    },
+    {
+      "id": "n-7tecqf6wnv",
+      "file": "NCTB/English/Class-7/n-7tecqf6wnv.npdf",
+      "title": "13. Home Science",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:12:02.058Z",
+      "stored": {
+        "key": "notes-1/n-2ea9a3e21a124767a06476548cd37175.npdf",
+        "size": 92473641,
+        "sha256": "4eed6d3cad47149b03e0f699789b89a47cccd11a8735510b8e4435cdf4a1348e"
+      },
+      "cover": "covers/n-7tecqf6wnv.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
