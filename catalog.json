@@ -5580,6 +5580,21 @@
         "sha256": "2ea4b06ef13872c9748cc89f3f201256a876a507869c22723acadb7e7f897fa2"
       },
       "cover": "covers/n-y6x4dgsnwk.cover"
+    },
+    {
+      "id": "n-35muhxukbb",
+      "file": "NCTB/English/Class-7/n-35muhxukbb.npdf",
+      "title": "15. Islamic Studies",
+      "in": [
+        "NCTB/English/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:12:19.041Z",
+      "stored": {
+        "key": "notes-1/n-21452174692b4329bcad2a330348a5d3.npdf",
+        "size": 35293890,
+        "sha256": "af52925a37ae795c30d8ee5731b16bdd2cafaa2592eef71b20b4f429c2904d96"
+      },
+      "cover": "covers/n-35muhxukbb.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
