@@ -4985,6 +4985,21 @@
         "sha256": "33577a6f569e35b9fe802e28f8cbd13cbddb7840e89eba2f4f7b3739bdaa1768"
       },
       "cover": "covers/n-2frhgd2hnx.cover"
+    },
+    {
+      "id": "n-mtqnbjufb5",
+      "file": "NCTB/English/Class-4/n-mtqnbjufb5.npdf",
+      "title": "04. Elementary Science",
+      "in": [
+        "NCTB/English/Class-4"
+      ],
+      "uploaded": "2026-12-24T16:50:54.056Z",
+      "stored": {
+        "key": "notes-1/n-bbea8b3a8da34814865c3bfc9f3e3ad9.npdf",
+        "size": 36612547,
+        "sha256": "02e063b1f4312f4e059b9b9d76ca9a56d359c14b4feb834d691c7f6748d1967d"
+      },
+      "cover": "covers/n-mtqnbjufb5.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
