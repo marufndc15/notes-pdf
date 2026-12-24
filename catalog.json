@@ -7785,6 +7785,21 @@
         "sha256": "d13a43b5a9ca1d2d6f8572a02cecb01c4334ebd26e467d94df588730403e0778"
       },
       "cover": "covers/n-aqdejpun4t.cover"
+    },
+    {
+      "id": "n-h5v8wzwbxs",
+      "file": "NCTB/Technical/Class-9-10/n-h5v8wzwbxs.npdf",
+      "title": "35. মেশিন অপারেশন বেসিকস-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:30:15.668Z",
+      "stored": {
+        "key": "notes-1/n-a4963631a00444f5b72dfede0e836146.npdf",
+        "size": 118179969,
+        "sha256": "f9e8ebcfa00cb22d03f35ac59dd268a27780ca4091a6846f95c68d547262ffd6"
+      },
+      "cover": "covers/n-h5v8wzwbxs.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
