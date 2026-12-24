@@ -7005,6 +7005,21 @@
         "sha256": "d717e5d0381d6d35ba68212b7e031bab4e36e0d6fa313b14bfccee18f6e05e24"
       },
       "cover": "covers/n-c5zcfbj4ye.cover"
+    },
+    {
+      "id": "n-pg9g9hnwvp",
+      "file": "NCTB/Madrasa/Class-5/n-pg9g9hnwvp.npdf",
+      "title": "08. আদদুরুসুল আরাবিয়্যাহ ওয়াল কাওয়াইদ",
+      "in": [
+        "NCTB/Madrasa/Class-5"
+      ],
+      "uploaded": "2026-12-24T18:05:55.070Z",
+      "stored": {
+        "key": "notes-1/n-a21f514158c245439de136e155a91e0e.npdf",
+        "size": 64223237,
+        "sha256": "1905f0f9840a0ceb12051769fdb5f8b49588bf2162bbd9745d9c169c82f3f4a4"
+      },
+      "cover": "covers/n-pg9g9hnwvp.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
