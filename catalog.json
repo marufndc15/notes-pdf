@@ -5985,6 +5985,21 @@
         "sha256": "3a9cae73dfb7ab10643d3a3a5c691a94a0bb6c7765430dbce85d5ba7fcd5fbd0"
       },
       "cover": "covers/n-cat3darxw7.cover"
+    },
+    {
+      "id": "n-jwqnxmj8wx",
+      "file": "NCTB/Madrasa/Class-9-10/n-jwqnxmj8wx.npdf",
+      "title": "12. জীববিজ্ঞান",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:26:33.872Z",
+      "stored": {
+        "key": "notes-1/n-e05c8d0484c349d2b6d2d6bb45726da4.npdf",
+        "size": 107988097,
+        "sha256": "92bcee6fa865c772ad595dacaedcd051f812ce885acedd325bc2f70ede4b5f25"
+      },
+      "cover": "covers/n-jwqnxmj8wx.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
