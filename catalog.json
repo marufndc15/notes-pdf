@@ -3628,6 +3628,21 @@
         "sha256": "3dc309d17bd2cdd547ce6a59690c88a6164072aba13ff0dfed882aeaf305dae4"
       },
       "cover": "covers/n-8fdffrdrr9.cover"
+    },
+    {
+      "id": "n-65e7hye3gg",
+      "file": "NCTB/English/Class-8/n-65e7hye3gg.npdf",
+      "title": "13. Home Science",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:12:01.347Z",
+      "stored": {
+        "key": "notes-1/n-eb476e16e27a4b7cb8c053eb39f37a0a.npdf",
+        "size": 29573905,
+        "sha256": "7e7976ead170042d33f073475d9a5959bd5cefec53b8bf484974a1fe1854d349"
+      },
+      "cover": "covers/n-65e7hye3gg.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
