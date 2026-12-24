@@ -7350,6 +7350,21 @@
         "sha256": "3856f4380f8a80066e740bafd9320f771662e8fa40bbbc0717ce3f11a9c86a36"
       },
       "cover": "covers/n-kn4539hwb7.cover"
+    },
+    {
+      "id": "n-wtndprv3dw",
+      "file": "NCTB/Technical/Class-9-10/n-wtndprv3dw.npdf",
+      "title": "06. জেনারেল ইলেকট্রনিক্স- ২",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:18:34.073Z",
+      "stored": {
+        "key": "notes-1/n-f6c1fb2940fc440db4bc2b6813cf678e.npdf",
+        "size": 39326415,
+        "sha256": "6d32e3cd31def1200029d0af7b8d434a276552b87badc6474c3cdb3228ad88a5"
+      },
+      "cover": "covers/n-wtndprv3dw.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
