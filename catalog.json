@@ -2624,6 +2624,20 @@
         "size": 49217271,
         "sha256": "11e624f152736295f0c6a0edb8ee76d7f9e6f638db5cfdddaade6ae43d8d64d0"
       }
+    },
+    {
+      "id": "n-2by52djheh",
+      "file": "NCTB/English/Class-9-10/n-2by52djheh.npdf",
+      "title": "21. Islamic Studies",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:56:37.423Z",
+      "stored": {
+        "key": "notes-1/n-563d6550bf7f43ebaaaf45db37e1d5c1.npdf",
+        "size": 56274704,
+        "sha256": "38275aeed4b3fe7805687af6362484f683dcc64a3aeb0045b56875658463e580"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
