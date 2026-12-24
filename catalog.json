@@ -2904,6 +2904,20 @@
         "size": 44545049,
         "sha256": "78eac37b54faafc05f189bd730a83255056a1a70f89c5c1b0e0f89c0f797c1c5"
       }
+    },
+    {
+      "id": "n-n4n2bcubx5",
+      "file": "NCTB/Bangla/Class-8/n-n4n2bcubx5.npdf",
+      "title": "13. গার্হস্থ্যবিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:19:31.314Z",
+      "stored": {
+        "key": "notes-1/n-23e521bfa93440ffb4121c77afa6b730.npdf",
+        "size": 44507257,
+        "sha256": "e08a5a04781c284947c26a967edc5339e1c54389eb0da07e054c00750662c6a2"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
