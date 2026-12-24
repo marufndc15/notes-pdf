@@ -5409,6 +5409,21 @@
         "sha256": "f4b3fb20c6d9a42f8252c8096cc9aba914c815a88c2234816873f8ea5c8a1821"
       },
       "cover": "covers/n-pwcn8k4dx5.cover"
+    },
+    {
+      "id": "n-9w963hxmkw",
+      "file": "NCTB/Bangla/Class-2/n-9w963hxmkw.npdf",
+      "title": "03. প্রাথমিক গণিত",
+      "in": [
+        "NCTB/Bangla/Class-2"
+      ],
+      "uploaded": "2026-12-24T17:00:08.832Z",
+      "stored": {
+        "key": "notes-1/n-44a42b9317cf494c801c21d57b7e7c57.npdf",
+        "size": 21932009,
+        "sha256": "1b60479606a56b50479e2c8d4371556394801e43441bb719029c70a167321451"
+      },
+      "cover": "covers/n-9w963hxmkw.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
