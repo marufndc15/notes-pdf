@@ -3117,6 +3117,20 @@
         "size": 106472134,
         "sha256": "90a5aff4e347360b97dac5cc6f5bb68df51168b17cffb832a09288f336df9c18"
       }
+    },
+    {
+      "id": "n-4m3tzxe786",
+      "file": "NCTB/Bangla/Class-9-10/n-4m3tzxe786.npdf",
+      "title": "10. রসায়ন",
+      "in": [
+        "NCTB/Bangla/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:42:06.775Z",
+      "stored": {
+        "key": "notes-1/n-a494720e2ab94879a79b1eab3d8e4fb1.npdf",
+        "size": 102945760,
+        "sha256": "7f7983701caa82ffd884840b145ed9a8d98d272b9e7b69fba8689459b67da861"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
