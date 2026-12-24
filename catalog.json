@@ -8175,6 +8175,21 @@
         "sha256": "26c1a7b32b162ba2b3ec2fec3f42346f507d6f2e372151c6e814e109dc2173d7"
       },
       "cover": "covers/n-dda4kt4sr2.cover"
+    },
+    {
+      "id": "n-ed56k7fa7u",
+      "file": "Guide/Bangla/Class-9-10/Physics/n-ed56k7fa7u.npdf",
+      "title": "02. অধ্যায় ২ গতি",
+      "in": [
+        "Guide/Bangla/Class-9-10/Physics"
+      ],
+      "uploaded": "2026-12-24T18:56:11.964Z",
+      "stored": {
+        "key": "notes-1/n-19bbc21c16ea4cd888edb0c4d33345ac.npdf",
+        "size": 1110661,
+        "sha256": "c89238aecd766457043c9ed08ec2cdb810adc8de89ee35cf1b8a727ded8217ae"
+      },
+      "cover": "covers/n-ed56k7fa7u.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
