@@ -6015,6 +6015,21 @@
         "sha256": "41acd7998dfc5e19f60314a29877b3d16c98d8166515ce02dd5943c52d457141"
       },
       "cover": "covers/n-9wyfhrhgmg.cover"
+    },
+    {
+      "id": "n-x8qrpf2f3u",
+      "file": "NCTB/Madrasa/Class-9-10/n-x8qrpf2f3u.npdf",
+      "title": "14. পৌরনীতি ও নাগরিকতা",
+      "in": [
+        "NCTB/Madrasa/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T17:29:24.553Z",
+      "stored": {
+        "key": "notes-1/n-3e64e35781e9441680e72305cba1cee4.npdf",
+        "size": 37617038,
+        "sha256": "1d5b7463d36a42ae8abe4f0119e4c48e7808d286d1938dadac315460d4d1f357"
+      },
+      "cover": "covers/n-x8qrpf2f3u.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
