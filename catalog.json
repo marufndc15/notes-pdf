@@ -2428,6 +2428,20 @@
         "size": 75563668,
         "sha256": "2423be7641deca657f5330f8845193e9d6f23a04b08a33d7752a5c2a6781a9f1"
       }
+    },
+    {
+      "id": "n-vem4e36fkf",
+      "file": "NCTB/English/Class-9-10/n-vem4e36fkf.npdf",
+      "title": "07. Information & Communication Technology",
+      "in": [
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T09:52:11.195Z",
+      "stored": {
+        "key": "notes-1/n-e3b99dd8e26c45038bbb15ddbb231f19.npdf",
+        "size": 30771681,
+        "sha256": "f4e12850323304ec79efa4934fce383546d603a600198563ada7cbb3f33bd40f"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
