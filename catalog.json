@@ -3553,6 +3553,21 @@
         "sha256": "523b5e0227bebde132e039e2e05840bd1d00fe6f1fa93b6779230d06a3f55e1e"
       },
       "cover": "covers/n-e8d8pqb7gk.cover"
+    },
+    {
+      "id": "n-392ea2pm28",
+      "file": "NCTB/English/Class-8/n-392ea2pm28.npdf",
+      "title": "08. Bangladesh And Global Studies",
+      "in": [
+        "NCTB/English/Class-8"
+      ],
+      "uploaded": "2026-12-24T16:10:47.552Z",
+      "stored": {
+        "key": "notes-1/n-a44a546caf824952a393c6bd3d7714e0.npdf",
+        "size": 38242432,
+        "sha256": "45847e54a1497f340cbea767f37686702da973d689f524bf1f33684c6cbe4925"
+      },
+      "cover": "covers/n-392ea2pm28.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
