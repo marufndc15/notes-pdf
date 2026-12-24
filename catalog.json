@@ -7455,6 +7455,21 @@
         "sha256": "f63aba1c636aa2ff8c6aafe166f3e301e398205ac543070ae042728ca904bd22"
       },
       "cover": "covers/n-e6mu8fhefh.cover"
+    },
+    {
+      "id": "n-ufpjhnxxex",
+      "file": "NCTB/Technical/Class-9-10/n-ufpjhnxxex.npdf",
+      "title": "13. সিভিল কনস্ট্রাকশন অ্যান্ড সেফটি-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:21:12.256Z",
+      "stored": {
+        "key": "notes-1/n-e70ccc89acfd46bfae4227ddf4a96c44.npdf",
+        "size": 62387749,
+        "sha256": "3bcb520acc232fb7d13613f2105c9f91fcce1c64b204e4fbe2b6e1c79767552b"
+      },
+      "cover": "covers/n-ufpjhnxxex.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
