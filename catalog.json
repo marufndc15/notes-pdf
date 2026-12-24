@@ -2848,6 +2848,20 @@
         "size": 57867334,
         "sha256": "a2c4ecb2a93028fbfb1aed96c6ee00635aa73babb45e232198f83f1088422e64"
       }
+    },
+    {
+      "id": "n-y56uyvq23f",
+      "file": "NCTB/Bangla/Class-8/n-y56uyvq23f.npdf",
+      "title": "09. বিজ্ঞান",
+      "in": [
+        "NCTB/Bangla/Class-8"
+      ],
+      "uploaded": "2026-12-24T10:18:21.454Z",
+      "stored": {
+        "key": "notes-1/n-cdc4382695934f8a983c78e56f0758bf.npdf",
+        "size": 43253738,
+        "sha256": "79fb5a09780b689fc4df2a1258209d3b9d7f2f65b1e88b2c24f97fc968da06ee"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
