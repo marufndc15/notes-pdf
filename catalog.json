@@ -6615,6 +6615,21 @@
         "sha256": "75419fb9595cd651601ca6b89aa33595f67a5ffec14b3d60c0b11edda35b046c"
       },
       "cover": "covers/n-hfhmaevy3b.cover"
+    },
+    {
+      "id": "n-c2ceghp33h",
+      "file": "NCTB/Madrasa/Class-7/n-c2ceghp33h.npdf",
+      "title": "16. কাওয়াইদুল লুগাতিল আরাবিয়্যাহ",
+      "in": [
+        "NCTB/Madrasa/Class-7"
+      ],
+      "uploaded": "2026-12-24T17:56:16.711Z",
+      "stored": {
+        "key": "notes-1/n-dc6247373c3e4378bf77e9afae6e4e59.npdf",
+        "size": 55688387,
+        "sha256": "c802b6c3e09932aadad0dc5041f5e35abd3950218fdb56d1816bca0efff9ec25"
+      },
+      "cover": "covers/n-c2ceghp33h.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
