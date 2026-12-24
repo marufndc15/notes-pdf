@@ -3003,6 +3003,21 @@
         "size": 94549333,
         "sha256": "3cfdc29ec01fa5dea2d2008632389e7054831fe0383bbacd58e4156970abdb09"
       }
+    },
+    {
+      "id": "n-aj8bt3jcfv",
+      "file": "NCTB/Bangla/Class-9-10/n-aj8bt3jcfv.npdf",
+      "title": "02. বাংলা সহপাঠ",
+      "in": [
+        "NCTB/Bangla/Class-9-10",
+        "NCTB/English/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T10:34:59.053Z",
+      "stored": {
+        "key": "notes-1/n-194690dfa587474694ee76cafa3de860.npdf",
+        "size": 46826404,
+        "sha256": "29ef885d0573c1588307449566c72b161f757158f90704a3101c75d18f2940da"
+      }
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
