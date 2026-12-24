@@ -8160,6 +8160,21 @@
         "sha256": "17aaad297839288276775417bb689ffb1657adbf2c23c0cada8852287d3f8ad0"
       },
       "cover": "covers/n-hxug5533gm.cover"
+    },
+    {
+      "id": "n-dda4kt4sr2",
+      "file": "NCTB/Technical/Class-9-10/n-dda4kt4sr2.npdf",
+      "title": "60. কম্পিউটার এপ্লিকেশন-১",
+      "in": [
+        "NCTB/Technical/Class-9-10"
+      ],
+      "uploaded": "2026-12-24T18:42:22.102Z",
+      "stored": {
+        "key": "notes-1/n-395a62bbb81248a1b24b0f8c1f48e254.npdf",
+        "size": 47730267,
+        "sha256": "26c1a7b32b162ba2b3ec2fec3f42346f507d6f2e372151c6e814e109dc2173d7"
+      },
+      "cover": "covers/n-dda4kt4sr2.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
