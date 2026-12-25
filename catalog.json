@@ -8484,6 +8484,21 @@
         "sha256": "46b918b56ef8d6afe1b66f90ffdeb97f85d70cf4a36f9127b175e1cfa13f5194"
       },
       "cover": "covers/n-acqdh8zx6p.cover"
+    },
+    {
+      "id": "n-5zac685gck",
+      "file": "HSC/Guide/Physics/n-5zac685gck.npdf",
+      "title": "HSC Physics",
+      "in": [
+        "HSC/Guide/Physics"
+      ],
+      "uploaded": "2026-12-25T06:39:07.182Z",
+      "stored": {
+        "key": "notes-1/n-5a5eb472fdec495584dfcf0b7cad899b.npdf",
+        "size": 9441004,
+        "sha256": "29b3deb4e47e1e6056cb5975c1ff57ecb5d257f2beba0e5365f38e85bebd18c4"
+      },
+      "cover": "covers/n-5zac685gck.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/",
