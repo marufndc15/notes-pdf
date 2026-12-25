@@ -8439,6 +8439,21 @@
         "sha256": "eebd2a18e202f6d02168c0a34380dbf86d94839619f285098fa049f89029da20"
       },
       "cover": "covers/n-pwquqnj5gt.cover"
+    },
+    {
+      "id": "n-tfyydxw39u",
+      "file": "Job/BCS/English/Books/Master-English/n-tfyydxw39u.npdf",
+      "title": "Master English [625-832]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:32:00.137Z",
+      "stored": {
+        "key": "notes-1/n-cd37977a50944e4eb90401bb59bbeaea.npdf",
+        "size": 36608232,
+        "sha256": "7c7ae5af9a541c0f26e66fc20396c4456d4dfe4810fe48f64d78ec7fdd8d0e74"
+      },
+      "cover": "covers/n-tfyydxw39u.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
