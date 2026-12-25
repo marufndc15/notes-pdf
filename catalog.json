@@ -2249,6 +2249,10 @@
         {
           "id": "Question-Bank",
           "name": "Question Bank"
+        },
+        {
+          "id": "Vocab",
+          "name": "Vocab"
         }
       ]
     }
