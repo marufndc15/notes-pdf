@@ -48,6 +48,14 @@ export class GitHubStore {
     return { library: this.#latest.library, usedBytes: repo.size * 1024 };
   }
 
+  /** The library when somebody else has changed it, such as the app, or null when it is still the same. */
+  async changed() {
+    const ref = await this.#json('GET', `/git/ref/heads/${this.branch}`);
+    if (ref.object.sha === this.#latest.commit) return null;
+    await this.#readLatest();
+    return this.#latest.library;
+  }
+
   /** Stores the contents of one file. It is not in the repo until a save says where it belongs. */
   async upload(bytes, { signal, onProgress }) {
     const expected = await blobSha(bytes);

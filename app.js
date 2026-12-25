@@ -17,6 +17,7 @@ import { Page } from './view.js';
 const LARGEST_MB = config.relay ? 1000 : 100; // GitHub takes twice that, but the browser needs room for it
 const UNDO_TIME = 12_000;
 const WAITS = [2, 5, 15, 30, 60]; // seconds before each new try
+const LOOK_TIME = 15_000; // between two looks at what the app has changed
 const TOKEN = 'notes-upload-token';
 
 const PROBLEMS = {
@@ -69,6 +70,8 @@ class App extends Component {
     window.addEventListener('online', () => this.now.saveProblem && this.save());
     // A PDF that is dropped beside the folder would otherwise open in place of this page.
     for (const name of ['dragover', 'drop']) window.addEventListener(name, (event) => event.preventDefault());
+    setInterval(this.look, LOOK_TIME);
+    document.addEventListener('visibilitychange', this.look);
     const token = memory.get();
     if (token) this.connect(token);
   }
@@ -140,6 +143,24 @@ class App extends Component {
     } finally {
       this.isSaving = false;
     }
+  };
+
+  /** Shows what was changed in the app or in another tab. Saving waits for it, so that neither gets an old list. */
+  look = async () => {
+    if (document.hidden || this.isSaving || this.now.stage !== 'ready' || this.now.saveProblem) return;
+    this.isSaving = true;
+    try {
+      const base = await this.store.changed();
+      if (base) {
+        this.set({ base });
+        this.choose(this.now.exam, this.now.subject);
+      }
+    } catch {
+      // The next look, or the next change, tells.
+    } finally {
+      this.isSaving = false;
+    }
+    if (this.now.pending.length) this.save();
   };
 
   dropChanges = () => {
