@@ -2245,7 +2245,12 @@
       "id": "IBA-MBA-Admission",
       "name": "IBA MBA Admission",
       "icon": "book",
-      "subjects": []
+      "subjects": [
+        {
+          "id": "Buestion-Bank",
+          "name": "Buestion Bank"
+        }
+      ]
     }
   ],
   "notes": [
