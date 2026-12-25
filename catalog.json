@@ -8298,6 +8298,21 @@
         "sha256": "adcffd805899d2b0ec7d113cb181837b8fdb57d1cf713a30c6f95821b4b942de"
       },
       "cover": "covers/n-9hk7mkda4x.cover"
+    },
+    {
+      "id": "n-yrp96q86gd",
+      "file": "Job/BCS/Bangladesh-Affairs/n-yrp96q86gd.npdf",
+      "title": "MP3 (বাংলাদেশ বিষয়াবলী)",
+      "in": [
+        "Job/BCS/Bangladesh-Affairs"
+      ],
+      "uploaded": "2026-12-25T04:48:26.649Z",
+      "stored": {
+        "key": "notes-1/n-36c87f90d995425db00ed7c83b3b6d8e.npdf",
+        "size": 469605030,
+        "sha256": "ab60c7aa282d51051994fe3739cd480283f26dc31d99011905299dadf92c9f91"
+      },
+      "cover": "covers/n-yrp96q86gd.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
