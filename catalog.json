@@ -8318,6 +8318,21 @@
         "sha256": "35f15556a1fa74fd04aef948b3b1dfcb7dad4b9611823a5da98adc97064d296b"
       },
       "cover": "covers/n-en5jhwdhfq.cover"
+    },
+    {
+      "id": "n-examcfx3yz",
+      "file": "IBA-MBA-Admission/Vocab/n-examcfx3yz.npdf",
+      "title": "Word Smart - I",
+      "in": [
+        "IBA-MBA-Admission/Vocab"
+      ],
+      "uploaded": "2026-12-25T04:56:26.715Z",
+      "stored": {
+        "key": "notes-1/n-3d801df4585b462e9db5ea832e920589.npdf",
+        "size": 13071056,
+        "sha256": "8d6c54f81a93273f46bf438b6d440b5512409640e1eecccc9ae239f58c09d151"
+      },
+      "cover": "covers/n-examcfx3yz.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
