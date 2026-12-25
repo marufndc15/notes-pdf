@@ -8299,6 +8299,21 @@
         "sha256": "3363cb4e93c934d2349f3b4de8051d6fd0cb857ab33bfa1d612d14b680431cd8"
       },
       "cover": "covers/n-5pnr9ddb6t.cover"
+    },
+    {
+      "id": "n-en5jhwdhfq",
+      "file": "IBA-MBA-Admission/Question-Bank/n-en5jhwdhfq.npdf",
+      "title": "Mentors IBA Math Handbook",
+      "in": [
+        "IBA-MBA-Admission/Question-Bank"
+      ],
+      "uploaded": "2026-12-25T04:55:56.216Z",
+      "stored": {
+        "key": "notes-1/n-81ad8d0f498f47008eb0c2845c3b1023.npdf",
+        "size": 244345485,
+        "sha256": "35f15556a1fa74fd04aef948b3b1dfcb7dad4b9611823a5da98adc97064d296b"
+      },
+      "cover": "covers/n-en5jhwdhfq.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
