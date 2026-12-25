@@ -76,6 +76,11 @@ main { max-width: 1200px; margin: -56px auto 0; padding: 0 16px 40px; display: f
 .letter { width: 40px; height: 40px; flex: none; border-radius: 12px; color: #fff; font-size: 18px; font-weight: 700; display: grid; place-items: center; }
 .on .letter { background: #fff !important; color: var(--wine); }
 .tick { position: absolute; top: 12px; right: 12px; width: 26px; height: 26px; border-radius: 50%; background: #fff; color: var(--wine); display: grid; place-items: center; }
+.switch { width: 52px; height: 44px; flex: none; padding: 7px 0; background: transparent; }
+.switch i { display: block; width: 52px; height: 30px; padding: 4px; border-radius: 99px; background: #D9BFC6; transition: background .2s; }
+.switch i::after { content: ''; display: block; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .2s; }
+.switch[aria-checked=true] i { background: var(--good); }
+.switch[aria-checked=true] i::after { transform: translateX(22px); }
 .sorted { padding: 6px; border-radius: 18px; }
 .sorted.on { background: var(--blush); }
 .icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; padding: 10px 4px 4px; }

@@ -3,7 +3,7 @@
 import { Component, h } from './vendor/preact.js';
 import htm from './vendor/htm.js';
 import {
-  areClasses, browse, classNumber, countIn, foldersIn, ICONS, onlyIn, outerOf, pathTo, placeName, sortClasses,
+  areClasses, browse, classNumber, countIn, foldersIn, ICONS, isHidden, NEWS, onlyIn, outerOf, pathTo, placeName, sortClasses,
 } from './library.js';
 import { isBig } from './releases.js';
 import { sealedSize } from './seal.js';
@@ -169,6 +169,13 @@ const NewName = ({ label, hint, add, close }) => html`
     <button type="submit" class="pill main big">যোগ</button>
   </form>`;
 
+/** Turns an exam or a folder on or off in the app. */
+const OnOff = ({ app, catalog, place, name }) => {
+  const isOn = !isHidden(catalog, place);
+  return html`<button type="button" role="switch" class="switch" aria-checked=${isOn} aria-label="${name}: অ্যাপে দেখাবে"
+    title=${isOn ? 'অন: অ্যাপে দেখাচ্ছে' : 'অফ: অ্যাপে দেখাচ্ছে না'} onClick=${() => app.show(place, !isOn)}><i></i></button>`;
+};
+
 class Upload extends Component {
   // adding: 'exam', or 'in ' and the path of the folder that gets a new one
   state = { sorting: false, adding: '', sharing: false, isOver: false, icons: '' };
@@ -181,7 +188,7 @@ class Upload extends Component {
         <div class="between">
           <h2>কোন পরীক্ষা?</h2>
           <button type="button" class="pill" aria-pressed=${sorting}
-            onClick=${() => this.setState({ sorting: !sorting, adding: '', icons: '', outer: null })}>${sorting ? 'হয়ে গেছে' : 'home সাজান'}</button>
+            onClick=${() => this.setState({ sorting: !sorting, adding: '', icons: '', outer: null })}>${sorting ? 'হয়ে গেছে' : 'সাজান, অন-অফ'}</button>
         </div>
         ${sorting ? this.sorter(app, state, catalog, exam, notes) : html`
           <div class="wrap">
@@ -253,7 +260,7 @@ class Upload extends Component {
     const open = (path) => this.setState({ outer: path });
     return html`
       <div class="stack in">
-        <p class="soft">অ্যাপের home-এ এই ক্রমেই দেখাবে। নাম আর ছবিও এখানে বদলানো যাবে। খালি হলে মোছাও যাবে।</p>
+        <p class="soft">অ্যাপের home-এ এই ক্রমেই দেখাবে। নাম আর ছবিও এখানে বদলানো যাবে। খালি হলে মোছাও যাবে। সুইচ অফ করলে অ্যাপে কেউ দেখবে না, কিন্তু ভেতরের কিছু মুছবে না।</p>
         ${catalog.exams.map((e, i) => html`
           <div key=${e.id} class="sorted ${e === exam ? 'on' : ''}" onFocusIn=${() => { if (e !== exam) { app.choose(e.id); open(''); } }}>
             <div class="row">
@@ -261,6 +268,7 @@ class Upload extends Component {
                 aria-expanded=${icons === e.id} onClick=${() => this.setState({ icons: icons === e.id ? '' : e.id })} />
               <input key=${e.name} class="field" aria-label="পরীক্ষার নাম" defaultValue=${e.name} onKeyDown=${leaveOnEnter}
                 onChange=${commit(e.name, (name) => app.editExam(e.id, { name }))} />
+              <${OnOff} app=${app} catalog=${catalog} place=${e.id} name=${e.name} />
               <${Round} icon="up" label="${e.name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveExamUp(e.id)} />
               ${app.isEmpty(notes, e.id) && html`
                 <${Round} icon="bin" look="danger" label="${e.name}: মুছুন" onClick=${() => app.removePlace(e.id)} />`}
@@ -272,6 +280,8 @@ class Upload extends Component {
                   onClick=${() => { app.editExam(e.id, { icon: name }); this.setState({ icons: '' }); }}><${Icon} name=${name} box="24" /></button>`)}
               </div>`}
           </div>`)}
+        <div class="row sorted"><strong class="grow">খবরের কাগজ</strong>
+          <${OnOff} app=${app} catalog=${catalog} place=${NEWS} name="খবরের কাগজ" /></div>
         ${exam && html`
           <div class="row">
             ${outer && html`<${Round} icon="back" label="এক ধাপ পিছনে" onClick=${() => open(outerOf(outer))} />`}
@@ -284,6 +294,7 @@ class Upload extends Component {
               <div key=${`${exam.id}/${path}`} class="row">
                 <input key=${name} class="field" aria-label="ফোল্ডারের নাম" defaultValue=${name} onKeyDown=${leaveOnEnter}
                   onChange=${commit(name, (text) => app.editFolder(exam.id, path, { name: text }))} />
+                <${OnOff} app=${app} catalog=${catalog} place=${`${exam.id}/${path}`} name=${name} />
                 <${Round} icon="up" label="${name}: ওপরে নিন" disabled=${i === 0} onClick=${() => app.moveFolderUp(exam.id, path)} />
                 ${app.isEmpty(notes, exam.id, path) && !folder.folders?.length && html`
                   <${Round} icon="bin" look="danger" label="${name}: মুছুন" onClick=${() => app.removePlace(exam.id, path)} />`}
@@ -456,7 +467,7 @@ class Notes extends Component {
         ${areClasses(folders) && html`
           <button type="button" class="pill order" onClick=${() => this.setState({ highestFirst: !highestFirst })}>
             <${Icon} name="sort" />${highestFirst ? 'বড় ক্লাস আগে' : 'ছোট ক্লাস আগে'}</button>`}
-        ${folders.length > 0 && html`<div class="folders">${folders.map((folder) => this.folder(folder, !at))}</div>`}
+        ${folders.length > 0 && html`<div class="folders">${folders.map((folder) => this.folder(folder, !at, isHidden(catalog, folder.place)))}</div>`}
         <div>${found.slice(0, limit).map((note) => this.note(app, catalog, note, isFinding ? '' : at))}</div>
         ${!found.length && !folders.length && html`<p class="soft">${isFinding ? 'এই নামে কোনো নোট নেই।' : 'এই ফোল্ডারে কোনো নোট নেই।'}</p>`}
         ${found.length > limit && html`
@@ -471,7 +482,7 @@ class Notes extends Component {
   }
 
   /** The card of a folder, as in the app. An exam has its picture on it, and no button to delete it. */
-  folder({ place, name, icon, isKnown, folders, notes }, isExam) {
+  folder({ place, name, icon, isKnown, folders, notes }, isExam, isOff) {
     const picture = ICONS.includes(icon) ? icon : 'book';
     const letter = classNumber(name) ?? firstLetter(name);
     return html`
@@ -481,7 +492,7 @@ class Notes extends Component {
             ? html`<${Icon} name=${picture} box="96" width="1.4" class="picture" /><span class="badge"><${Icon} name=${picture} box="24" /></span>`
             : html`<span class="big ${letter.length > 3 ? 'long' : ''}" aria-hidden="true">${letter}</span>`}
           <strong>${name}</strong>
-          <span class="small">${contents(folders, notes)}</span>
+          <span class="small">${isOff ? 'বন্ধ · ' : ''}${contents(folders, notes)}</span>
         </button>
         ${!isExam && isKnown && html`
           <${Round} icon="bin" label="${name}: মুছুন" onClick=${() => this.setState({ asking: { place, name } })} />`}

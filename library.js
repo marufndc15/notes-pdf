@@ -114,12 +114,28 @@ function moveUp(list, id) {
 }
 
 export const newExam = ({ catalog }, name) =>
-  ({ id: folderName(name, [OTHERS, ...catalog.exams.map((e) => e.id)]), name, icon: 'book', subjects: [] });
+  ({ id: folderName(name, [OTHERS, NEWS, ...catalog.exams.map((e) => e.id)]), name, icon: 'book', subjects: [] });
 export const newFolder = ({ catalog }, examId, outer, name) =>
   ({ id: folderName(name, foldersIn(catalog, examId, outer).map((folder) => folder.id)), name });
 
 export const addExam = (exam) => (library) => withExams(library, add(library.catalog.exams, exam));
 export const editExam = (id, change) => (library) => changeExam(library, id, (exam) => ({ ...exam, ...change }));
+
+/** What the app does not show: exams, and folders as "Exam/Folder". The newspapers are the exam 'News'. */
+export const NEWS = 'News';
+export const isHidden = (catalog, place) => (catalog.hidden ?? []).includes(place);
+const withHidden = (library, hidden) => {
+  const { hidden: _, ...catalog } = library.catalog;
+  return { ...library, catalog: hidden.length ? { ...catalog, hidden } : catalog };
+};
+export const show = (place, isShown) => (library) => {
+  const others = (library.catalog.hidden ?? []).filter((other) => other !== place);
+  return withHidden(library, isShown ? others : [...others, place]);
+};
+/** A later folder can get the same id, and must not be hidden from the start. */
+const forgetHidden = (library, place) =>
+  withHidden(library, (library.catalog.hidden ?? []).filter((other) => !isWithin(other, place)));
+
 export const moveExamUp = (id) => (library) => withExams(library, moveUp(library.catalog.exams, id));
 export const addFolder = (examId, outer, folder) => (library) =>
   changeFolders(library, examId, outer, (folders) => add(folders, folder));
@@ -184,9 +200,9 @@ export function browse(catalog, notes, at) {
 export const removePlace = (examId, path) => (library) => {
   if (countIn(notesOf(library), examId, path) > 0) return library;
   if (path) {
-    return changeFolders(library, examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
+    return changeFolders(forgetHidden(library, `${examId}/${path}`), examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
   }
-  return withExams(library, library.catalog.exams.filter((exam) => exam.id !== examId));
+  return withExams(forgetHidden(library, examId), library.catalog.exams.filter((exam) => exam.id !== examId));
 };
 
 // Notes
@@ -215,16 +231,19 @@ export const removeFolder = (examId, path) => (library) => {
     if (gone.has(file)) next = removeNote(file)(next);
     else if (places.some((p) => isWithin(p, outer))) next = editNote(file, { in: places.filter((p) => !isWithin(p, outer)) })(next);
   }
-  return changeFolders(next, examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
+  return changeFolders(forgetHidden(next, outer), examId, outerOf(path), (folders) => folders.filter((f) => f.id !== lastOf(path)));
 };
 
 /** Takes back the removal of a folder: gives it all that [before] had in it. */
 export const restoreFolder = (examId, path, before) => (library) => {
   const beside = foldersIn(before.catalog, examId, outerOf(path));
   const at = beside.findIndex((folder) => folder.id === lastOf(path));
-  const back = changeFolders(library, examId, outerOf(path), (folders) =>
+  const outer = `${examId}/${path}`;
+  const hidden = (before.catalog.hidden ?? []).filter((place) => isWithin(place, outer));
+  const shown = hidden.reduce((next, place) => show(place, false)(next), library);
+  const back = changeFolders(shown, examId, outerOf(path), (folders) =>
     (at < 0 || folders.some((f) => f.id === lastOf(path)) ? folders : folders.toSpliced(at, 0, beside[at])));
-  return notesOf(before).filter(({ places }) => places.some((p) => isWithin(p, `${examId}/${path}`)))
+  return notesOf(before).filter(({ places }) => places.some((p) => isWithin(p, outer)))
     .reduce((next, { file }) => restoreNote(file, before)(next), back);
 };
 

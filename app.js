@@ -7,7 +7,7 @@ import { GitHubStore, StoreError } from './github.js';
 import {
   addExam, addFolder, addNote, countIn, editExam, editFolder, editNote, foldersIn, hasNote, isWithin, moveExamUp,
   moveFolderUp, newExam, newFile, newFolder, notesOf, pathTo, readCatalog, removeFolder, removeNote, removePlace,
-  replaceNote, restoreFolder, restoreNote, storedKeys,
+  replaceNote, restoreFolder, restoreNote, show, storedKeys,
 } from './library.js';
 import { ReleaseFiles } from './releases.js';
 import { readLock, seal, sealedSize } from './seal.js';
@@ -220,6 +220,9 @@ class App extends Component {
   moveExamUp = (id) => this.change(`Move the exam ${id}`, moveExamUp(id));
   editFolder = (exam, path, change) => this.change(`Change the folder ${exam}/${path}`, editFolder(exam, path, change));
   moveFolderUp = (exam, path) => this.change(`Move the folder ${exam}/${path}`, moveFolderUp(exam, path));
+
+  /** Turns an exam or a folder on or off in the app, for everybody. */
+  show = (place, isShown) => this.change(`${isShown ? 'Show' : 'Hide'} ${place}`, show(place, isShown));
 
   /** Whether an exam or folder can go: nothing is in it, and nothing is on its way there. */
   isEmpty = (notes, examId, path) =>
