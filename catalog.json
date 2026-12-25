@@ -8454,6 +8454,21 @@
         "sha256": "7c7ae5af9a541c0f26e66fc20396c4456d4dfe4810fe48f64d78ec7fdd8d0e74"
       },
       "cover": "covers/n-tfyydxw39u.cover"
+    },
+    {
+      "id": "n-5t7a93nba3",
+      "file": "Job/BCS/English/Books/Master-English/n-5t7a93nba3.npdf",
+      "title": "Master English [833-1040]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:32:31.764Z",
+      "stored": {
+        "key": "notes-1/n-aa6ee305c386437d87c9e7c71324d3b5.npdf",
+        "size": 38612644,
+        "sha256": "5ccac27c1578037e47557a2106ecb6efcb0c70ba6a6f4ffccfdc2978a133ef4d"
+      },
+      "cover": "covers/n-5t7a93nba3.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
