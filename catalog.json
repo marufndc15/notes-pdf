@@ -8348,6 +8348,21 @@
         "sha256": "369b206166b981e9a321fdd620cbe9fa9df2a8f798a76a79567407057356f785"
       },
       "cover": "covers/n-ye9g7yrywf.cover"
+    },
+    {
+      "id": "n-zseyv889q6",
+      "file": "IBA-MBA-Admission/Vocab/n-zseyv889q6.npdf",
+      "title": "Word Smart 1400 Words",
+      "in": [
+        "IBA-MBA-Admission/Vocab"
+      ],
+      "uploaded": "2026-12-25T04:56:43.587Z",
+      "stored": {
+        "key": "notes-1/n-4974f04e2ede40e3af51a4cf5e4b1343.npdf",
+        "size": 2601746,
+        "sha256": "314530e777d7a3c822ff45c4028d3f34d619638a48513d3ff5676a7ce5494906"
+      },
+      "cover": "covers/n-zseyv889q6.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
