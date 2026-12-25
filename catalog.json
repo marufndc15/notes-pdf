@@ -8283,6 +8283,21 @@
         "sha256": "1f7a1117f9682e08c4c64f8b39df6681f13607685a0264185269a8cbd7dfdf20"
       },
       "cover": "covers/n-76gbu965as.cover"
+    },
+    {
+      "id": "n-9hk7mkda4x",
+      "file": "Job/BCS/Computer-and-IT/n-9hk7mkda4x.npdf",
+      "title": "আলালস কম্পিউটার Flash Hour",
+      "in": [
+        "Job/BCS/Computer-and-IT"
+      ],
+      "uploaded": "2026-12-25T04:45:52.408Z",
+      "stored": {
+        "key": "notes-1/n-1ade5243a063429fa7969a73b02d3ab3.npdf",
+        "size": 154145837,
+        "sha256": "adcffd805899d2b0ec7d113cb181837b8fdb57d1cf713a30c6f95821b4b942de"
+      },
+      "cover": "covers/n-9hk7mkda4x.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
