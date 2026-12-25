@@ -8268,6 +8268,21 @@
         "sha256": "02c256082e28d7604f85aafa635f424394ed93745dfaea1c68a5742fde5208e1"
       },
       "cover": "covers/n-4f7we3tsr9.cover"
+    },
+    {
+      "id": "n-76gbu965as",
+      "file": "Job/BCS/Computer-and-IT/n-76gbu965as.npdf",
+      "title": "আলালস সাম্প্রতিক HOUR",
+      "in": [
+        "Job/BCS/Computer-and-IT"
+      ],
+      "uploaded": "2026-12-25T04:45:02.015Z",
+      "stored": {
+        "key": "notes-1/n-25654032a20044b99e1d5e0f48beaf9c.npdf",
+        "size": 64751087,
+        "sha256": "1f7a1117f9682e08c4c64f8b39df6681f13607685a0264185269a8cbd7dfdf20"
+      },
+      "cover": "covers/n-76gbu965as.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
