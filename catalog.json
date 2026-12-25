@@ -2150,6 +2150,10 @@
                 {
                   "id": "Question-Bank",
                   "name": "প্রশ্ন ব্যাংক"
+                },
+                {
+                  "id": "Books",
+                  "name": "Books"
                 }
               ]
             },
