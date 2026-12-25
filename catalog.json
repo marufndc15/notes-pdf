@@ -8394,6 +8394,21 @@
         "sha256": "e4b59a10807ab564ab1eab1d5bffa5450f07de75ca6e07555b10ab264568a852"
       },
       "cover": "covers/n-fcueja6atn.cover"
+    },
+    {
+      "id": "n-kc66nhegq8",
+      "file": "Job/BCS/English/Books/Master-English/n-kc66nhegq8.npdf",
+      "title": "Master English [1-208]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:31:02.622Z",
+      "stored": {
+        "key": "notes-1/n-c480c83b9f0148348528b289536b52ba.npdf",
+        "size": 36255684,
+        "sha256": "eb831f9fb4117d9df5f01d00590634ab9627fae405a6a7b263f9782bbf889f6b"
+      },
+      "cover": "covers/n-kc66nhegq8.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
