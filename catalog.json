@@ -8469,6 +8469,21 @@
         "sha256": "5ccac27c1578037e47557a2106ecb6efcb0c70ba6a6f4ffccfdc2978a133ef4d"
       },
       "cover": "covers/n-5t7a93nba3.cover"
+    },
+    {
+      "id": "n-acqdh8zx6p",
+      "file": "Job/BCS/English/Books/Master-English/n-acqdh8zx6p.npdf",
+      "title": "Master English [1041-1244]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:33:00.021Z",
+      "stored": {
+        "key": "notes-1/n-4ba4cd8a172e45b0be6d0f114e32d8f7.npdf",
+        "size": 33923816,
+        "sha256": "46b918b56ef8d6afe1b66f90ffdeb97f85d70cf4a36f9127b175e1cfa13f5194"
+      },
+      "cover": "covers/n-acqdh8zx6p.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
