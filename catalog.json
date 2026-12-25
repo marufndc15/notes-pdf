@@ -8284,6 +8284,21 @@
         "sha256": "ab60c7aa282d51051994fe3739cd480283f26dc31d99011905299dadf92c9f91"
       },
       "cover": "covers/n-yrp96q86gd.cover"
+    },
+    {
+      "id": "n-5pnr9ddb6t",
+      "file": "IBA-MBA-Admission/Question-Bank/n-5pnr9ddb6t.npdf",
+      "title": "Mentors IBA MBA QB",
+      "in": [
+        "IBA-MBA-Admission/Question-Bank"
+      ],
+      "uploaded": "2026-12-25T04:54:34.852Z",
+      "stored": {
+        "key": "notes-1/n-c0f339cb2f094bd08d32445e5cbcb41f.npdf",
+        "size": 296793671,
+        "sha256": "3363cb4e93c934d2349f3b4de8051d6fd0cb857ab33bfa1d612d14b680431cd8"
+      },
+      "cover": "covers/n-5pnr9ddb6t.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
