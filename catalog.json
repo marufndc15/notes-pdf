@@ -8424,6 +8424,21 @@
         "sha256": "604e8d10d2a0837bbed857c5d9797bf982fd0167a059316db4e7f5287bb8c1bd"
       },
       "cover": "covers/n-xwyw5kdmun.cover"
+    },
+    {
+      "id": "n-pwquqnj5gt",
+      "file": "Job/BCS/English/Books/Master-English/n-pwquqnj5gt.npdf",
+      "title": "Master English [417-624]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:31:31.965Z",
+      "stored": {
+        "key": "notes-1/n-ccad3084668c45ae94dbbfcf59d1ed22.npdf",
+        "size": 35495696,
+        "sha256": "eebd2a18e202f6d02168c0a34380dbf86d94839619f285098fa049f89029da20"
+      },
+      "cover": "covers/n-pwquqnj5gt.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
