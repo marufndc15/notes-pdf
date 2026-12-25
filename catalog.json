@@ -8499,6 +8499,21 @@
         "sha256": "29b3deb4e47e1e6056cb5975c1ff57ecb5d257f2beba0e5365f38e85bebd18c4"
       },
       "cover": "covers/n-5zac685gck.cover"
+    },
+    {
+      "id": "n-9qhmestawk",
+      "file": "HSC/Textbook/n-9qhmestawk.npdf",
+      "title": "HSC Chemistry",
+      "in": [
+        "HSC/Textbook"
+      ],
+      "uploaded": "2026-12-25T06:40:51.152Z",
+      "stored": {
+        "key": "notes-1/n-1671e55b05814da0b77f56d281a74514.npdf",
+        "size": 27058734,
+        "sha256": "a76ae71596a2dc4d5e5ea91f6f1262d057c445adc2da0d921250ab17a480580b"
+      },
+      "cover": "covers/n-9qhmestawk.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/",
