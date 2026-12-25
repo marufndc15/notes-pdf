@@ -2250,6 +2250,12 @@
           ]
         }
       ]
+    },
+    {
+      "id": "IBA-MBA-Admission",
+      "name": "IBA MBA Admission",
+      "icon": "book",
+      "subjects": []
     }
   ],
   "notes": [
