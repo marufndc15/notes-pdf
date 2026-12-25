@@ -2238,16 +2238,6 @@
               "name": "প্রশ্ন ব্যাংক"
             }
           ]
-        },
-        {
-          "id": "IBA-MBA",
-          "name": "আইবিএ এমবিএ",
-          "folders": [
-            {
-              "id": "Question-Bank",
-              "name": "প্রশ্ন ব্যাংক"
-            }
-          ]
         }
       ]
     },
@@ -8244,21 +8234,6 @@
         "sha256": "7ad68162ca924acf2ce05f2050fdc9f3664f8376c266e96352fa53541d046b4a"
       },
       "cover": "covers/n-uz7zszxgw4.cover"
-    },
-    {
-      "id": "n-tkvq39g3tk",
-      "file": "Job/IBA-MBA/n-tkvq39g3tk.npdf",
-      "title": "Mentors IBA MBA QB",
-      "in": [
-        "Job/IBA-MBA"
-      ],
-      "uploaded": "2026-12-25T04:43:02.355Z",
-      "stored": {
-        "key": "notes-1/n-23c85670ec4d423a8ff9362ac8d8e46d.npdf",
-        "size": 296793671,
-        "sha256": "32ac7aa69975833b6bcd8860c5e89b9a34f340cd9092b613848d68ea15f4d39c"
-      },
-      "cover": "covers/n-tkvq39g3tk.cover"
     },
     {
       "id": "n-76gbu965as",
