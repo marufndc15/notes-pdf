@@ -8409,6 +8409,21 @@
         "sha256": "eb831f9fb4117d9df5f01d00590634ab9627fae405a6a7b263f9782bbf889f6b"
       },
       "cover": "covers/n-kc66nhegq8.cover"
+    },
+    {
+      "id": "n-xwyw5kdmun",
+      "file": "Job/BCS/English/Books/Master-English/n-xwyw5kdmun.npdf",
+      "title": "Master English [209-416]",
+      "in": [
+        "Job/BCS/English/Books/Master-English"
+      ],
+      "uploaded": "2026-12-25T05:31:18.060Z",
+      "stored": {
+        "key": "notes-1/n-fdd7a160a07047de957e4107bd833cf3.npdf",
+        "size": 35799585,
+        "sha256": "604e8d10d2a0837bbed857c5d9797bf982fd0167a059316db4e7f5287bb8c1bd"
+      },
+      "cover": "covers/n-xwyw5kdmun.cover"
     }
   ],
   "storage": "https://github.com/marufndc15/notes-pdf/releases/download/"
